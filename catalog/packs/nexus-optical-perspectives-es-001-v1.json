@@ -1,0 +1,352 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-optical-perspectives-es-001",
+  "name": "Nexus Optical Perspectives · 57 en español",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales a partir de conceptos propuestos por el usuario.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "gravityshift",
+      "name": "Gravedad alterada",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Cambia la dirección de la gravedad dentro de una habitación: mobiliario y objetos ligeros caen hacia una pared que funciona como suelo. Mantén una dirección de caída común, sombras de contacto y una cámara estable. Conserva el sujeto de referencia y evita extremidades deformadas."
+    },
+    {
+      "id": "astralprojection",
+      "name": "Proyección astral fantástica",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa una escena ficticia de proyección astral: una silueta translúcida luminosa se separa suavemente del cuerpo en reposo. Conserva los rasgos del sujeto, diferencia ambas figuras mediante transparencia y luz, y evita anatomías adicionales o un resultado de terror salvo petición expresa."
+    },
+    {
+      "id": "doubleexposureinbilbao",
+      "name": "Doble exposición en Bilbao",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Integra el perfil del sujeto con una segunda exposición del paisaje urbano de Bilbao, con la ría, puentes y la silueta del Guggenheim si corresponde. Encierra la escena urbana dentro del perfil mediante máscaras suaves, conserva los rasgos reconocibles y evita inventar rótulos o presentar la composición como fotografía documental."
+    },
+    {
+      "id": "tinyplanet",
+      "name": "Planeta diminuto 360°",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Convierte un panorama o entorno descrito en una proyección estereográfica de planeta diminuto: suelo curvado en esfera central, horizonte circular y cielo envolvente. Mantén la continuidad de edificios y paisaje en la unión, evita cortes visibles y adapta la distorsión a la proyección."
+    },
+    {
+      "id": "giantworld",
+      "name": "Mundo de objetos gigantes",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Sitúa al sujeto de referencia en un entorno cotidiano donde muebles, hojas u objetos comunes tengan escala monumental. Usa perspectiva baja, sombras de contacto y una referencia clara de tamaño. Preserva las proporciones y la identidad del sujeto, sin convertirlo en caricatura."
+    },
+    {
+      "id": "throughdoorcrack",
+      "name": "A través de una rendija de puerta",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Compón una escena vista por la abertura estrecha de una puerta entreabierta. Usa los bordes de la puerta como marco oscuro en primer plano, una franja de luz y enfoque selectivo sobre el sujeto visible. Mantén la identidad del sujeto y una geometría de puerta creíble."
+    },
+    {
+      "id": "throughglass",
+      "name": "A través del cristal",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Fotografía al sujeto a través de un vidrio realista con reflejos débiles, refracción sutil y perspectiva coherente. Separa los reflejos del entorno de los detalles del sujeto mediante profundidad y contraste; evita duplicar el rostro o cubrirlo por completo."
+    },
+    {
+      "id": "ceilinggravity",
+      "name": "Gravedad hacia el techo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa al sujeto de pie sobre el techo de un interior invertido mientras el mobiliario permanece sujeto a suelos y paredes. Orienta el cabello, la ropa y las sombras hacia la gravedad propuesta. Conserva identidad y proporciones; no gires toda la imagen como sustituto del efecto."
+    },
+    {
+      "id": "splitgravityroom",
+      "name": "Habitación con dos gravedades",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Divide visualmente un interior en dos zonas contiguas con direcciones gravitatorias perpendiculares. Coloca objetos apoyados en sus planos correspondientes y mantén una perspectiva de cámara común. Haz que el límite se entienda por los objetos, no por una línea gráfica arbitraria."
+    },
+    {
+      "id": "zerogravitystilllife",
+      "name": "Bodegón en ingravidez",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Organiza objetos cotidianos suspendidos en un espacio sin gravedad, con orientación variada, separación clara y pequeñas partículas suspendidas. Ilumina desde una fuente consistente y evita soportes visibles o colisiones entre objetos."
+    },
+    {
+      "id": "liquidupfall",
+      "name": "Cascada ascendente",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Muestra agua que asciende desde una poza hacia la cima de una cascada, con gotas y espuma cuya trayectoria concuerde con la inversión de gravedad. Mantén rocas y vegetación estables, textura del agua realista y escala convincente."
+    },
+    {
+      "id": "orbitalfurniture",
+      "name": "Muebles en órbita",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Dispón muebles y objetos alrededor de un centro gravitatorio imaginario en una habitación, con órbitas sugeridas por su orientación. Evita líneas de movimiento excesivas y conserva materiales, sombras y perspectiva del espacio."
+    },
+    {
+      "id": "escherstairsconcept",
+      "name": "Escaleras imposibles",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Diseña una escalera visualmente paradójica que parezca ascender y volver a su punto de partida. Controla puntos de fuga y oclusiones para que el truco sea legible desde una sola cámara. Preséntala como ilusión artística, no como plano construible."
+    },
+    {
+      "id": "penrosearchitecture",
+      "name": "Arquitectura de triángulo imposible",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Construye una composición arquitectónica inspirada en un triángulo imposible: tres tramos aparentemente conectados mediante un encuadre forzado. Alinea las uniones visibles, conserva la iluminación común y no presentes la estructura como ingeniería viable."
+    },
+    {
+      "id": "loopcorridor",
+      "name": "Pasillo que se repite",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa un pasillo que parece regresar infinitamente a sí mismo mediante puertas sucesivas. Mantén continuidad de materiales, luz y perspectiva; reduce el tamaño aparente de cada repetición y evita texturas clonadas evidentes."
+    },
+    {
+      "id": "foldedhorizon",
+      "name": "Horizonte plegado",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Crea un paisaje cuyo horizonte se pliega hacia arriba como una superficie flexible. Conserva edificios, caminos y árboles adheridos al terreno, usa una transición curva continua y distingue el cielo de la superficie doblada."
+    },
+    {
+      "id": "insideoutcity",
+      "name": "Ciudad invertida interior",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Imagina una ciudad que ocupa la cara interior de una esfera habitable, con calles y edificios curvándose sobre el observador. Orienta estructuras hacia la superficie local, conserva el tamaño relativo de edificios y muestra profundidad atmosférica."
+    },
+    {
+      "id": "walkthewall",
+      "name": "Caminar por la pared",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Muestra al sujeto caminando horizontalmente sobre una pared vertical, con postura, ropa y sombras adaptadas a ese plano. Mantén el resto de la arquitectura en orientación normal y evita confundir la ilusión con una simple rotación de cámara."
+    },
+    {
+      "id": "forcedpinch",
+      "name": "Perspectiva de pinza gigante",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Usa perspectiva forzada para que dos dedos en primer plano parezcan sostener un edificio u objeto lejano. Alinea la separación de los dedos con los bordes del fondo y conserva la anatomía de la mano sin contacto físico imposible aparente."
+    },
+    {
+      "id": "miniaturedeskjourney",
+      "name": "Expedición microscópica de escritorio",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Convierte un escritorio en paisaje de aventura para una figura diminuta. Usa objetos reconocibles como obstáculos, enfoque macro y sombras pequeñas coherentes. Conserva la identidad del personaje de referencia y evita alterar su anatomía."
+    },
+    {
+      "id": "macroforestscale",
+      "name": "Bosque de hierbas gigantes",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa una persona diminuta entre hierbas y gotas de rocío monumentales. Utiliza profundidad de campo macro, luz filtrada y un plano de apoyo reconocible. Mantén la escala relativa entre insectos, plantas y personaje."
+    },
+    {
+      "id": "cityinbottle",
+      "name": "Ciudad dentro de una botella",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Encierra una ciudad miniatura en una botella de vidrio, con edificios a escala y refracciones controladas en los bordes. Deja un espacio visible entre arquitectura y recipiente, conserva el brillo del vidrio y evita que atraviese las estructuras."
+    },
+    {
+      "id": "pocketuniverse",
+      "name": "Universo de bolsillo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Muestra una pequeña escena cósmica dentro de una esfera que cabe en la palma de una mano. Ilumina la piel con el resplandor de la esfera, conserva cinco dedos naturales y separa estrellas, nebulosas y superficie del recipiente."
+    },
+    {
+      "id": "roomwithinroom",
+      "name": "Habitaciones anidadas",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Diseña una habitación que contiene una maqueta detallada de sí misma, cuya abertura permite ver otra repetición interior. Mantén diferencias claras de escala, materiales coherentes y un número de niveles legible."
+    },
+    {
+      "id": "portalwindowview",
+      "name": "Ventana hacia otro universo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Transforma solamente el interior de una ventana en una vista hacia un universo fantástico. Conserva marco, paredes y perspectiva del espacio original, ajusta la luz que entra por la abertura y evita que el portal invada áreas no solicitadas."
+    },
+    {
+      "id": "mirroralternateworld",
+      "name": "Espejo de realidad alternativa",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Muestra un espejo que refleja una versión ficticia distinta del entorno, manteniendo la posición relativa del sujeto y el marco. Alinea la geometría de la reflexión y usa diferencias deliberadas en decoración o atmósfera, sin cambiar la identidad facial."
+    },
+    {
+      "id": "mirrorinfinityhall",
+      "name": "Pasillo de espejos infinitos",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Coloca dos superficies reflectantes enfrentadas para producir una secuencia de reflejos decrecientes. Respeta perspectiva y posiciones repetidas del sujeto, introduce pérdida gradual de contraste y evita reflejos que no correspondan a ninguna superficie."
+    },
+    {
+      "id": "reflectionpuddlesky",
+      "name": "Cielo alternativo en charco",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Muestra un charco que refleja un cielo fantástico distinto del cielo real. Mantén la forma irregular del agua, los bordes húmedos y las ondas de la superficie. Limita el efecto al reflejo y conserva el paisaje circundante."
+    },
+    {
+      "id": "prismtriptych",
+      "name": "Retrato dividido por prisma",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Fotografía al sujeto a través de un prisma que produce tres facetas parciales de la misma escena. Conserva el rostro principal legible, refracciones coherentes y separación cromática localizada; evita tres rostros completos no solicitados."
+    },
+    {
+      "id": "kaleidoscopeportrait",
+      "name": "Retrato caleidoscópico",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Organiza fragmentos de un retrato en un patrón radial de espejos. Conserva un motivo central reconocible, repite las facetas con simetría precisa y controla la cantidad de repeticiones para evitar ruido visual."
+    },
+    {
+      "id": "dichroicreflection",
+      "name": "Reflejos de vidrio dicroico",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Sitúa un objeto frente a placas de vidrio dicroico con reflejos que varían según ángulo. Usa colores complementarios localizados y brillos realistas, sin teñir de manera uniforme toda la escena ni cambiar el material del objeto."
+    },
+    {
+      "id": "waterglassrefraction",
+      "name": "Refracción en vaso de agua",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Coloca un vaso de agua entre cámara y sujeto para producir desplazamientos ópticos visibles en su interior. Mantén la línea del líquido, la curvatura del recipiente y el resto del sujeto sin deformaciones fuera del vidrio."
+    },
+    {
+      "id": "frostedglassoutline",
+      "name": "Silueta tras vidrio esmerilado",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Retrata una silueta suave detrás de vidrio esmerilado, con detalles que se difuminan más al alejarse de la superficie. Conserva contorno y luz ambiental y evita transformar el vidrio en niebla flotante."
+    },
+    {
+      "id": "rainwindowbokeh",
+      "name": "Ventana lluviosa con bokeh",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Enfoca gotas adheridas a una ventana y deja al sujeto o ciudad del otro lado suavemente desenfocado. Usa pequeñas refracciones dentro de las gotas, evita duplicaciones del sujeto y conserva el ambiente nocturno o diurno indicado."
+    },
+    {
+      "id": "beveledglasssplit",
+      "name": "Fragmentación por vidrio biselado",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Enmarca una escena con cristal biselado que desplaza fragmentos únicamente cerca de los bordes. Conserva el centro nítido y los ángulos de refracción consistentes con la forma de las facetas."
+    },
+    {
+      "id": "keyholeframe",
+      "name": "Vista por una cerradura",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Compón una escena ficticia observada mediante una cerradura, con máscara oscura de forma reconocible, interior bien expuesto y perspectiva estrecha. Mantén el sujeto visible y evita añadir detalles privados o contextos no indicados."
+    },
+    {
+      "id": "throughcurtainfold",
+      "name": "Entre pliegues de cortina",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Encuadra al sujeto a través de un espacio entre cortinas desenfocadas, con luz filtrada y bordes suaves. Mantén la habitación visible a través de la abertura y evita cubrir el rostro o alterar la pose."
+    },
+    {
+      "id": "throughwaterline",
+      "name": "Perspectiva mitad agua mitad aire",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Crea una toma dividida por la superficie del agua: parte de la escena bajo el agua y parte sobre ella. Ajusta refracción, contraste y color en ambas mitades y conserva continuidad geométrica del sujeto al cruzar la línea."
+    },
+    {
+      "id": "undericeview",
+      "name": "Vista desde debajo del hielo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Sitúa la cámara bajo una capa de hielo translúcido mirando hacia la luz exterior. Muestra burbujas atrapadas y grietas superficiales con profundidad, conserva la orientación del paisaje visible y distingue hielo de agua líquida."
+    },
+    {
+      "id": "throughcrystalball",
+      "name": "Escena dentro de esfera óptica",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Fotografía una esfera de cristal que refracta un paisaje invertido dentro de ella. Mantén el fondo en orientación normal, reflejos del entorno en la superficie y una transición clara en el borde de la esfera."
+    },
+    {
+      "id": "periscopeview",
+      "name": "Perspectiva de periscopio",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa un encuadre elevado visto mediante un sistema óptico ficticio, con marco discreto y vista por encima de un obstáculo. Mantén proporciones naturales del paisaje y evita introducir elementos de vigilancia reales o identificadores privados."
+    },
+    {
+      "id": "lowmacroangle",
+      "name": "Ángulo macro a nivel del suelo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Sitúa la cámara a pocos centímetros del suelo y enfoca un objeto pequeño con el fondo de gran escala. Emplea perspectiva baja, textura visible del suelo y desenfoque gradual, sin distorsionar artificialmente el objeto."
+    },
+    {
+      "id": "verticaldropview",
+      "name": "Vista vertical al vacío",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Compón una vista hacia abajo desde un punto elevado, con líneas arquitectónicas que convergen hacia el fondo y referencias de escala. Conserva el horizonte fuera de cuadro, evita deformar elementos y presenta la escena sin sugerir conductas peligrosas."
+    },
+    {
+      "id": "orthographicillusion",
+      "name": "Perspectiva ortográfica ilusoria",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa objetos tridimensionales en una vista sin convergencia aparente de líneas paralelas. Usa proporciones constantes, iluminación lateral y sombras para comunicar volumen, sin convertir el resultado en un plano técnico validado."
+    },
+    {
+      "id": "telephotomoonalign",
+      "name": "Luna comprimida por teleobjetivo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Alinea la luna aparente con un sujeto o edificio lejano mediante una composición de teleobjetivo. Mantén la iluminación nocturna coherente y una escala artística plausible; no afirmes que el tamaño corresponde a una medición astronómica real."
+    },
+    {
+      "id": "wideangleforeground",
+      "name": "Primer plano gran angular extremo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Coloca un elemento de primer plano muy cerca de la cámara y conserva el resto de la escena visible con perspectiva exagerada. Controla la deformación en bordes y preserva el rostro si se usa una referencia humana."
+    },
+    {
+      "id": "vanishingpointtunnel",
+      "name": "Túnel de fuga central",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Enfatiza un único punto de fuga en un túnel con ritmo repetitivo de luces y estructuras. Alinea líneas paralelas hacia el centro, conserva escala decreciente y evita deformaciones en los bordes."
+    },
+    {
+      "id": "vertigodollyframe",
+      "name": "Efecto vértigo cinematográfico",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Diseña una imagen que simule la sensación de un dolly zoom: sujeto con tamaño estable y fondo cuya perspectiva parece estirarse. Mantén el sujeto nítido y usa distorsión controlada del entorno; no afirmes que una imagen fija realiza un movimiento real."
+    },
+    {
+      "id": "anamorphicstretch",
+      "name": "Ilusión anamórfica",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Diseña un motivo extendido sobre una superficie que solo se lee correctamente desde un ángulo oblicuo. Muestra el punto de vista adecuado y conserva la continuidad del motivo a través de los planos; no presentes una imagen conceptual como plantilla calibrada."
+    },
+    {
+      "id": "shadowalternateform",
+      "name": "Sombra con forma alternativa",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Haz que la sombra de un objeto forme una silueta distinta reconocible, como una ilusión artística de teatro de sombras. Conserva una dirección de luz clara y diferencia el objeto real de su sombra sin añadir contornos gráficos arbitrarios."
+    },
+    {
+      "id": "negativegapfigure",
+      "name": "Figura en espacio negativo",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Organiza objetos de manera que el espacio vacío entre ellos revele una figura reconocible. Mantén los objetos completos, controla sus bordes y usa contraste suficiente para que ambas lecturas funcionen."
+    },
+    {
+      "id": "moirereveal",
+      "name": "Ilusión de muaré",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Superpone dos tramas geométricas finas con pequeñas diferencias de orientación para producir bandas de interferencia. Mantén las líneas limpias y el patrón legible, evita que el efecto invada detalles del sujeto no solicitados."
+    },
+    {
+      "id": "chromaticedgeoptics",
+      "name": "Aberración cromática localizada",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Simula franjas cromáticas discretas en bordes de alto contraste y periferia óptica. Mantén el centro nítido, respeta la dirección de las franjas y evita un desplazamiento global del color o duplicación de rasgos."
+    },
+    {
+      "id": "lightfieldlayers",
+      "name": "Capas de campo luminoso",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Compón la escena en planos de profundidad claramente separados mediante desenfoque progresivo y paralaje sugerido. Mantén oclusiones correctas y evita bordes recortados, halos artificiales o cambios de identidad."
+    },
+    {
+      "id": "exposureblueprintportrait",
+      "name": "Doble exposición de plano técnico",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Integra líneas de un plano técnico conceptual dentro del contorno del sujeto u objeto. Mantén el fondo limpio, el perfil reconocible y las líneas en escala visual coherente; no añadas cotas inventadas ni presentes el resultado como documento técnico verificado."
+    },
+    {
+      "id": "multipleghostmotion",
+      "name": "Estelas de exposición múltiple",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Representa varias posiciones semitransparentes del mismo sujeto a lo largo de una trayectoria de movimiento. Mantén una figura principal nítida, separación temporal sugerida y proporciones coherentes en cada repetición."
+    },
+    {
+      "id": "timefoldscene",
+      "name": "Escena de tiempo plegado",
+      "cat": "Perspectivas imposibles y efectos ópticos",
+      "prompt": "Integra dos momentos del mismo lugar en una composición con transición espacial continua, por ejemplo amanecer y noche. Conserva geometría y objetos permanentes, ajusta sombras por región y evita cambios de perspectiva incompatibles."
+    }
+  ]
+}
