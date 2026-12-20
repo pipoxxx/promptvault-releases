@@ -304,6 +304,86 @@
       "count": 500,
       "size": 240283,
       "sha256": "b9e54b82f917e04ae08a6f9459f78d69c8e78646acf5757c90d6c76bc07717fe"
+    },
+    {
+      "id": "nexus-mega3-viral-es-001",
+      "name": "Nexus Viral · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 270042,
+      "sha256": "0712baa66fe82a8551a10c195565a8872447156115e3f74437f6812334e64720"
+    },
+    {
+      "id": "nexus-mega3-impossible-es-001",
+      "name": "Nexus Impossible · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 280677,
+      "sha256": "fa95c8f1c444101016868acafa8d331cf768af1a9c22cb02bd96d04bdfcab6b1"
+    },
+    {
+      "id": "nexus-mega3-cinematic-es-001",
+      "name": "Nexus Cinematic · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 271900,
+      "sha256": "ab98ddee20337dff54f756def5ce6f28779bd9d35869039fbf4c64b5649cec42"
+    },
+    {
+      "id": "nexus-mega3-pet-es-001",
+      "name": "Nexus Pet Universe · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 278997,
+      "sha256": "494316378c7ce497cb1673b80ec87a654402f35f898fdbf9f17addcfe31c69ac"
+    },
+    {
+      "id": "nexus-mega3-edit-es-001",
+      "name": "Nexus Master Edit · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 323747,
+      "sha256": "63bafd3c592b3ff4168b3ff955138df9cbe56c722ad86271503a1e706c66b57b"
+    },
+    {
+      "id": "nexus-mega3-print-es-001",
+      "name": "Nexus 3D Lab · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 294868,
+      "sha256": "327bc7724c3ca2d84c68a0f49295bd8309a86e8aaf0329a619bbee3b0dd8b7d4"
+    },
+    {
+      "id": "nexus-mega3-character-es-001",
+      "name": "Nexus Character · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 278825,
+      "sha256": "530e2b14a76ca7f4fa4a3917e69401c8f9c571198025821a580f06db2b9eaab9"
+    },
+    {
+      "id": "nexus-mega3-pro-es-001",
+      "name": "Nexus Professional · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 275197,
+      "sha256": "ca8eca4fee1a6e8c6fe05e9c510152ecce57fc0bbdc4e19891b65fc2de30ba52"
+    },
+    {
+      "id": "nexus-mega3-fusion-es-001",
+      "name": "Nexus Fusion · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 271944,
+      "sha256": "503750c62b6ee8bb44058ac15c242f8e5cbd0a90a735f64c0acb5b57d1610c36"
+    },
+    {
+      "id": "nexus-mega3-experimental-es-001",
+      "name": "Nexus Experimental · Vol. 3",
+      "version": 1,
+      "count": 500,
+      "size": 269681,
+      "sha256": "2f93e80e500b2cb53be82ac522bcb259b7f75dd031d92f0e2a0351133efc8489"
     }
   ]
 }
