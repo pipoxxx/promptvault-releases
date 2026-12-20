@@ -16,6 +16,38 @@
       "count": 500,
       "size": 273682,
       "sha256": "d47ccab954ad75b4c39c6dcb80fa8bdcac29328eb6408f26243d48ea91b78c75"
+    },
+    {
+      "id": "nexus-creative-images-es-001",
+      "name": "Nexus Creative Images · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 197755,
+      "sha256": "5c4c5b7017a58a6397aa2446c0a2844913edd43e340cd6c79586d52b29702b32"
+    },
+    {
+      "id": "nexus-video-studio-es-001",
+      "name": "Nexus Video Studio · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 197934,
+      "sha256": "cf7980b3351523a3af5ee782e8694f053db506e77d822a92146aa12655acddc2"
+    },
+    {
+      "id": "nexus-productivity-business-es-001",
+      "name": "Nexus Productivity & Business · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 208554,
+      "sha256": "f1b2de4faa619b3e1bebea63fd3a6b67ba912244d5fd745c784f52e771ac8432"
+    },
+    {
+      "id": "nexus-design-3d-es-001",
+      "name": "Nexus Design & 3D · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 192780,
+      "sha256": "9ac066ef81aac6d41ba6b5c4d4b029eec6f22f08b8798ea6bf302c13448a0a62"
     }
   ]
 }
