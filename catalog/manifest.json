@@ -48,6 +48,14 @@
       "count": 500,
       "size": 192780,
       "sha256": "9ac066ef81aac6d41ba6b5c4d4b029eec6f22f08b8798ea6bf302c13448a0a62"
+    },
+    {
+      "id": "nexus-optical-perspectives-es-001",
+      "name": "Nexus Optical Perspectives · 57 en español",
+      "version": 1,
+      "count": 57,
+      "size": 23654,
+      "sha256": "916b8ab6029783a2bc4f01722954a44d0cdfa4174925bc7702836cd5012f2bd8"
     }
   ]
 }
