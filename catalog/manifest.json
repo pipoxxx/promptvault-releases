@@ -224,6 +224,86 @@
       "count": 500,
       "size": 266833,
       "sha256": "a47be89c50394bc1de265e032ff4bfc08d376897be9310209955e564a6a5ffd8"
+    },
+    {
+      "id": "nexus-expansion2-video-es-001",
+      "name": "Nexus Expansion II · Video narrativo · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 240125,
+      "sha256": "4b9d84638109dbebc0c7fa7a48a5288b07a0b56b4c56b5820290e19c669e82b7"
+    },
+    {
+      "id": "nexus-expansion2-camera-es-001",
+      "name": "Nexus Expansion II · Movimiento de cámara · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 245882,
+      "sha256": "1aace3cfbc81e340732b4bd52b04885b88876b892059f6ab2e2484bcb8c9a8b3"
+    },
+    {
+      "id": "nexus-expansion2-transfer-es-001",
+      "name": "Nexus Expansion II · Transferencia visual · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 261983,
+      "sha256": "f2e54f286d8bcf1e35369c2b255ad2b768ac538eccfca5a3ff201573db42fa01"
+    },
+    {
+      "id": "nexus-expansion2-optics-es-001",
+      "name": "Nexus Expansion II · Óptica experimental · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 228381,
+      "sha256": "29990938fcfeb62d318b4268d04e503836f4a6851c42b988698f335056e22c13"
+    },
+    {
+      "id": "nexus-expansion2-restore-es-001",
+      "name": "Nexus Expansion II · Restauración · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 253625,
+      "sha256": "584040592df85012de09321ddf192eab7ec431139f1ad8fd3de855287d632f8f"
+    },
+    {
+      "id": "nexus-expansion2-maker-es-001",
+      "name": "Nexus Expansion II · Diseño para fabricación · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 241685,
+      "sha256": "3e0a6e51c79d7b9288be087586e223a0d5123d2fd54cb5e3744f56a4e718bdc4"
+    },
+    {
+      "id": "nexus-expansion2-photo-es-001",
+      "name": "Nexus Expansion II · Fotografía avanzada · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 211780,
+      "sha256": "d7f41ddde5e98a1c4ae9496ac34ce7e3553ce0169f9d40692e1b7f4c031f66b4"
+    },
+    {
+      "id": "nexus-expansion2-surreal-es-001",
+      "name": "Nexus Expansion II · Composición surrealista · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 224436,
+      "sha256": "2e8fb5f3de6a08a74914feb7210c6ad1f5ff7a656a7d7dfca366bfb55cb2ec40"
+    },
+    {
+      "id": "nexus-expansion2-references-es-001",
+      "name": "Nexus Expansion II · Referencias múltiples · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 264887,
+      "sha256": "7a6b757ced618685c298beee281157e269aa15a8436d942ecf5d82c5ce385ef6"
+    },
+    {
+      "id": "nexus-expansion2-vfx-es-001",
+      "name": "Nexus Expansion II · Efectos cinematográficos · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 240283,
+      "sha256": "b9e54b82f917e04ae08a6f9459f78d69c8e78646acf5757c90d6c76bc07717fe"
     }
   ]
 }
