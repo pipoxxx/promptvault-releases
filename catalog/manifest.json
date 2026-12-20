@@ -144,6 +144,86 @@
       "count": 500,
       "size": 256276,
       "sha256": "7e89d131245b10dee10618c5d82dde4b3620f82179a7b5464c9024c564587390"
+    },
+    {
+      "id": "nexus-expansion-photo-es-001",
+      "name": "Nexus Expansion · Fotografía · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 230519,
+      "sha256": "5e201de9f1ae813870c5d84cae8e4b3152413bc06625edca7030575dd9a393f2"
+    },
+    {
+      "id": "nexus-expansion-optics-es-001",
+      "name": "Nexus Expansion · Perspectivas imposibles y efectos ópticos · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 264951,
+      "sha256": "47003cbaf7a38453e292a2e179255f1df5cd563b18c6d3316c276dabcf70d3ff"
+    },
+    {
+      "id": "nexus-expansion-pets-es-001",
+      "name": "Nexus Expansion · Pet Studio · Mascotas · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 253529,
+      "sha256": "b1258fb573997d43c97798f2e9e5dd01e8a6c485436c0deff26af2bda0136f3c"
+    },
+    {
+      "id": "nexus-expansion-cinema-es-001",
+      "name": "Nexus Expansion · Escenas de cine · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 249024,
+      "sha256": "c7fb4a2d4ad5787e9c0bc2b4e327a71faba63858e77af0109766a6f5fe1ee876"
+    },
+    {
+      "id": "nexus-expansion-portrait-es-001",
+      "name": "Nexus Expansion · Retratos y selfis · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 260828,
+      "sha256": "86735cf9cbe59b922213cc0f54e8d76f8f5ffba5c27625850925002b1407083b"
+    },
+    {
+      "id": "nexus-expansion-fantasy-es-001",
+      "name": "Nexus Expansion · Fantasía e historia · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 268030,
+      "sha256": "f270c4424bb03f3f14c125cce08a22d80735c7771a72aa9c3a835cf860ce6095"
+    },
+    {
+      "id": "nexus-expansion-future-es-001",
+      "name": "Nexus Expansion · Ciencia ficción y tecnología · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 267439,
+      "sha256": "116dde4b062075e1af7017e6a62fa08822b634dd83d56a97f182d0268b07404e"
+    },
+    {
+      "id": "nexus-expansion-couple-es-001",
+      "name": "Nexus Expansion · Familia y recuerdos · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 259928,
+      "sha256": "9bd4a5c6b8320407e7cab82bf1e7b773cba2d481b5b93178488dbb8e57dbac91"
+    },
+    {
+      "id": "nexus-expansion-design-es-001",
+      "name": "Nexus Expansion · Impresión 3D · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 288622,
+      "sha256": "f12881fc2afea1f1f128a7fe26eb8c00680c3ec6d0f80a93b29cb88a7204a5a8"
+    },
+    {
+      "id": "nexus-expansion-product-es-001",
+      "name": "Nexus Expansion · Fotografía de producto · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 266833,
+      "sha256": "a47be89c50394bc1de265e032ff4bfc08d376897be9310209955e564a6a5ffd8"
     }
   ]
 }
