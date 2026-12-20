@@ -1,0 +1,13 @@
+{
+  "schema": "promptvault-catalog-v1",
+  "packs": [
+    {
+      "id": "nexus-starter-es-001",
+      "name": "Nexus Starter · 100 en español",
+      "version": 1,
+      "count": 100,
+      "size": 33256,
+      "sha256": "a866e2ba6c7113b3e53cedf84ab2118c9fe4b369c6bf016d2da2d4dab680d9f4"
+    }
+  ]
+}
