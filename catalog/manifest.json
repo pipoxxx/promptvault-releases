@@ -384,6 +384,86 @@
       "count": 500,
       "size": 269681,
       "sha256": "2f93e80e500b2cb53be82ac522bcb259b7f75dd031d92f0e2a0351133efc8489"
+    },
+    {
+      "id": "nexus-mega4-hyperrealism-es-001",
+      "name": "Nexus Hyperrealism · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 224830,
+      "sha256": "8392c138ac197aa4554a53f300665d7201baa9baac7834073b695e2b2a4ca951"
+    },
+    {
+      "id": "nexus-mega4-transformation-es-001",
+      "name": "Nexus Transformation · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 233834,
+      "sha256": "ead7bc871c0125003d7b16953eb012aa77a8cb00c0b27735f8db4a1910f74d68"
+    },
+    {
+      "id": "nexus-mega4-viral-es-001",
+      "name": "Nexus Viral Photography · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 236613,
+      "sha256": "9860dd2323702c34bbc31d63f70b94a3210ed571f4a08af837d3e70b181d1b76"
+    },
+    {
+      "id": "nexus-mega4-pets-es-001",
+      "name": "Nexus Pet Adventures · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 238974,
+      "sha256": "67cc4b99bb7480522578c81c6e343e2ff29ec3c2b2df1e5a5385065838f3cc8a"
+    },
+    {
+      "id": "nexus-mega4-multiverse-es-001",
+      "name": "Nexus Multiverse · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 248776,
+      "sha256": "d57ea21d080e51a8841ece736687780bc729cea1074adf494931d986b5c9110e"
+    },
+    {
+      "id": "nexus-mega4-identity-es-001",
+      "name": "Nexus Identity Lock PRO · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 274681,
+      "sha256": "4dbc569c3c950989afe0eed01a3c0ea3e04c0ede3a4311acdd405600f284cd95"
+    },
+    {
+      "id": "nexus-mega4-collectibles-es-001",
+      "name": "Nexus 3D Collectibles · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 270683,
+      "sha256": "2ac2e6e5b7d48b7f4101bb1209be47358344d6c9c45bc8d3989af8424bd43e41"
+    },
+    {
+      "id": "nexus-mega4-advertising-es-001",
+      "name": "Nexus Premium Advertising · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 243286,
+      "sha256": "806dda3d80a569ca4754b6e4f6d5cf8c14b84b8a7906fad346aa0d04011ea82f"
+    },
+    {
+      "id": "nexus-mega4-video-es-001",
+      "name": "Nexus Cinematic Video · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 244226,
+      "sha256": "08892c3694cea9ccb7164457d4c158f64308de7ccec91e253b089b37abe095b4"
+    },
+    {
+      "id": "nexus-mega4-experiments-es-001",
+      "name": "Nexus Visual Experiments · Vol. 4",
+      "version": 1,
+      "count": 500,
+      "size": 237935,
+      "sha256": "4350b46e4bc044ca9bfcba13bb9015ce90697627e50040d4e883ec9342584224"
     }
   ]
 }
