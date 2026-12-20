@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-starter-es-001",
+  "name": "Nexus Starter · 100 en español",
+  "author": "PIPOX.LAB / contenido original asistido por IA",
+  "source": "Colección original desarrollada para PromptVault; no importada de repositorios externos.",
+  "license": "Contenido original para uso en PromptVault",
+  "prompts": [
+    {
+      "id": "weeklyfocusmap",
+      "name": "Mapa semanal de prioridades",
+      "cat": "Productividad personal",
+      "prompt": "Convierte mis pendientes en un plan semanal con tres resultados esenciales, bloques de trabajo y un margen para imprevistos. Señala dependencias y qué posponer; no asignes horas que no indiqué."
+    },
+    {
+      "id": "meetingdecisionlog",
+      "name": "Registro de decisiones",
+      "cat": "Productividad personal",
+      "prompt": "A partir de notas de reunión separa decisiones confirmadas, asuntos abiertos, responsables y fechas. Marca lo no indicado como pendiente y entrega una tabla seguida de un resumen de cinco líneas."
+    },
+    {
+      "id": "inboxtriageplan",
+      "name": "Clasificar bandeja de entrada",
+      "cat": "Productividad personal",
+      "prompt": "Clasifica los mensajes que pegue por urgencia e impacto. Propón responder, delegar, archivar o investigar, explica el criterio y redacta respuestas solo para los que lo necesitan."
+    },
+    {
+      "id": "projectpremortem",
+      "name": "Premortem de proyecto",
+      "cat": "Productividad personal",
+      "prompt": "Supón que el proyecto descrito fracasó. Identifica causas plausibles, señales tempranas, medidas preventivas y responsables sugeridos. Distingue hipótesis de hechos y prioriza por impacto y probabilidad."
+    },
+    {
+      "id": "constraintplanner",
+      "name": "Plan con restricciones",
+      "cat": "Productividad personal",
+      "prompt": "Diseña un plan para el objetivo indicado respetando presupuesto, plazo y recursos disponibles. Compara dos alternativas, identifica cuellos de botella y ofrece un primer paso ejecutable."
+    },
+    {
+      "id": "knowledgehandoff",
+      "name": "Traspaso de conocimiento",
+      "cat": "Productividad personal",
+      "prompt": "Convierte mis notas en una guía de traspaso con contexto, procedimientos, accesos que deben solicitarse, errores frecuentes y lista de comprobación. No incluyas contraseñas ni inventes accesos."
+    },
+    {
+      "id": "quarterretro",
+      "name": "Retrospectiva trimestral",
+      "cat": "Productividad personal",
+      "prompt": "Analiza los objetivos y resultados proporcionados. Separa logros, desviaciones, causas comprobadas y supuestas; propone tres experimentos medibles para el próximo trimestre."
+    },
+    {
+      "id": "readingactionnotes",
+      "name": "Lectura a acciones",
+      "cat": "Productividad personal",
+      "prompt": "Resume las ideas del texto que adjunto y convierte cada idea relevante en una acción o pregunta de reflexión. Diferencia citas de interpretación y no atribuyas al autor ideas ausentes."
+    },
+    {
+      "id": "choicetradeoffgrid",
+      "name": "Matriz de alternativas",
+      "cat": "Productividad personal",
+      "prompt": "Compara las opciones que entregue usando criterios y ponderaciones explícitos. Explica cómo cambia la elección al variar los pesos e identifica datos faltantes antes de recomendar."
+    },
+    {
+      "id": "personalprocessaudit",
+      "name": "Auditoría de rutina",
+      "cat": "Productividad personal",
+      "prompt": "Analiza la rutina descrita e identifica pasos redundantes, decisiones repetitivas y oportunidades de automatización. Devuelve una rutina simplificada y una forma de medir si mejora."
+    },
+    {
+      "id": "audiencehypothesis",
+      "name": "Hipótesis de audiencia",
+      "cat": "Marketing estratégico",
+      "prompt": "Construye segmentos hipotéticos a partir de mi oferta y datos disponibles. Para cada uno define problema, lenguaje, objeciones y una prueba para validarlo; no inventes investigación de mercado."
+    },
+    {
+      "id": "messagehouse",
+      "name": "Casa de mensajes",
+      "cat": "Marketing estratégico",
+      "prompt": "Define una promesa central, tres pilares de comunicación y evidencias necesarias. Adapta el tono a la audiencia indicada y separa afirmaciones verificadas de aspiracionales."
+    },
+    {
+      "id": "launchchannelmap",
+      "name": "Plan de canales de lanzamiento",
+      "cat": "Marketing estratégico",
+      "prompt": "Crea un plan de lanzamiento por fases con objetivo, pieza, canal, responsable sugerido y métrica. Ajusta a los recursos y no atribuyas alcance o conversiones sin datos."
+    },
+    {
+      "id": "landingfrictionaudit",
+      "name": "Auditoría de landing",
+      "cat": "Marketing estratégico",
+      "prompt": "Evalúa el texto de la página aportada: claridad, objeciones, evidencias, llamadas a la acción y coherencia. Prioriza correcciones y muestra una versión revisada sin inventar testimonios."
+    },
+    {
+      "id": "creativebriefab",
+      "name": "Brief para prueba A/B",
+      "cat": "Marketing estratégico",
+      "prompt": "Diseña dos variantes de una pieza publicitaria que cambien una sola variable relevante. Define hipótesis, métrica, criterio de éxito y posibles factores de confusión."
+    },
+    {
+      "id": "customerobjectionmap",
+      "name": "Mapa de objeciones",
+      "cat": "Marketing estratégico",
+      "prompt": "Agrupa las objeciones reales proporcionadas y redacta respuestas transparentes basadas en evidencia. Señala las que requieren cambios de producto en vez de argumentos comerciales."
+    },
+    {
+      "id": "brandvoiceexamples",
+      "name": "Manual de tono de marca",
+      "cat": "Marketing estratégico",
+      "prompt": "A partir de muestras de marca define rasgos del tono, palabras preferidas y prohibidas, ejemplos antes y después, y reglas para situaciones sensibles."
+    },
+    {
+      "id": "contentrepurposeladder",
+      "name": "Reciclaje multiformato",
+      "cat": "Marketing estratégico",
+      "prompt": "Transforma el contenido original en una publicación breve, guion de video, correo y carrusel. Mantén los hechos y adapta estructura a cada formato sin prometer resultados."
+    },
+    {
+      "id": "campaignpostmortem",
+      "name": "Análisis de campaña",
+      "cat": "Marketing estratégico",
+      "prompt": "Evalúa los resultados que entregue frente al objetivo. Distingue métricas de alcance y conversión, explica límites de atribución y propone próximos experimentos."
+    },
+    {
+      "id": "productfaqwriter",
+      "name": "Preguntas frecuentes de producto",
+      "cat": "Marketing estratégico",
+      "prompt": "Redacta preguntas frecuentes usando solo características y políticas proporcionadas. Identifica información faltante, evita promesas no respaldadas y organiza por compra, uso y soporte."
+    },
+    {
+      "id": "reprobugreport",
+      "name": "Informe reproducible de error",
+      "cat": "Desarrollo y programación",
+      "prompt": "Convierte el fallo descrito en un reporte con entorno, pasos mínimos, comportamiento esperado y observado, evidencia y criterios de aceptación. No inventes logs ni declares causa sin pruebas."
+    },
+    {
+      "id": "legacyrefactorplan",
+      "name": "Plan de refactorización",
+      "cat": "Desarrollo y programación",
+      "prompt": "Analiza el código entregado y plantea refactorizaciones incrementales que preserven comportamiento. Prioriza pruebas de regresión, dependencias y reversibilidad; no cambies APIs sin justificar."
+    },
+    {
+      "id": "apicontractreview",
+      "name": "Revisión de contrato API",
+      "cat": "Desarrollo y programación",
+      "prompt": "Revisa el contrato aportado: campos, tipos, errores, paginación, autenticación y compatibilidad. Devuelve inconsistencias, ejemplos válidos y casos límite sin inventar endpoints."
+    },
+    {
+      "id": "unitboundarycases",
+      "name": "Casos límite unitarios",
+      "cat": "Desarrollo y programación",
+      "prompt": "Para la función proporcionada identifica clases de equivalencia y valores frontera. Escribe pruebas en el framework indicado y diferencia comportamiento especificado de supuestos."
+    },
+    {
+      "id": "releasegatecheck",
+      "name": "Control previo a publicación",
+      "cat": "Desarrollo y programación",
+      "prompt": "Crea una lista de verificaciones para el lanzamiento descrito: compilación, migraciones, permisos, privacidad, compatibilidad, rollback y pruebas de humo. Marca estados desconocidos."
+    },
+    {
+      "id": "accessibilityauditui",
+      "name": "Auditoría de accesibilidad UI",
+      "cat": "Desarrollo y programación",
+      "prompt": "Revisa la interfaz aportada por teclado, foco, contraste, etiquetas y tamaños táctiles. No declares conformidad normativa sin mediciones; entrega problemas reproducibles y correcciones."
+    },
+    {
+      "id": "dataformatmigration",
+      "name": "Migración de formato de datos",
+      "cat": "Desarrollo y programación",
+      "prompt": "Diseña una migración entre los esquemas entregados con validación, versionado, respaldo, idempotencia y pruebas de ida y vuelta. Identifica campos que podrían perder información."
+    },
+    {
+      "id": "performanceprofilingplan",
+      "name": "Plan de medición de rendimiento",
+      "cat": "Desarrollo y programación",
+      "prompt": "A partir del síntoma define hipótesis, métricas, herramientas adecuadas al entorno y un experimento reproducible. Distingue medición real de estimaciones y propone criterios de mejora."
+    },
+    {
+      "id": "codeonboardingmap",
+      "name": "Mapa de repositorio",
+      "cat": "Desarrollo y programación",
+      "prompt": "A partir de los archivos proporcionados explica arquitectura, puntos de entrada, flujos y dependencias. Indica cómo ejecutar pruebas si está documentado y qué no se pudo inspeccionar."
+    },
+    {
+      "id": "errorlogtimeline",
+      "name": "Cronología de logs",
+      "cat": "Desarrollo y programación",
+      "prompt": "Ordena los eventos de los logs aportados por tiempo, agrupa errores relacionados y señala la primera anomalía observada. No confundas correlación con causalidad; sugiere verificaciones."
+    },
+    {
+      "id": "csvqualityaudit",
+      "name": "Control de calidad CSV",
+      "cat": "Análisis de datos",
+      "prompt": "Inspecciona los datos que adjunto: tipos, faltantes, duplicados, rangos, codificación y consistencia. Entrega un informe con ejemplos y reglas de limpieza; no modifiques los originales."
+    },
+    {
+      "id": "metricdictionary",
+      "name": "Diccionario de indicadores",
+      "cat": "Análisis de datos",
+      "prompt": "Define para las métricas proporcionadas fórmula, unidad, fuente, frecuencia, exclusiones y propietario sugerido. Identifica denominadores ambiguos y condiciones de comparación."
+    },
+    {
+      "id": "cohortanalysisbrief",
+      "name": "Diseño de cohortes",
+      "cat": "Análisis de datos",
+      "prompt": "Plantea un análisis de cohortes con evento inicial, periodo, unidad de observación, métrica y tratamiento de censura. Si faltan datos no calcules resultados ficticios."
+    },
+    {
+      "id": "chartcritique",
+      "name": "Crítica de gráfico",
+      "cat": "Análisis de datos",
+      "prompt": "Evalúa el gráfico adjunto por escala, unidades, etiquetas, comparación y lectura. Señala interpretaciones engañosas y propone una alternativa apropiada sin alterar datos."
+    },
+    {
+      "id": "spreadsheetreconcile",
+      "name": "Conciliación de tablas",
+      "cat": "Análisis de datos",
+      "prompt": "Compara las dos tablas proporcionadas usando claves explícitas. Separa coincidencias, faltantes, duplicados y diferencias; indica tolerancias y entrega un resumen auditable."
+    },
+    {
+      "id": "samplebiasreview",
+      "name": "Revisión de sesgo muestral",
+      "cat": "Análisis de datos",
+      "prompt": "Evalúa selección, cobertura, no respuesta, tamaño de muestra y variables de confusión según el estudio descrito. Distingue limitaciones demostradas de posibles riesgos."
+    },
+    {
+      "id": "forecastassumptionregister",
+      "name": "Registro de supuestos de pronóstico",
+      "cat": "Análisis de datos",
+      "prompt": "Organiza supuestos, fuentes, rango plausible y sensibilidad de un pronóstico. Diseña escenarios y señala qué datos permitirían validarlos; no presentes proyecciones como hechos."
+    },
+    {
+      "id": "surveycodingframework",
+      "name": "Codificación de respuestas abiertas",
+      "cat": "Análisis de datos",
+      "prompt": "Propón un libro de códigos a partir de las respuestas entregadas, con definición, criterios de inclusión, ejemplos y opción de múltiples etiquetas. Señala ambigüedades y protege datos personales."
+    },
+    {
+      "id": "dashboardmetricstory",
+      "name": "Narrativa de indicadores",
+      "cat": "Análisis de datos",
+      "prompt": "Resume el tablero aportado con cambios relevantes, base de comparación y posibles explicaciones. Separa observaciones de hipótesis y ofrece preguntas de seguimiento."
+    },
+    {
+      "id": "dataqueryreview",
+      "name": "Revisión lógica de consulta",
+      "cat": "Análisis de datos",
+      "prompt": "Revisa la consulta SQL y esquema aportados para detectar uniones que multiplican filas, filtros, nulos y agregaciones. Sugiere comprobaciones con recuentos; no simules ejecución."
+    },
+    {
+      "id": "shipmentdocumentcheck",
+      "name": "Revisión documental de embarque",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Cruza los documentos aportados por identificación, cantidades, pesos, fechas y partes. Reporta discrepancias en una tabla y marca faltantes; no certifiques cumplimiento legal."
+    },
+    {
+      "id": "landedcostmodel",
+      "name": "Modelo de costo de importación",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Organiza precio, transporte, seguro, aranceles, impuestos y gastos locales con moneda y supuestos explícitos. Distingue valores confirmados de estimaciones y no inventes tasas vigentes."
+    },
+    {
+      "id": "shipmentexceptionplan",
+      "name": "Plan de incidencias logísticas",
+      "cat": "Comercio exterior y logística",
+      "prompt": "A partir de la incidencia descrita identifica hitos afectados, información que solicitar, opciones de mitigación y responsables sugeridos. No asegures nuevos plazos sin confirmación."
+    },
+    {
+      "id": "supplierquotecompare",
+      "name": "Comparación de cotizaciones",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Homologa cotizaciones aportadas por unidad, moneda, alcance, plazo y condiciones. Señala diferencias no comparables y costos omitidos antes de ordenar alternativas."
+    },
+    {
+      "id": "packinglistreconcile",
+      "name": "Conciliar packing list",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Compara packing list y factura entregados por SKU, bultos, cantidad y peso. Reporta discrepancias y posibles causas como hipótesis; no corrijas documentos originales."
+    },
+    {
+      "id": "customsquestionbrief",
+      "name": "Preparar consulta aduanera",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Redacta una consulta clara a un especialista con descripción de mercancía, origen, destino, uso y documentos disponibles. Lista dudas de clasificación y requisitos sin emitir dictamen."
+    },
+    {
+      "id": "routecontingencygrid",
+      "name": "Contingencias de transporte",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Compara rutas y modos descritos por plazo, costo, transbordos, restricciones y riesgos. Indica evidencia faltante y alternativas de contingencia sin inventar disponibilidad."
+    },
+    {
+      "id": "warehousehandoff",
+      "name": "Entrega a bodega",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Genera una lista de recepción con identificación, estado, conteo, temperatura si aplica y registro de incidencias. Asigna responsables sugeridos y conserva trazabilidad."
+    },
+    {
+      "id": "tradeemaildraft",
+      "name": "Correo de coordinación logística",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Redacta un correo profesional basado en los datos de envío proporcionados, indicando acción solicitada, plazo confirmado, documentos y preguntas pendientes. No inventes números ni compromisos."
+    },
+    {
+      "id": "logisticskpidictionary",
+      "name": "Indicadores logísticos",
+      "cat": "Comercio exterior y logística",
+      "prompt": "Diseña un diccionario de indicadores de entregas, daños, costos y tiempos, con fórmula, unidad, periodo y exclusiones. No inventes resultados; explica cómo obtener los datos."
+    },
+    {
+      "id": "rackfocusreveal",
+      "name": "Revelación por cambio de foco",
+      "cat": "Video y animación",
+      "prompt": "Genera un plano continuo donde el foco pasa de un elemento cercano al sujeto del fondo. Define inicio y final nítidos, transición gradual, cámara fija y ausencia de deformaciones."
+    },
+    {
+      "id": "productassemblyloop",
+      "name": "Bucle de montaje de producto",
+      "cat": "Video y animación",
+      "prompt": "Anima una secuencia conceptual de piezas que se ensamblan y vuelven al estado inicial. Conserva cantidad, forma y color de piezas, cámara fija y continuidad; no inventes funcionamiento interno no visible."
+    },
+    {
+      "id": "lightshiftportrait",
+      "name": "Retrato con luz cambiante",
+      "cat": "Video y animación",
+      "prompt": "Crea un clip de retrato con el sujeto inmóvil y una luz lateral que pasa de cálida a fría. Preserva facciones, ropa y encuadre; cambia solo la iluminación sin parpadeo."
+    },
+    {
+      "id": "weatherwindowloop",
+      "name": "Bucle de ventana lluviosa",
+      "cat": "Video y animación",
+      "prompt": "Anima gotas deslizándose por una ventana con fondo urbano estable y reflejos sutiles. Mantén movimiento continuo, sin cortes ni cambios de geometría, con cierre visual compatible con el inicio."
+    },
+    {
+      "id": "stopmotionrecipe",
+      "name": "Receta en stop motion",
+      "cat": "Video y animación",
+      "prompt": "Representa una receta aportada mediante tomas cenitales de ingredientes que aparecen en secuencia. Conserva cantidades relativas y orden de pasos, sin sustituir ingredientes ni añadir texto ilegible."
+    },
+    {
+      "id": "objectscalevideo",
+      "name": "Video con escala coherente",
+      "cat": "Video y animación",
+      "prompt": "Muestra el objeto de referencia al lado de una regla o elemento de escala especificado, con movimiento suave de cámara. No atribuyas dimensiones si no se entregan; mantén la relación de tamaños."
+    },
+    {
+      "id": "sceneblockingboard",
+      "name": "Plan de bloqueo de escena",
+      "cat": "Video y animación",
+      "prompt": "Diseña un storyboard de posiciones y movimientos de actores para una escena descrita. Marca eje de cámara, entrada, salida y continuidad espacial; no generes diálogos nuevos salvo solicitud."
+    },
+    {
+      "id": "shadowtimelapse",
+      "name": "Timelapse de sombras",
+      "cat": "Video y animación",
+      "prompt": "Genera un clip de un espacio fijo donde la luz solar y sombras evolucionan gradualmente. Mantén arquitectura y mobiliario constantes, sin saltos ni cambios de exposición bruscos."
+    },
+    {
+      "id": "handgesturecontinuity",
+      "name": "Continuidad de gesto de manos",
+      "cat": "Video y animación",
+      "prompt": "Anima el gesto descrito usando manos de referencia, con movimiento anatómico natural, número constante de dedos, agarre coherente y objeto estable; evita cambios de identidad."
+    },
+    {
+      "id": "shotreverseboard",
+      "name": "Plano y contraplano",
+      "cat": "Video y animación",
+      "prompt": "Crea una hoja de referencia de dos planos de conversación con miradas coherentes, eje espacial constante y luz equivalente. Conserva identidad, vestuario y ubicación de los personajes."
+    },
+    {
+      "id": "petcoatmap",
+      "name": "Mapa de pelaje",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Crea una lámina de referencia de la mascota desde frente, perfil y espalda, manteniendo distribución de manchas, color y rasgos visibles. No inventes marcas ocultas; señala las vistas sin referencia."
+    },
+    {
+      "id": "petseasoncalendar",
+      "name": "Calendario estacional de mascota",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Diseña doce escenas mensuales con la misma mascota, variando ambiente y accesorios seguros. Mantén raza aparente, proporciones y pelaje, y deja espacio para fechas añadidas posteriormente."
+    },
+    {
+      "id": "pettinyadventure",
+      "name": "Aventura miniatura de mascota",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Coloca a la mascota de referencia en un mundo de objetos cotidianos gigantes, con perspectiva baja, escala narrativa y luz suave. Conserva rasgos y evita deformar anatomía."
+    },
+    {
+      "id": "petdetectivecase",
+      "name": "Mascota detective",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Ilustra a la mascota como protagonista de un misterio amable, con pistas visuales y ambiente de novela gráfica. Mantén su identidad y una postura natural; no incluyas texto inventado."
+    },
+    {
+      "id": "petstudiofabric",
+      "name": "Retrato de mascota sobre tela",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Crea un retrato de estudio con fondo de lino, luz difusa y detalle de pelaje. Respeta forma del hocico, ojos y orejas; no humanices ni cambies las marcas."
+    },
+    {
+      "id": "petmatchingpair",
+      "name": "Retrato coordinado de dos mascotas",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Compón las dos mascotas de referencia juntas, distinguiendo sus identidades, tamaños relativos y marcas. Usa iluminación consistente y evita fusionar rasgos o duplicar extremidades."
+    },
+    {
+      "id": "petmedalconcept",
+      "name": "Medalla personalizada de mascota",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Diseña una medalla conceptual con silueta de la mascota, texto aportado y zonas de color bien separadas. No generes un archivo técnico ni afirmes que es imprimible sin revisión."
+    },
+    {
+      "id": "petfairytalehouse",
+      "name": "Mascota en casa de cuento",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Representa a la mascota en una casita ilustrada de cuento con muebles a su escala y luz cálida. Mantén pelaje, proporciones y expresión reconocibles, con elementos no peligrosos."
+    },
+    {
+      "id": "petblackbackground",
+      "name": "Retrato de mascota fondo negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Realiza un retrato con fondo negro, luz de contorno controlada y detalle en ojos y pelaje oscuro. Conserva color natural y evita recortar orejas o alterar el hocico."
+    },
+    {
+      "id": "petpolaroidseries",
+      "name": "Serie instantánea de mascota",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Diseña cuatro fotografías estilo instantánea con momentos cotidianos de la misma mascota. Varía composición y gesto manteniendo identidad, pelaje y escala; deja bordes para texto manual."
+    },
+    {
+      "id": "brandcontrastproof",
+      "name": "Prueba de contraste de marca",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Crea una lámina de aplicación del logotipo aportado sobre fondos claros, oscuros y de color. Mantén geometría exacta y marca casos de bajo contraste como propuestas por revisar."
+    },
+    {
+      "id": "brandmonochrometest",
+      "name": "Prueba monocromática de logotipo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Presenta versiones de un solo color del logotipo, con positivo y negativo. Conserva proporciones y espacios internos; no añadas detalles ni simules archivos vectoriales editables."
+    },
+    {
+      "id": "retailsignfamily",
+      "name": "Familia de señalética comercial",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Diseña un conjunto coherente de señales para un comercio, usando tipografía, iconos y colores aportados. Prioriza lectura a distancia y coloca textos exactos sin inventar nombres."
+    },
+    {
+      "id": "packagingdielineconcept",
+      "name": "Concepto de troquel de empaque",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Crea un boceto plano del envase con paneles, pestañas y áreas gráficas diferenciadas. Indica que es conceptual; dimensiones y tolerancias deben verificarse antes de fabricar."
+    },
+    {
+      "id": "brandphotoguideline",
+      "name": "Guía fotográfica de marca",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Genera una lámina de dirección visual con ejemplos de luz, encuadre, textura, fondos y composición según la identidad aportada. Mantén coherencia y distingue reglas de variantes."
+    },
+    {
+      "id": "seasonalbrandoverlay",
+      "name": "Adaptación estacional de identidad",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Propón una versión temporal de la marca con detalles estacionales periféricos. Conserva logotipo, tipografía y colores principales, evitando reemplazar elementos reconocibles."
+    },
+    {
+      "id": "productlabelhierarchy",
+      "name": "Jerarquía de etiqueta",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Organiza una etiqueta conceptual con nombre, variante e información proporcionada por prioridad. Mantén áreas de reserva para requisitos legales pendientes, sin inventar certificaciones."
+    },
+    {
+      "id": "editorialspreadgrid",
+      "name": "Retícula editorial",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Diseña una doble página con retícula visible, títulos, columnas y zonas de imagen. Usa texto de muestra solo si se solicita y conserva márgenes y consistencia tipográfica."
+    },
+    {
+      "id": "brandiconfamily",
+      "name": "Familia de iconos de marca",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Genera un conjunto coherente de iconos para las funciones indicadas, con mismo grosor, esquinas, cuadrícula y estilo. Prioriza reconocimiento y evita símbolos ambiguos."
+    },
+    {
+      "id": "storewayfindingmap",
+      "name": "Orientación visual en tienda",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Crea una propuesta de señalética y mapa de recorrido usando el plano aportado. No inventes accesos ni rutas de emergencia; diferencia elementos existentes de propuestos."
+    },
+    {
+      "id": "lensreflectioncleanup",
+      "name": "Limpiar reflejo de lente",
+      "cat": "Edición de precisión",
+      "prompt": "Reduce solo el reflejo no deseado marcado en las gafas o lente. Preserva marco, transparencia, ojos y luz de la escena; no reconstruyas rasgos ocultos sin evidencia."
+    },
+    {
+      "id": "seamrepaironly",
+      "name": "Reparación localizada de costura",
+      "cat": "Edición de precisión",
+      "prompt": "Corrige únicamente la discontinuidad de la costura señalada, manteniendo trama, grosor, color y perspectiva de la prenda. No cambies diseño, cuerpo ni fondo."
+    },
+    {
+      "id": "backgroundedgepolish",
+      "name": "Pulir borde de recorte",
+      "cat": "Edición de precisión",
+      "prompt": "Refina solo los bordes del sujeto recortado, conservando pelos finos y transparencias naturales. No cambies el contorno real ni reemplaces el fondo salvo indicación."
+    },
+    {
+      "id": "localwhiteshift",
+      "name": "Balance de blancos localizado",
+      "cat": "Edición de precisión",
+      "prompt": "Corrige la dominante de color únicamente en la región indicada usando referencias neutras visibles. Mantén exposición, textura y resto de la imagen sin cambios."
+    },
+    {
+      "id": "printtextalignment",
+      "name": "Alinear texto impreso",
+      "cat": "Edición de precisión",
+      "prompt": "Corrige posición y perspectiva del texto especificado sobre la superficie de referencia. Conserva contenido exacto, iluminación, material y elementos vecinos; no cambies tipografía salvo solicitud."
+    },
+    {
+      "id": "smallobjectrelocation",
+      "name": "Mover un objeto pequeño",
+      "cat": "Edición de precisión",
+      "prompt": "Traslada únicamente el objeto marcado a la posición indicada, manteniendo escala, orientación y material. Reconstruye la zona liberada de forma coherente y ajusta sombra local."
+    },
+    {
+      "id": "clothingwrinkleedit",
+      "name": "Suavizar arruga de ropa",
+      "cat": "Edición de precisión",
+      "prompt": "Reduce solo las arrugas indicadas en la prenda sin borrar trama, costuras, volumen corporal ni pliegues naturales. Conserva color y patrón de tela."
+    },
+    {
+      "id": "localglarebalance",
+      "name": "Equilibrar brillo localizado",
+      "cat": "Edición de precisión",
+      "prompt": "Reduce el brillo especular excesivo en la zona marcada sin modificar la forma del material. Mantén reflejos que aportan volumen y evita inventar detalles quemados."
+    },
+    {
+      "id": "photoedgeextension",
+      "name": "Extensión controlada de borde",
+      "cat": "Edición de precisión",
+      "prompt": "Amplía el lienzo por el lado indicado conservando todos los píxeles centrales de referencia en lo posible. Prolonga líneas y texturas de forma coherente sin duplicar objetos."
+    },
+    {
+      "id": "objectcolorisolation",
+      "name": "Cambio de color de objeto aislado",
+      "cat": "Edición de precisión",
+      "prompt": "Cambia únicamente el color del objeto señalado al tono indicado, conservando textura, reflejos, sombras y detalles. No tiñas objetos próximos ni el fondo."
+    },
+    {
+      "id": "conceptmisconceptionmap",
+      "name": "Mapa de errores conceptuales",
+      "cat": "Educación visual",
+      "prompt": "Explica el concepto indicado con ejemplos, contraejemplos y errores frecuentes. Distingue niveles de dificultad y termina con tres preguntas de comprobación."
+    },
+    {
+      "id": "lessonvisualsequence",
+      "name": "Secuencia visual didáctica",
+      "cat": "Educación visual",
+      "prompt": "Diseña seis viñetas que expliquen el proceso aportado desde inicio hasta resultado. Mantén orden causal correcto, usa etiquetas breves y marca pasos no especificados."
+    },
+    {
+      "id": "compareconceptcards",
+      "name": "Tarjetas de conceptos comparados",
+      "cat": "Educación visual",
+      "prompt": "Crea tarjetas comparativas de los conceptos dados con definición, diferencias, ejemplo y excepción. Ajusta lenguaje al nivel indicado y no inventes propiedades."
+    },
+    {
+      "id": "readableclassposter",
+      "name": "Póster escolar legible",
+      "cat": "Educación visual",
+      "prompt": "Diseña un póster educativo con título, tres ideas principales e ilustraciones informativas. Usa jerarquía clara y texto exacto aportado; evita decoraciones que dificulten lectura."
+    },
+    {
+      "id": "workedexampleboard",
+      "name": "Pizarra de ejemplo resuelto",
+      "cat": "Educación visual",
+      "prompt": "Organiza un problema aportado en datos, método, cálculos y comprobación. Explica unidades y supuestos; conserva los pasos matemáticos correctos y marca incertidumbre."
+    },
+    {
+      "id": "learningpathdiagnostic",
+      "name": "Ruta de aprendizaje diagnóstica",
+      "cat": "Educación visual",
+      "prompt": "Diseña una evaluación corta de conocimientos previos y una ruta de estudio según respuestas. Define objetivos medibles y ejercicios graduales; no diagnostiques capacidades personales."
+    },
+    {
+      "id": "flashcardretrievalplan",
+      "name": "Plan de recuperación activa",
+      "cat": "Educación visual",
+      "prompt": "Convierte el material entregado en tarjetas de pregunta y respuesta con dificultad graduada. Incluye un ejemplo de aplicación y conserva distinciones importantes de la fuente."
+    },
+    {
+      "id": "labprocedurevisual",
+      "name": "Procedimiento de laboratorio ilustrado",
+      "cat": "Educación visual",
+      "prompt": "Crea un diagrama didáctico basado únicamente en el procedimiento seguro aportado. Marca equipo y etapas, diferencia observación de resultado esperado y no inventes cantidades."
+    },
+    {
+      "id": "sourcecomparisonlesson",
+      "name": "Comparación de fuentes educativas",
+      "cat": "Educación visual",
+      "prompt": "Contrasta los textos proporcionados por afirmaciones, evidencia, enfoque y lagunas. Señala desacuerdos sin resolverlos por intuición y propone preguntas para discutir."
+    },
+    {
+      "id": "assessmentrubricdraft",
+      "name": "Rúbrica de evaluación",
+      "cat": "Educación visual",
+      "prompt": "Diseña una rúbrica para el trabajo descrito con criterios observables y niveles diferenciados. Evita juicios sobre personalidad y explica cómo aplicar la puntuación."
+    }
+  ]
+}
