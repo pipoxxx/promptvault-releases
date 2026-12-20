@@ -624,6 +624,86 @@
       "count": 500,
       "size": 500804,
       "sha256": "9a0d71a710f38e2235865bf7cea6220bae3cd9b8e174620b36b0f2646c8a1005"
+    },
+    {
+      "id": "nexus-mega7-hyperrealism-es-001",
+      "name": "Nexus Hyperrealism Ultra · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 447097,
+      "sha256": "4a379393f788223832eced06d938367ae67b96fcc84a75582434aea859b039e7"
+    },
+    {
+      "id": "nexus-mega7-materials-es-001",
+      "name": "Nexus Material Fidelity PRO · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 451977,
+      "sha256": "7eb48148eec085ba355317966b1a4a0b10d9a25160578c0800cd66a6d6585ec1"
+    },
+    {
+      "id": "nexus-mega7-lighting-es-001",
+      "name": "Nexus Photometric Lighting · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 456635,
+      "sha256": "e58b7aa0bcdf4d104af4e957f75930ea37a1c5396cfd92d1ca286cdbcb67267d"
+    },
+    {
+      "id": "nexus-mega7-human-es-001",
+      "name": "Nexus Human Detail Realism · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 462932,
+      "sha256": "2af1ace89bccce1bb0d5e22ec847fe2ef6fd1422e06599b1660165041cc3de53"
+    },
+    {
+      "id": "nexus-mega7-macro-es-001",
+      "name": "Nexus Macro Precision Studio · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 447494,
+      "sha256": "580e42dfedd8c3caf81356222bf5ad3aa205745c05099e8bbf9182d68df8066a"
+    },
+    {
+      "id": "nexus-mega7-optics-es-001",
+      "name": "Nexus Optical Science · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 451228,
+      "sha256": "b76bc67878f4b3a05ebb48097daac4d004d057149cf8c0055b8b46430e60a647"
+    },
+    {
+      "id": "nexus-mega7-environments-es-001",
+      "name": "Nexus Real Environments · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 454856,
+      "sha256": "6e22f495fe965c141b6e85c05935dec4409aa70088335bdc8383ff9c4788ddd0"
+    },
+    {
+      "id": "nexus-mega7-rendering-es-001",
+      "name": "Nexus Photoreal Rendering · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 463655,
+      "sha256": "5e6cc06ec552d4450dd60176a8b6305a581915f2b1b995baeac6ab0c7d16bd8a"
+    },
+    {
+      "id": "nexus-mega7-microdetail-es-001",
+      "name": "Nexus Microdetail Lab · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 458213,
+      "sha256": "b7f25de68d3af0f6e221188198146f3081f5b22a431d42df932790d147528af0"
+    },
+    {
+      "id": "nexus-mega7-commercial-es-001",
+      "name": "Nexus Realistic Commercial · Vol. 7",
+      "version": 1,
+      "count": 500,
+      "size": 453537,
+      "sha256": "4abc5fdbeccbb71ccc55df1f43d558c074d729a63676cceb39d1e6e41b43a2ea"
     }
   ]
 }
