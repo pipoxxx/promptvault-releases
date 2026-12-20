@@ -464,6 +464,86 @@
       "count": 500,
       "size": 237935,
       "sha256": "4350b46e4bc044ca9bfcba13bb9015ce90697627e50040d4e883ec9342584224"
+    },
+    {
+      "id": "nexus-mega5-viral-es-001",
+      "name": "Nexus Viral Effects · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 237124,
+      "sha256": "d746b5f2401cdbf24ec68d22349a5859cb3b07d5c17dbe0ea913eee657afcdf9"
+    },
+    {
+      "id": "nexus-mega5-perspective-es-001",
+      "name": "Nexus Extreme Perspectives · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 246087,
+      "sha256": "c76628d4f7745d8a031ee83a7f913a7ff58dd49833e7d55bcebc0e837b63ceb8"
+    },
+    {
+      "id": "nexus-mega5-transfer-es-001",
+      "name": "Nexus Pose & Outfit Transfer · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 251886,
+      "sha256": "4c2aa6134499dea5c26bd0fa732034003df8318ece0333aef8914d0116c6b2e8"
+    },
+    {
+      "id": "nexus-mega5-miniature-es-001",
+      "name": "Nexus Miniature Worlds · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 233731,
+      "sha256": "e8a008f1db58df3962608c01ae7f0d99fd0809c03242fcb8f022ac095d6ff535"
+    },
+    {
+      "id": "nexus-mega5-pets-es-001",
+      "name": "Nexus Animated Pets · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 230023,
+      "sha256": "e1f1c7d78cdfe61b4b09f6f41841b7093bef6d8e569fa88b7be8b2aae09f4a62"
+    },
+    {
+      "id": "nexus-mega5-reference-es-001",
+      "name": "Nexus Multi Reference PRO · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 254334,
+      "sha256": "d398d48c469207c28e6cb8ed86aa3c1f2ae119d524f51388aad25eb67fc8dfdb"
+    },
+    {
+      "id": "nexus-mega5-cinematic-es-001",
+      "name": "Nexus Cinematic FX · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 230177,
+      "sha256": "3110be7b1525baa8a4247b5315d63923e2fe5cb4dd2833c9156544fa1185d15d"
+    },
+    {
+      "id": "nexus-mega5-3d-es-001",
+      "name": "Nexus Advanced 3D · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 259419,
+      "sha256": "50c56d60cf520354e36e30b275ba6b90cdc69cce5fabd88bf93ff672451804e2"
+    },
+    {
+      "id": "nexus-mega5-art-es-001",
+      "name": "Nexus Artistic Transformations · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 230483,
+      "sha256": "eaca8a90ea2c7db66b197e738ad131677ba2e744e31fc9a4e7aa1b675ee20c7f"
+    },
+    {
+      "id": "nexus-mega5-illusion-es-001",
+      "name": "Nexus Optical Illusions · Vol. 5",
+      "version": 1,
+      "count": 500,
+      "size": 241131,
+      "sha256": "3a75787509292c1803c207fb04a5dbffa598348835f577a0027fdb6446802c7f"
     }
   ]
 }
