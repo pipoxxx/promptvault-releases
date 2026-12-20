@@ -56,6 +56,94 @@
       "count": 57,
       "size": 23654,
       "sha256": "916b8ab6029783a2bc4f01722954a44d0cdfa4174925bc7702836cd5012f2bd8"
+    },
+    {
+      "id": "nexus-identity-transfer-es-001",
+      "name": "Nexus Identity & Transfer Studio · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 289562,
+      "sha256": "9adfcc4b2675f1756884e000b993225bfdac2a9dc761f86b97eb18a176f7649e"
+    },
+    {
+      "id": "nexus-cinema-vfx-es-001",
+      "name": "Nexus Cinema & Visual Effects · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 260277,
+      "sha256": "599da273faa64187218d7ec4c6649a978d525e5ca6c7d8de9da244496b571cb4"
+    },
+    {
+      "id": "nexus-creative-photo-v2-es-001",
+      "name": "Nexus Creative Photography Vol. 2 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 234668,
+      "sha256": "119234cd0efc83289ac03f4fea884a4412b2f55f5de38948005ebe336179f00a"
+    },
+    {
+      "id": "nexus-fantasy-world-es-001",
+      "name": "Nexus Fantasy & World Builder · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 241980,
+      "sha256": "b5ec4100d24d7322b85a1b88b220e079e122bde92b1e8ba975bab96de97563fa"
+    },
+    {
+      "id": "nexus-pet-ultimate-es-001",
+      "name": "Nexus Pet Studio Ultimate · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 246310,
+      "sha256": "a5834bbda944738ece5f98dedc5ef8fa8d6dafc7fbaf25d91af4d2e11f91025e"
+    },
+    {
+      "id": "nexus-professional-design-es-001",
+      "name": "Nexus Professional Design · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 259282,
+      "sha256": "6e373ac873fedfc40443c26fa9f32d9dfbac8121edc332be5c47ee411ffa7c0f"
+    },
+    {
+      "id": "nexus-ai-productivity-es-001",
+      "name": "Nexus AI Productivity · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 264499,
+      "sha256": "7d398c2e23df04aa5b36379545004dd974a1fc106ca519fb1f30327493a5c234"
+    },
+    {
+      "id": "nexus-precision-edit-es-001",
+      "name": "Nexus Precision Editing · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 269330,
+      "sha256": "db521b5c23ab8e1b16c7e838cf281b6c95184f46a3f4438a1c4f132f52fb595b"
+    },
+    {
+      "id": "nexus-3d-maker-es-001",
+      "name": "Nexus 3D Maker Studio · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 262757,
+      "sha256": "6ebb5350660a7224d9603dffc8a8d247381f024a51134f0c6a8ebae982dd073c"
+    },
+    {
+      "id": "nexus-prompt-engineering-pro-es-001",
+      "name": "Nexus Prompt Engineering PRO · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 278878,
+      "sha256": "2cb77891bd8c08374981712267c424ca7ae1e8ef5614e378a25d72684da90883"
+    },
+    {
+      "id": "nexus-creative-experimental-es-001",
+      "name": "Nexus Creative Experimental · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 256276,
+      "sha256": "7e89d131245b10dee10618c5d82dde4b3620f82179a7b5464c9024c564587390"
     }
   ]
 }
