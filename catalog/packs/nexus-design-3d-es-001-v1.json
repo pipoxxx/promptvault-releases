@@ -1,0 +1,3010 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-design-3d-es-001",
+  "name": "Nexus Design & 3D · 500 en español",
+  "author": "PIPOX.LAB / IA",
+  "source": "Original: 100 encargos temáticos × 5 enfoques.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nxdesign3dmakerllaverosilueta",
+      "name": "Silueta · llavero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: llavero. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerllaverorelieve",
+      "name": "Relieve · llavero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: llavero. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerllaveromulticolor",
+      "name": "Multicolor · llavero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: llavero. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerllaverodespiece",
+      "name": "Despiece · llavero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: llavero. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerllaverovariantes",
+      "name": "Variantes · llavero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: llavero. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerplacadenombresilueta",
+      "name": "Silueta · placa de nombre",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: placa de nombre. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerplacadenombrerelieve",
+      "name": "Relieve · placa de nombre",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: placa de nombre. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerplacadenombremulticolor",
+      "name": "Multicolor · placa de nombre",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: placa de nombre. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerplacadenombredespiece",
+      "name": "Despiece · placa de nombre",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: placa de nombre. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerplacadenombrevariantes",
+      "name": "Variantes · placa de nombre",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: placa de nombre. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerorganizadordeescritoriosilueta",
+      "name": "Silueta · organizador de escritorio",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: organizador de escritorio. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerorganizadordeescritoriorelieve",
+      "name": "Relieve · organizador de escritorio",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: organizador de escritorio. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerorganizadordeescritoriomulticolor",
+      "name": "Multicolor · organizador de escritorio",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: organizador de escritorio. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerorganizadordeescritoriodespiece",
+      "name": "Despiece · organizador de escritorio",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: organizador de escritorio. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerorganizadordeescritoriovariantes",
+      "name": "Variantes · organizador de escritorio",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: organizador de escritorio. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakersoportedetelefonosilueta",
+      "name": "Silueta · soporte de teléfono",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: soporte de teléfono. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakersoportedetelefonorelieve",
+      "name": "Relieve · soporte de teléfono",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: soporte de teléfono. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakersoportedetelefonomulticolor",
+      "name": "Multicolor · soporte de teléfono",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: soporte de teléfono. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakersoportedetelefonodespiece",
+      "name": "Despiece · soporte de teléfono",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: soporte de teléfono. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakersoportedetelefonovariantes",
+      "name": "Variantes · soporte de teléfono",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: soporte de teléfono. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerfigurademascotasilueta",
+      "name": "Silueta · figura de mascota",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: figura de mascota. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerfigurademascotarelieve",
+      "name": "Relieve · figura de mascota",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: figura de mascota. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerfigurademascotamulticolor",
+      "name": "Multicolor · figura de mascota",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: figura de mascota. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerfigurademascotadespiece",
+      "name": "Despiece · figura de mascota",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: figura de mascota. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerfigurademascotavariantes",
+      "name": "Variantes · figura de mascota",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: figura de mascota. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerimandecorativosilueta",
+      "name": "Silueta · imán decorativo",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: imán decorativo. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerimandecorativorelieve",
+      "name": "Relieve · imán decorativo",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: imán decorativo. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerimandecorativomulticolor",
+      "name": "Multicolor · imán decorativo",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: imán decorativo. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerimandecorativodespiece",
+      "name": "Despiece · imán decorativo",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: imán decorativo. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerimandecorativovariantes",
+      "name": "Variantes · imán decorativo",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: imán decorativo. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermarcadordelibrossilueta",
+      "name": "Silueta · marcador de libros",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: marcador de libros. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermarcadordelibrosrelieve",
+      "name": "Relieve · marcador de libros",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: marcador de libros. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermarcadordelibrosmulticolor",
+      "name": "Multicolor · marcador de libros",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: marcador de libros. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermarcadordelibrosdespiece",
+      "name": "Despiece · marcador de libros",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: marcador de libros. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermarcadordelibrosvariantes",
+      "name": "Variantes · marcador de libros",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: marcador de libros. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermaceterosilueta",
+      "name": "Silueta · macetero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: macetero. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermaceterorelieve",
+      "name": "Relieve · macetero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: macetero. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermaceteromulticolor",
+      "name": "Multicolor · macetero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: macetero. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermaceterodespiece",
+      "name": "Despiece · macetero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: macetero. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakermaceterovariantes",
+      "name": "Variantes · macetero",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: macetero. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakeradornodeparedsilueta",
+      "name": "Silueta · adorno de pared",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: adorno de pared. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakeradornodeparedrelieve",
+      "name": "Relieve · adorno de pared",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: adorno de pared. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakeradornodeparedmulticolor",
+      "name": "Multicolor · adorno de pared",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: adorno de pared. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakeradornodepareddespiece",
+      "name": "Despiece · adorno de pared",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: adorno de pared. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakeradornodeparedvariantes",
+      "name": "Variantes · adorno de pared",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: adorno de pared. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerportacablessilueta",
+      "name": "Silueta · porta cables",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: porta cables. Diseña una referencia frontal con contornos cerrados, zonas planas y geometría simplificada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerportacablesrelieve",
+      "name": "Relieve · porta cables",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: porta cables. Propón una vista frontal y lateral de relieve escalonado con alturas a confirmar por el usuario. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerportacablesmulticolor",
+      "name": "Multicolor · porta cables",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: porta cables. Genera referencia con cuatro colores sólidos separados, sin degradados ni detalles diminutos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerportacablesdespiece",
+      "name": "Despiece · porta cables",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: porta cables. Ilustra módulos separados con orientación de montaje conceptual y puntos de unión visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dmakerportacablesvariantes",
+      "name": "Variantes · porta cables",
+      "cat": "Impresión 3D",
+      "prompt": "Encargo visual: porta cables. Presenta tres variantes de forma manteniendo función y proporciones, con una escala de referencia aportada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dbrandcafeterialogotipo",
+      "name": "Logotipo · cafetería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: cafetería. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandcafeteriasistema",
+      "name": "Sistema · cafetería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: cafetería. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandcafeteriaaplicaciones",
+      "name": "Aplicaciones · cafetería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: cafetería. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandcafeteriaiconografia",
+      "name": "Iconografía · cafetería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: cafetería. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandcafeteriaguia",
+      "name": "Guía · cafetería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: cafetería. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtiendademascotaslogotipo",
+      "name": "Logotipo · tienda de mascotas",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: tienda de mascotas. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtiendademascotassistema",
+      "name": "Sistema · tienda de mascotas",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: tienda de mascotas. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtiendademascotasaplicaciones",
+      "name": "Aplicaciones · tienda de mascotas",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: tienda de mascotas. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtiendademascotasiconografia",
+      "name": "Iconografía · tienda de mascotas",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: tienda de mascotas. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtiendademascotasguia",
+      "name": "Guía · tienda de mascotas",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: tienda de mascotas. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiocreativologotipo",
+      "name": "Logotipo · estudio creativo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio creativo. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiocreativosistema",
+      "name": "Sistema · estudio creativo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio creativo. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiocreativoaplicaciones",
+      "name": "Aplicaciones · estudio creativo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio creativo. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiocreativoiconografia",
+      "name": "Iconografía · estudio creativo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio creativo. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiocreativoguia",
+      "name": "Guía · estudio creativo",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio creativo. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaderopalogotipo",
+      "name": "Logotipo · marca de ropa",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca de ropa. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaderopasistema",
+      "name": "Sistema · marca de ropa",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca de ropa. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaderopaaplicaciones",
+      "name": "Aplicaciones · marca de ropa",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca de ropa. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaderopaiconografia",
+      "name": "Iconografía · marca de ropa",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca de ropa. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaderopaguia",
+      "name": "Guía · marca de ropa",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca de ropa. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandempresadelogisticalogotipo",
+      "name": "Logotipo · empresa de logística",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: empresa de logística. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandempresadelogisticasistema",
+      "name": "Sistema · empresa de logística",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: empresa de logística. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandempresadelogisticaaplicaciones",
+      "name": "Aplicaciones · empresa de logística",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: empresa de logística. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandempresadelogisticaiconografia",
+      "name": "Iconografía · empresa de logística",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: empresa de logística. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandempresadelogisticaguia",
+      "name": "Guía · empresa de logística",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: empresa de logística. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtaller3dlogotipo",
+      "name": "Logotipo · taller 3D",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: taller 3D. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtaller3dsistema",
+      "name": "Sistema · taller 3D",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: taller 3D. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtaller3daplicaciones",
+      "name": "Aplicaciones · taller 3D",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: taller 3D. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtaller3diconografia",
+      "name": "Iconografía · taller 3D",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: taller 3D. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandtaller3dguia",
+      "name": "Guía · taller 3D",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: taller 3D. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandpanaderialogotipo",
+      "name": "Logotipo · panadería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: panadería. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandpanaderiasistema",
+      "name": "Sistema · panadería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: panadería. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandpanaderiaaplicaciones",
+      "name": "Aplicaciones · panadería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: panadería. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandpanaderiaiconografia",
+      "name": "Iconografía · panadería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: panadería. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandpanaderiaguia",
+      "name": "Guía · panadería",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: panadería. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandaplicacionmovillogotipo",
+      "name": "Logotipo · aplicación móvil",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: aplicación móvil. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandaplicacionmovilsistema",
+      "name": "Sistema · aplicación móvil",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: aplicación móvil. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandaplicacionmovilaplicaciones",
+      "name": "Aplicaciones · aplicación móvil",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: aplicación móvil. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandaplicacionmoviliconografia",
+      "name": "Iconografía · aplicación móvil",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: aplicación móvil. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandaplicacionmovilguia",
+      "name": "Guía · aplicación móvil",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: aplicación móvil. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaecologicalogotipo",
+      "name": "Logotipo · marca ecológica",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca ecológica. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaecologicasistema",
+      "name": "Sistema · marca ecológica",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca ecológica. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaecologicaaplicaciones",
+      "name": "Aplicaciones · marca ecológica",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca ecológica. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaecologicaiconografia",
+      "name": "Iconografía · marca ecológica",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca ecológica. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandmarcaecologicaguia",
+      "name": "Guía · marca ecológica",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: marca ecológica. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiofotograficologotipo",
+      "name": "Logotipo · estudio fotográfico",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio fotográfico. Diseña tres propuestas de logotipo originales con siluetas simples y versión monocromática. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiofotograficosistema",
+      "name": "Sistema · estudio fotográfico",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio fotográfico. Crea un panel de identidad con paleta, tipografía sugerida, patrones y jerarquía visual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiofotograficoaplicaciones",
+      "name": "Aplicaciones · estudio fotográfico",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio fotográfico. Presenta aplicaciones de una marca aportada en tarjeta, bolsa y soporte digital sin alterar su logotipo. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiofotograficoiconografia",
+      "name": "Iconografía · estudio fotográfico",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio fotográfico. Diseña seis iconos consistentes con misma retícula, grosor y lenguaje de formas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dbrandestudiofotograficoguia",
+      "name": "Guía · estudio fotográfico",
+      "cat": "Diseño e identidad visual",
+      "prompt": "Encargo visual: estudio fotográfico. Prepara una lámina de uso correcto e incorrecto con márgenes, tamaños y contraste conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcafeengranoetiqueta",
+      "name": "Etiqueta · café en grano",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: café en grano. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcafeengranomaqueta",
+      "name": "Maqueta · café en grano",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: café en grano. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcafeengranoecologico",
+      "name": "Ecológico · café en grano",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: café en grano. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcafeengranopremium",
+      "name": "Premium · café en grano",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: café en grano. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcafeengranoexhibicion",
+      "name": "Exhibición · café en grano",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: café en grano. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingvelaartesanaletiqueta",
+      "name": "Etiqueta · vela artesanal",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: vela artesanal. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingvelaartesanalmaqueta",
+      "name": "Maqueta · vela artesanal",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: vela artesanal. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingvelaartesanalecologico",
+      "name": "Ecológico · vela artesanal",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: vela artesanal. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingvelaartesanalpremium",
+      "name": "Premium · vela artesanal",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: vela artesanal. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingvelaartesanalexhibicion",
+      "name": "Exhibición · vela artesanal",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: vela artesanal. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjabonetiqueta",
+      "name": "Etiqueta · jabón",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: jabón. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjabonmaqueta",
+      "name": "Maqueta · jabón",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: jabón. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjabonecologico",
+      "name": "Ecológico · jabón",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: jabón. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjabonpremium",
+      "name": "Premium · jabón",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: jabón. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjabonexhibicion",
+      "name": "Exhibición · jabón",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: jabón. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingchocolateetiqueta",
+      "name": "Etiqueta · chocolate",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: chocolate. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingchocolatemaqueta",
+      "name": "Maqueta · chocolate",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: chocolate. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingchocolateecologico",
+      "name": "Ecológico · chocolate",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: chocolate. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingchocolatepremium",
+      "name": "Premium · chocolate",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: chocolate. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingchocolateexhibicion",
+      "name": "Exhibición · chocolate",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: chocolate. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingteetiqueta",
+      "name": "Etiqueta · té",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: té. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingtemaqueta",
+      "name": "Maqueta · té",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: té. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingteecologico",
+      "name": "Ecológico · té",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: té. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingtepremium",
+      "name": "Premium · té",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: té. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingteexhibicion",
+      "name": "Exhibición · té",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: té. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcremaetiqueta",
+      "name": "Etiqueta · crema",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: crema. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcremamaqueta",
+      "name": "Maqueta · crema",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: crema. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcremaecologico",
+      "name": "Ecológico · crema",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: crema. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcremapremium",
+      "name": "Premium · crema",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: crema. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingcremaexhibicion",
+      "name": "Exhibición · crema",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: crema. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackaginggalletasetiqueta",
+      "name": "Etiqueta · galletas",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: galletas. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackaginggalletasmaqueta",
+      "name": "Maqueta · galletas",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: galletas. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackaginggalletasecologico",
+      "name": "Ecológico · galletas",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: galletas. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackaginggalletaspremium",
+      "name": "Premium · galletas",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: galletas. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackaginggalletasexhibicion",
+      "name": "Exhibición · galletas",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: galletas. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjoyeriaetiqueta",
+      "name": "Etiqueta · joyería",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: joyería. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjoyeriamaqueta",
+      "name": "Maqueta · joyería",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: joyería. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjoyeriaecologico",
+      "name": "Ecológico · joyería",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: joyería. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjoyeriapremium",
+      "name": "Premium · joyería",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: joyería. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingjoyeriaexhibicion",
+      "name": "Exhibición · joyería",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: joyería. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingfiguracoleccionableetiqueta",
+      "name": "Etiqueta · figura coleccionable",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: figura coleccionable. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingfiguracoleccionablemaqueta",
+      "name": "Maqueta · figura coleccionable",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: figura coleccionable. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingfiguracoleccionableecologico",
+      "name": "Ecológico · figura coleccionable",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: figura coleccionable. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingfiguracoleccionablepremium",
+      "name": "Premium · figura coleccionable",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: figura coleccionable. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingfiguracoleccionableexhibicion",
+      "name": "Exhibición · figura coleccionable",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: figura coleccionable. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingaccesoriotecnologicoetiqueta",
+      "name": "Etiqueta · accesorio tecnológico",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: accesorio tecnológico. Diseña una etiqueta frontal con jerarquía clara y espacios para información real, sin inventar certificaciones. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingaccesoriotecnologicomaqueta",
+      "name": "Maqueta · accesorio tecnológico",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: accesorio tecnológico. Renderiza una maqueta de empaque con escala, material y luz de estudio, usando textos aportados. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingaccesoriotecnologicoecologico",
+      "name": "Ecológico · accesorio tecnológico",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: accesorio tecnológico. Explora una propuesta de cartón simple con mínimo material y gráficos de bajo consumo de tinta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingaccesoriotecnologicopremium",
+      "name": "Premium · accesorio tecnológico",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: accesorio tecnológico. Propón presentación de regalo con acabados visuales sobrios, apertura clara y marca consistente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dpackagingaccesoriotecnologicoexhibicion",
+      "name": "Exhibición · accesorio tecnológico",
+      "cat": "Envases y maquetas",
+      "prompt": "Encargo visual: accesorio tecnológico. Muestra empaque en un exhibidor comercial conceptual con lectura frontal y variantes ordenadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicferiaartesanalcartel",
+      "name": "Cartel · feria artesanal",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: feria artesanal. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicferiaartesanalvolante",
+      "name": "Volante · feria artesanal",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: feria artesanal. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicferiaartesanalentrada",
+      "name": "Entrada · feria artesanal",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: feria artesanal. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicferiaartesanalbanner",
+      "name": "Banner · feria artesanal",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: feria artesanal. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicferiaartesanalsistema",
+      "name": "Sistema · feria artesanal",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: feria artesanal. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicfestivalmusicalcartel",
+      "name": "Cartel · festival musical",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: festival musical. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicfestivalmusicalvolante",
+      "name": "Volante · festival musical",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: festival musical. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicfestivalmusicalentrada",
+      "name": "Entrada · festival musical",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: festival musical. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicfestivalmusicalbanner",
+      "name": "Banner · festival musical",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: festival musical. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicfestivalmusicalsistema",
+      "name": "Sistema · festival musical",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: festival musical. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicexposiciondeartecartel",
+      "name": "Cartel · exposición de arte",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: exposición de arte. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicexposiciondeartevolante",
+      "name": "Volante · exposición de arte",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: exposición de arte. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicexposiciondearteentrada",
+      "name": "Entrada · exposición de arte",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: exposición de arte. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicexposiciondeartebanner",
+      "name": "Banner · exposición de arte",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: exposición de arte. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicexposiciondeartesistema",
+      "name": "Sistema · exposición de arte",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: exposición de arte. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphictorneodeportivocartel",
+      "name": "Cartel · torneo deportivo",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: torneo deportivo. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphictorneodeportivovolante",
+      "name": "Volante · torneo deportivo",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: torneo deportivo. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphictorneodeportivoentrada",
+      "name": "Entrada · torneo deportivo",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: torneo deportivo. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphictorneodeportivobanner",
+      "name": "Banner · torneo deportivo",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: torneo deportivo. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphictorneodeportivosistema",
+      "name": "Sistema · torneo deportivo",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: torneo deportivo. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicinauguraciondetiendacartel",
+      "name": "Cartel · inauguración de tienda",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: inauguración de tienda. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicinauguraciondetiendavolante",
+      "name": "Volante · inauguración de tienda",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: inauguración de tienda. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicinauguraciondetiendaentrada",
+      "name": "Entrada · inauguración de tienda",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: inauguración de tienda. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicinauguraciondetiendabanner",
+      "name": "Banner · inauguración de tienda",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: inauguración de tienda. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicinauguraciondetiendasistema",
+      "name": "Sistema · inauguración de tienda",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: inauguración de tienda. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccursodefotografiacartel",
+      "name": "Cartel · curso de fotografía",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: curso de fotografía. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccursodefotografiavolante",
+      "name": "Volante · curso de fotografía",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: curso de fotografía. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccursodefotografiaentrada",
+      "name": "Entrada · curso de fotografía",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: curso de fotografía. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccursodefotografiabanner",
+      "name": "Banner · curso de fotografía",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: curso de fotografía. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccursodefotografiasistema",
+      "name": "Sistema · curso de fotografía",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: curso de fotografía. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccampanaambientalcartel",
+      "name": "Cartel · campaña ambiental",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: campaña ambiental. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccampanaambientalvolante",
+      "name": "Volante · campaña ambiental",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: campaña ambiental. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccampanaambientalentrada",
+      "name": "Entrada · campaña ambiental",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: campaña ambiental. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccampanaambientalbanner",
+      "name": "Banner · campaña ambiental",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: campaña ambiental. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiccampanaambientalsistema",
+      "name": "Sistema · campaña ambiental",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: campaña ambiental. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiclecturacomunitariacartel",
+      "name": "Cartel · lectura comunitaria",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: lectura comunitaria. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiclecturacomunitariavolante",
+      "name": "Volante · lectura comunitaria",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: lectura comunitaria. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiclecturacomunitariaentrada",
+      "name": "Entrada · lectura comunitaria",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: lectura comunitaria. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiclecturacomunitariabanner",
+      "name": "Banner · lectura comunitaria",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: lectura comunitaria. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiclecturacomunitariasistema",
+      "name": "Sistema · lectura comunitaria",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: lectura comunitaria. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicestrenodeaplicacioncartel",
+      "name": "Cartel · estreno de aplicación",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: estreno de aplicación. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicestrenodeaplicacionvolante",
+      "name": "Volante · estreno de aplicación",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: estreno de aplicación. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicestrenodeaplicacionentrada",
+      "name": "Entrada · estreno de aplicación",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: estreno de aplicación. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicestrenodeaplicacionbanner",
+      "name": "Banner · estreno de aplicación",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: estreno de aplicación. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphicestrenodeaplicacionsistema",
+      "name": "Sistema · estreno de aplicación",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: estreno de aplicación. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiceventogastronomicocartel",
+      "name": "Cartel · evento gastronómico",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: evento gastronómico. Crea una propuesta de cartel con jerarquía de título, fecha y lugar aportados; reserva márgenes de impresión. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiceventogastronomicovolante",
+      "name": "Volante · evento gastronómico",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: evento gastronómico. Diseña un volante compacto con un foco visual, información esencial y llamada a la acción. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiceventogastronomicoentrada",
+      "name": "Entrada · evento gastronómico",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: evento gastronómico. Propón un diseño ficticio de entrada con zonas de identificación y datos a completar, sin códigos funcionales. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiceventogastronomicobanner",
+      "name": "Banner · evento gastronómico",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: evento gastronómico. Crea un banner horizontal con lectura a distancia y espacio seguro para texto. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dgraphiceventogastronomicosistema",
+      "name": "Sistema · evento gastronómico",
+      "cat": "Carteles y diseño impreso",
+      "prompt": "Encargo visual: evento gastronómico. Presenta tres piezas coordinadas para el evento con una paleta y retícula comunes. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duibibliotecadepromptsinicio",
+      "name": "Inicio · biblioteca de prompts",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: biblioteca de prompts. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duibibliotecadepromptsbusqueda",
+      "name": "Búsqueda · biblioteca de prompts",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: biblioteca de prompts. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duibibliotecadepromptsdetalle",
+      "name": "Detalle · biblioteca de prompts",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: biblioteca de prompts. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duibibliotecadepromptsestados",
+      "name": "Estados · biblioteca de prompts",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: biblioteca de prompts. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duibibliotecadepromptssistema",
+      "name": "Sistema · biblioteca de prompts",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: biblioteca de prompts. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeinventarioinicio",
+      "name": "Inicio · gestor de inventario",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de inventario. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeinventariobusqueda",
+      "name": "Búsqueda · gestor de inventario",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de inventario. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeinventariodetalle",
+      "name": "Detalle · gestor de inventario",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de inventario. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeinventarioestados",
+      "name": "Estados · gestor de inventario",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de inventario. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeinventariosistema",
+      "name": "Sistema · gestor de inventario",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de inventario. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiagendapersonalinicio",
+      "name": "Inicio · agenda personal",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: agenda personal. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiagendapersonalbusqueda",
+      "name": "Búsqueda · agenda personal",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: agenda personal. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiagendapersonaldetalle",
+      "name": "Detalle · agenda personal",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: agenda personal. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiagendapersonalestados",
+      "name": "Estados · agenda personal",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: agenda personal. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiagendapersonalsistema",
+      "name": "Sistema · agenda personal",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: agenda personal. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondemascotasinicio",
+      "name": "Inicio · aplicación de mascotas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de mascotas. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondemascotasbusqueda",
+      "name": "Búsqueda · aplicación de mascotas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de mascotas. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondemascotasdetalle",
+      "name": "Detalle · aplicación de mascotas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de mascotas. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondemascotasestados",
+      "name": "Estados · aplicación de mascotas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de mascotas. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondemascotassistema",
+      "name": "Sistema · aplicación de mascotas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de mascotas. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duipaneldeventasinicio",
+      "name": "Inicio · panel de ventas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: panel de ventas. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duipaneldeventasbusqueda",
+      "name": "Búsqueda · panel de ventas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: panel de ventas. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duipaneldeventasdetalle",
+      "name": "Detalle · panel de ventas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: panel de ventas. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duipaneldeventasestados",
+      "name": "Estados · panel de ventas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: panel de ventas. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duipaneldeventassistema",
+      "name": "Sistema · panel de ventas",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: panel de ventas. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duieditordeimagenesinicio",
+      "name": "Inicio · editor de imágenes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: editor de imágenes. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duieditordeimagenesbusqueda",
+      "name": "Búsqueda · editor de imágenes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: editor de imágenes. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duieditordeimagenesdetalle",
+      "name": "Detalle · editor de imágenes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: editor de imágenes. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duieditordeimagenesestados",
+      "name": "Estados · editor de imágenes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: editor de imágenes. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duieditordeimagenessistema",
+      "name": "Sistema · editor de imágenes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: editor de imágenes. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duilectordigitalinicio",
+      "name": "Inicio · lector digital",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: lector digital. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duilectordigitalbusqueda",
+      "name": "Búsqueda · lector digital",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: lector digital. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duilectordigitaldetalle",
+      "name": "Detalle · lector digital",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: lector digital. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duilectordigitalestados",
+      "name": "Estados · lector digital",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: lector digital. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duilectordigitalsistema",
+      "name": "Sistema · lector digital",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: lector digital. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeproyectosinicio",
+      "name": "Inicio · gestor de proyectos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de proyectos. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeproyectosbusqueda",
+      "name": "Búsqueda · gestor de proyectos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de proyectos. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeproyectosdetalle",
+      "name": "Detalle · gestor de proyectos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de proyectos. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeproyectosestados",
+      "name": "Estados · gestor de proyectos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de proyectos. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duigestordeproyectossistema",
+      "name": "Sistema · gestor de proyectos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: gestor de proyectos. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duicatalogodeproductosinicio",
+      "name": "Inicio · catálogo de productos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: catálogo de productos. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duicatalogodeproductosbusqueda",
+      "name": "Búsqueda · catálogo de productos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: catálogo de productos. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duicatalogodeproductosdetalle",
+      "name": "Detalle · catálogo de productos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: catálogo de productos. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duicatalogodeproductosestados",
+      "name": "Estados · catálogo de productos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: catálogo de productos. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duicatalogodeproductossistema",
+      "name": "Sistema · catálogo de productos",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: catálogo de productos. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondeviajesinicio",
+      "name": "Inicio · aplicación de viajes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de viajes. Diseña una pantalla inicial móvil con jerarquía, navegación accesible y acción primaria clara. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondeviajesbusqueda",
+      "name": "Búsqueda · aplicación de viajes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de viajes. Propón una vista de resultados con filtros, estado vacío y acciones rápidas, sin exceso de scroll. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondeviajesdetalle",
+      "name": "Detalle · aplicación de viajes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de viajes. Diseña una ficha con información esencial, acciones y contenido expandible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondeviajesestados",
+      "name": "Estados · aplicación de viajes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de viajes. Crea una lámina de estados de carga, vacío, error y éxito con mensajes comprensibles. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3duiaplicaciondeviajessistema",
+      "name": "Sistema · aplicación de viajes",
+      "cat": "Interfaces y tecnología",
+      "prompt": "Encargo visual: aplicación de viajes. Diseña componentes reutilizables con estados, espaciado consistente y contraste legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dtypenombredemarcageometrico",
+      "name": "Geométrico · nombre de marca",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de marca. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemarcarelieve",
+      "name": "Relieve · nombre de marca",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de marca. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemarcavintage",
+      "name": "Vintage · nombre de marca",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de marca. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemarcacaligrafico",
+      "name": "Caligráfico · nombre de marca",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de marca. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemarcastencil",
+      "name": "Stencil · nombre de marca",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de marca. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypetitulodenovelageometrico",
+      "name": "Geométrico · título de novela",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: título de novela. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypetitulodenovelarelieve",
+      "name": "Relieve · título de novela",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: título de novela. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypetitulodenovelavintage",
+      "name": "Vintage · título de novela",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: título de novela. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypetitulodenovelacaligrafico",
+      "name": "Caligráfico · título de novela",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: título de novela. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypetitulodenovelastencil",
+      "name": "Stencil · título de novela",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: título de novela. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemascotageometrico",
+      "name": "Geométrico · nombre de mascota",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de mascota. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemascotarelieve",
+      "name": "Relieve · nombre de mascota",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de mascota. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemascotavintage",
+      "name": "Vintage · nombre de mascota",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de mascota. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemascotacaligrafico",
+      "name": "Caligráfico · nombre de mascota",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de mascota. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredemascotastencil",
+      "name": "Stencil · nombre de mascota",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de mascota. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypefrasecortageometrico",
+      "name": "Geométrico · frase corta",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: frase corta. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypefrasecortarelieve",
+      "name": "Relieve · frase corta",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: frase corta. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypefrasecortavintage",
+      "name": "Vintage · frase corta",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: frase corta. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypefrasecortacaligrafico",
+      "name": "Caligráfico · frase corta",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: frase corta. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypefrasecortastencil",
+      "name": "Stencil · frase corta",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: frase corta. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypeinicialesgeometrico",
+      "name": "Geométrico · iniciales",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: iniciales. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypeinicialesrelieve",
+      "name": "Relieve · iniciales",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: iniciales. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypeinicialesvintage",
+      "name": "Vintage · iniciales",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: iniciales. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypeinicialescaligrafico",
+      "name": "Caligráfico · iniciales",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: iniciales. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypeinicialesstencil",
+      "name": "Stencil · iniciales",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: iniciales. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenumerodeaniversariogeometrico",
+      "name": "Geométrico · número de aniversario",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: número de aniversario. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenumerodeaniversariorelieve",
+      "name": "Relieve · número de aniversario",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: número de aniversario. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenumerodeaniversariovintage",
+      "name": "Vintage · número de aniversario",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: número de aniversario. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenumerodeaniversariocaligrafico",
+      "name": "Caligráfico · número de aniversario",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: número de aniversario. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenumerodeaniversariostencil",
+      "name": "Stencil · número de aniversario",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: número de aniversario. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeeventogeometrico",
+      "name": "Geométrico · nombre de evento",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de evento. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeeventorelieve",
+      "name": "Relieve · nombre de evento",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de evento. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeeventovintage",
+      "name": "Vintage · nombre de evento",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de evento. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeeventocaligrafico",
+      "name": "Caligráfico · nombre de evento",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de evento. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeeventostencil",
+      "name": "Stencil · nombre de evento",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de evento. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeequipogeometrico",
+      "name": "Geométrico · nombre de equipo",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de equipo. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeequiporelieve",
+      "name": "Relieve · nombre de equipo",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de equipo. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeequipovintage",
+      "name": "Vintage · nombre de equipo",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de equipo. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeequipocaligrafico",
+      "name": "Caligráfico · nombre de equipo",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de equipo. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredeequipostencil",
+      "name": "Stencil · nombre de equipo",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de equipo. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypepalabradebienvenidageometrico",
+      "name": "Geométrico · palabra de bienvenida",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: palabra de bienvenida. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypepalabradebienvenidarelieve",
+      "name": "Relieve · palabra de bienvenida",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: palabra de bienvenida. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypepalabradebienvenidavintage",
+      "name": "Vintage · palabra de bienvenida",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: palabra de bienvenida. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypepalabradebienvenidacaligrafico",
+      "name": "Caligráfico · palabra de bienvenida",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: palabra de bienvenida. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypepalabradebienvenidastencil",
+      "name": "Stencil · palabra de bienvenida",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: palabra de bienvenida. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredecolecciongeometrico",
+      "name": "Geométrico · nombre de colección",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de colección. Diseña una composición tipográfica de formas geométricas simples, espaciado uniforme y alta legibilidad. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredecoleccionrelieve",
+      "name": "Relieve · nombre de colección",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de colección. Representa texto con relieve tridimensional y luz lateral sin deformar caracteres. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredecoleccionvintage",
+      "name": "Vintage · nombre de colección",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de colección. Crea lettering inspirado en rótulos antiguos con textura moderada y lectura clara. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredecoleccioncaligrafico",
+      "name": "Caligráfico · nombre de colección",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de colección. Diseña letras fluidas con contrastes de trazo y adornos contenidos. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dtypenombredecoleccionstencil",
+      "name": "Stencil · nombre de colección",
+      "cat": "Tipografía y efectos de texto",
+      "prompt": "Encargo visual: nombre de colección. Construye letras planas con puentes de unión y zonas cerradas, conservando ortografía exacta. Usa el texto exacto que indique el usuario; no inventes palabras."
+    },
+    {
+      "id": "nxdesign3dinteriorlivingpequenodistribucion",
+      "name": "Distribución · living pequeño",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: living pequeño. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlivingpequenomateriales",
+      "name": "Materiales · living pequeño",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: living pequeño. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlivingpequenoiluminacion",
+      "name": "Iluminación · living pequeño",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: living pequeño. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlivingpequenoalmacenamiento",
+      "name": "Almacenamiento · living pequeño",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: living pequeño. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlivingpequenoantesdespues",
+      "name": "Antes después · living pequeño",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: living pequeño. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriordormitoriodistribucion",
+      "name": "Distribución · dormitorio",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: dormitorio. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriordormitoriomateriales",
+      "name": "Materiales · dormitorio",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: dormitorio. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriordormitorioiluminacion",
+      "name": "Iluminación · dormitorio",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: dormitorio. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriordormitorioalmacenamiento",
+      "name": "Almacenamiento · dormitorio",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: dormitorio. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriordormitorioantesdespues",
+      "name": "Antes después · dormitorio",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: dormitorio. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinterioroficinadomesticadistribucion",
+      "name": "Distribución · oficina doméstica",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: oficina doméstica. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinterioroficinadomesticamateriales",
+      "name": "Materiales · oficina doméstica",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: oficina doméstica. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinterioroficinadomesticailuminacion",
+      "name": "Iluminación · oficina doméstica",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: oficina doméstica. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinterioroficinadomesticaalmacenamiento",
+      "name": "Almacenamiento · oficina doméstica",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: oficina doméstica. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinterioroficinadomesticaantesdespues",
+      "name": "Antes después · oficina doméstica",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: oficina doméstica. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcocinadistribucion",
+      "name": "Distribución · cocina",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: cocina. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcocinamateriales",
+      "name": "Materiales · cocina",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: cocina. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcocinailuminacion",
+      "name": "Iluminación · cocina",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: cocina. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcocinaalmacenamiento",
+      "name": "Almacenamiento · cocina",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: cocina. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcocinaantesdespues",
+      "name": "Antes después · cocina",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: cocina. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcomedordistribucion",
+      "name": "Distribución · comedor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: comedor. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcomedormateriales",
+      "name": "Materiales · comedor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: comedor. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcomedoriluminacion",
+      "name": "Iluminación · comedor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: comedor. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcomedoralmacenamiento",
+      "name": "Almacenamiento · comedor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: comedor. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorcomedorantesdespues",
+      "name": "Antes después · comedor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: comedor. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorterrazadistribucion",
+      "name": "Distribución · terraza",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: terraza. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorterrazamateriales",
+      "name": "Materiales · terraza",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: terraza. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorterrazailuminacion",
+      "name": "Iluminación · terraza",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: terraza. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorterrazaalmacenamiento",
+      "name": "Almacenamiento · terraza",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: terraza. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorterrazaantesdespues",
+      "name": "Antes después · terraza",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: terraza. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorpasillodistribucion",
+      "name": "Distribución · pasillo",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: pasillo. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorpasillomateriales",
+      "name": "Materiales · pasillo",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: pasillo. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorpasilloiluminacion",
+      "name": "Iluminación · pasillo",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: pasillo. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorpasilloalmacenamiento",
+      "name": "Almacenamiento · pasillo",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: pasillo. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorpasilloantesdespues",
+      "name": "Antes después · pasillo",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: pasillo. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorzonadelecturadistribucion",
+      "name": "Distribución · zona de lectura",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: zona de lectura. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorzonadelecturamateriales",
+      "name": "Materiales · zona de lectura",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: zona de lectura. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorzonadelecturailuminacion",
+      "name": "Iluminación · zona de lectura",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: zona de lectura. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorzonadelecturaalmacenamiento",
+      "name": "Almacenamiento · zona de lectura",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: zona de lectura. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorzonadelecturaantesdespues",
+      "name": "Antes después · zona de lectura",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: zona de lectura. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlavanderiadistribucion",
+      "name": "Distribución · lavandería",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: lavandería. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlavanderiamateriales",
+      "name": "Materiales · lavandería",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: lavandería. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlavanderiailuminacion",
+      "name": "Iluminación · lavandería",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: lavandería. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlavanderiaalmacenamiento",
+      "name": "Almacenamiento · lavandería",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: lavandería. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorlavanderiaantesdespues",
+      "name": "Antes después · lavandería",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: lavandería. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorrecibidordistribucion",
+      "name": "Distribución · recibidor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: recibidor. Propón dos distribuciones visuales respetando paredes, puertas y medidas entregadas; deja medidas faltantes como hipótesis. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorrecibidormateriales",
+      "name": "Materiales · recibidor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: recibidor. Crea una lámina de materiales y colores compatibles con el espacio, con muestras separadas. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorrecibidoriluminacion",
+      "name": "Iluminación · recibidor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: recibidor. Visualiza tres configuraciones de luz comparables manteniendo perspectiva y mobiliario. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorrecibidoralmacenamiento",
+      "name": "Almacenamiento · recibidor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: recibidor. Diseña soluciones de almacenamiento conceptual que no bloqueen circulación ni accesos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dinteriorrecibidorantesdespues",
+      "name": "Antes después · recibidor",
+      "cat": "Hogar, interiores y viajes",
+      "prompt": "Encargo visual: recibidor. Muestra la misma perspectiva antes y después, conservando arquitectura y cambios solicitados solamente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dtechlamparademesaaxonometria",
+      "name": "Axonometría · lámpara de mesa",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: lámpara de mesa. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechlamparademesadespiece",
+      "name": "Despiece · lámpara de mesa",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: lámpara de mesa. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechlamparademesaseccion",
+      "name": "Sección · lámpara de mesa",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: lámpara de mesa. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechlamparademesavistas",
+      "name": "Vistas · lámpara de mesa",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: lámpara de mesa. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechlamparademesaproceso",
+      "name": "Proceso · lámpara de mesa",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: lámpara de mesa. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechrelojmecanicoconceptualaxonometria",
+      "name": "Axonometría · reloj mecánico conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: reloj mecánico conceptual. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechrelojmecanicoconceptualdespiece",
+      "name": "Despiece · reloj mecánico conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: reloj mecánico conceptual. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechrelojmecanicoconceptualseccion",
+      "name": "Sección · reloj mecánico conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: reloj mecánico conceptual. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechrelojmecanicoconceptualvistas",
+      "name": "Vistas · reloj mecánico conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: reloj mecánico conceptual. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechrelojmecanicoconceptualproceso",
+      "name": "Proceso · reloj mecánico conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: reloj mecánico conceptual. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechorganizadormodularaxonometria",
+      "name": "Axonometría · organizador modular",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: organizador modular. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechorganizadormodulardespiece",
+      "name": "Despiece · organizador modular",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: organizador modular. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechorganizadormodularseccion",
+      "name": "Sección · organizador modular",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: organizador modular. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechorganizadormodularvistas",
+      "name": "Vistas · organizador modular",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: organizador modular. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechorganizadormodularproceso",
+      "name": "Proceso · organizador modular",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: organizador modular. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechmaceteroautorreganteconceptualaxonometria",
+      "name": "Axonometría · macetero autorregante conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: macetero autorregante conceptual. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechmaceteroautorreganteconceptualdespiece",
+      "name": "Despiece · macetero autorregante conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: macetero autorregante conceptual. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechmaceteroautorreganteconceptualseccion",
+      "name": "Sección · macetero autorregante conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: macetero autorregante conceptual. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechmaceteroautorreganteconceptualvistas",
+      "name": "Vistas · macetero autorregante conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: macetero autorregante conceptual. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechmaceteroautorreganteconceptualproceso",
+      "name": "Proceso · macetero autorregante conceptual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: macetero autorregante conceptual. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechsoportearticuladoaxonometria",
+      "name": "Axonometría · soporte articulado",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: soporte articulado. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechsoportearticuladodespiece",
+      "name": "Despiece · soporte articulado",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: soporte articulado. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechsoportearticuladoseccion",
+      "name": "Sección · soporte articulado",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: soporte articulado. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechsoportearticuladovistas",
+      "name": "Vistas · soporte articulado",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: soporte articulado. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechsoportearticuladoproceso",
+      "name": "Proceso · soporte articulado",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: soporte articulado. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechdispensadormanualaxonometria",
+      "name": "Axonometría · dispensador manual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: dispensador manual. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechdispensadormanualdespiece",
+      "name": "Despiece · dispensador manual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: dispensador manual. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechdispensadormanualseccion",
+      "name": "Sección · dispensador manual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: dispensador manual. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechdispensadormanualvistas",
+      "name": "Vistas · dispensador manual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: dispensador manual. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechdispensadormanualproceso",
+      "name": "Proceso · dispensador manual",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: dispensador manual. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcajaconbisagraaxonometria",
+      "name": "Axonometría · caja con bisagra",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: caja con bisagra. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcajaconbisagradespiece",
+      "name": "Despiece · caja con bisagra",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: caja con bisagra. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcajaconbisagraseccion",
+      "name": "Sección · caja con bisagra",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: caja con bisagra. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcajaconbisagravistas",
+      "name": "Vistas · caja con bisagra",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: caja con bisagra. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcajaconbisagraproceso",
+      "name": "Proceso · caja con bisagra",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: caja con bisagra. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechjuguetedebloquesaxonometria",
+      "name": "Axonometría · juguete de bloques",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: juguete de bloques. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechjuguetedebloquesdespiece",
+      "name": "Despiece · juguete de bloques",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: juguete de bloques. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechjuguetedebloquesseccion",
+      "name": "Sección · juguete de bloques",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: juguete de bloques. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechjuguetedebloquesvistas",
+      "name": "Vistas · juguete de bloques",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: juguete de bloques. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechjuguetedebloquesproceso",
+      "name": "Proceso · juguete de bloques",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: juguete de bloques. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcarritodeherramientasaxonometria",
+      "name": "Axonometría · carrito de herramientas",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: carrito de herramientas. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcarritodeherramientasdespiece",
+      "name": "Despiece · carrito de herramientas",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: carrito de herramientas. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcarritodeherramientasseccion",
+      "name": "Sección · carrito de herramientas",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: carrito de herramientas. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcarritodeherramientasvistas",
+      "name": "Vistas · carrito de herramientas",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: carrito de herramientas. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechcarritodeherramientasproceso",
+      "name": "Proceso · carrito de herramientas",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: carrito de herramientas. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechestantedesmontableaxonometria",
+      "name": "Axonometría · estante desmontable",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: estante desmontable. Ilustra el objeto en axonometría con proporciones consistentes y componentes identificables. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechestantedesmontabledespiece",
+      "name": "Despiece · estante desmontable",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: estante desmontable. Muestra una vista explosionada de componentes conceptuales con alineación y orden de montaje. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechestantedesmontableseccion",
+      "name": "Sección · estante desmontable",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: estante desmontable. Genera un corte ilustrativo para mostrar el interior, sin afirmar dimensiones o mecanismos desconocidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechestantedesmontablevistas",
+      "name": "Vistas · estante desmontable",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: estante desmontable. Crea hoja de vistas frontal, lateral y superior a escala visual uniforme. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dtechestantedesmontableproceso",
+      "name": "Proceso · estante desmontable",
+      "cat": "Visualización técnica",
+      "prompt": "Encargo visual: estante desmontable. Presenta una secuencia de ensamblaje conceptual con etapas diferenciadas y sin inventar tolerancias. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftbolsodetelaboceto",
+      "name": "Boceto · bolso de tela",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: bolso de tela. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftbolsodetelapatron",
+      "name": "Patrón · bolso de tela",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: bolso de tela. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftbolsodetelacoleccion",
+      "name": "Colección · bolso de tela",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: bolso de tela. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftbolsodeteladetalle",
+      "name": "Detalle · bolso de tela",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: bolso de tela. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftbolsodetelapresentacion",
+      "name": "Presentación · bolso de tela",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: bolso de tela. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftfiguradefieltroboceto",
+      "name": "Boceto · figura de fieltro",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: figura de fieltro. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftfiguradefieltropatron",
+      "name": "Patrón · figura de fieltro",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: figura de fieltro. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftfiguradefieltrocoleccion",
+      "name": "Colección · figura de fieltro",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: figura de fieltro. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftfiguradefieltrodetalle",
+      "name": "Detalle · figura de fieltro",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: figura de fieltro. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftfiguradefieltropresentacion",
+      "name": "Presentación · figura de fieltro",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: figura de fieltro. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodemaderaboceto",
+      "name": "Boceto · adorno de madera",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de madera. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodemaderapatron",
+      "name": "Patrón · adorno de madera",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de madera. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodemaderacoleccion",
+      "name": "Colección · adorno de madera",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de madera. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodemaderadetalle",
+      "name": "Detalle · adorno de madera",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de madera. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodemaderapresentacion",
+      "name": "Presentación · adorno de madera",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de madera. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcrafttarjetadepapelboceto",
+      "name": "Boceto · tarjeta de papel",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: tarjeta de papel. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcrafttarjetadepapelpatron",
+      "name": "Patrón · tarjeta de papel",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: tarjeta de papel. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcrafttarjetadepapelcoleccion",
+      "name": "Colección · tarjeta de papel",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: tarjeta de papel. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcrafttarjetadepapeldetalle",
+      "name": "Detalle · tarjeta de papel",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: tarjeta de papel. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcrafttarjetadepapelpresentacion",
+      "name": "Presentación · tarjeta de papel",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: tarjeta de papel. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftpulseradecuentasboceto",
+      "name": "Boceto · pulsera de cuentas",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: pulsera de cuentas. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftpulseradecuentaspatron",
+      "name": "Patrón · pulsera de cuentas",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: pulsera de cuentas. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftpulseradecuentascoleccion",
+      "name": "Colección · pulsera de cuentas",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: pulsera de cuentas. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftpulseradecuentasdetalle",
+      "name": "Detalle · pulsera de cuentas",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: pulsera de cuentas. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftpulseradecuentaspresentacion",
+      "name": "Presentación · pulsera de cuentas",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: pulsera de cuentas. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcojinbordadoboceto",
+      "name": "Boceto · cojín bordado",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cojín bordado. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcojinbordadopatron",
+      "name": "Patrón · cojín bordado",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cojín bordado. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcojinbordadocoleccion",
+      "name": "Colección · cojín bordado",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cojín bordado. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcojinbordadodetalle",
+      "name": "Detalle · cojín bordado",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cojín bordado. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcojinbordadopresentacion",
+      "name": "Presentación · cojín bordado",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cojín bordado. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcuencodearcillaboceto",
+      "name": "Boceto · cuenco de arcilla",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cuenco de arcilla. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcuencodearcillapatron",
+      "name": "Patrón · cuenco de arcilla",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cuenco de arcilla. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcuencodearcillacoleccion",
+      "name": "Colección · cuenco de arcilla",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cuenco de arcilla. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcuencodearcilladetalle",
+      "name": "Detalle · cuenco de arcilla",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cuenco de arcilla. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcuencodearcillapresentacion",
+      "name": "Presentación · cuenco de arcilla",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: cuenco de arcilla. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcolgantedemacrameboceto",
+      "name": "Boceto · colgante de macramé",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: colgante de macramé. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcolgantedemacramepatron",
+      "name": "Patrón · colgante de macramé",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: colgante de macramé. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcolgantedemacramecoleccion",
+      "name": "Colección · colgante de macramé",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: colgante de macramé. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcolgantedemacramedetalle",
+      "name": "Detalle · colgante de macramé",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: colgante de macramé. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftcolgantedemacramepresentacion",
+      "name": "Presentación · colgante de macramé",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: colgante de macramé. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftlibretaartesanalboceto",
+      "name": "Boceto · libreta artesanal",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: libreta artesanal. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftlibretaartesanalpatron",
+      "name": "Patrón · libreta artesanal",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: libreta artesanal. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftlibretaartesanalcoleccion",
+      "name": "Colección · libreta artesanal",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: libreta artesanal. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftlibretaartesanaldetalle",
+      "name": "Detalle · libreta artesanal",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: libreta artesanal. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftlibretaartesanalpresentacion",
+      "name": "Presentación · libreta artesanal",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: libreta artesanal. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodecrochetboceto",
+      "name": "Boceto · adorno de crochet",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de crochet. Crea una lámina de diseño con forma, material, detalle de textura y variantes de acabado. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodecrochetpatron",
+      "name": "Patrón · adorno de crochet",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de crochet. Propón un patrón visual repetible con módulos claros y zonas de unión, no una plantilla a escala validada. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodecrochetcoleccion",
+      "name": "Colección · adorno de crochet",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de crochet. Diseña tres piezas coordinadas con técnica, paleta y motivo compartidos. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodecrochetdetalle",
+      "name": "Detalle · adorno de crochet",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de crochet. Ilustra de cerca las uniones, puntadas o acabados relevantes para el diseño. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcraftadornodecrochetpresentacion",
+      "name": "Presentación · adorno de crochet",
+      "cat": "Manualidades y técnicas",
+      "prompt": "Encargo visual: adorno de crochet. Muestra el objeto artesanal terminado en una composición limpia con luz suave y materiales visibles. Referencia conceptual, no archivo de fabricación ni plano validado. Respeta los datos aportados."
+    },
+    {
+      "id": "nxdesign3dcollectibleastronautaficticioturnaround",
+      "name": "Turnaround · astronauta ficticio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: astronauta ficticio. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleastronautaficticioset",
+      "name": "Set · astronauta ficticio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: astronauta ficticio. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleastronautaficticioserie",
+      "name": "Serie · astronauta ficticio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: astronauta ficticio. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleastronautaficticiovitrina",
+      "name": "Vitrina · astronauta ficticio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: astronauta ficticio. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleastronautaficticiodiorama",
+      "name": "Diorama · astronauta ficticio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: astronauta ficticio. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblerobotamistosoturnaround",
+      "name": "Turnaround · robot amistoso",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: robot amistoso. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblerobotamistososet",
+      "name": "Set · robot amistoso",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: robot amistoso. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblerobotamistososerie",
+      "name": "Serie · robot amistoso",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: robot amistoso. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblerobotamistosovitrina",
+      "name": "Vitrina · robot amistoso",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: robot amistoso. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblerobotamistosodiorama",
+      "name": "Diorama · robot amistoso",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: robot amistoso. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblezorroaventureroturnaround",
+      "name": "Turnaround · zorro aventurero",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: zorro aventurero. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblezorroaventureroset",
+      "name": "Set · zorro aventurero",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: zorro aventurero. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblezorroaventureroserie",
+      "name": "Serie · zorro aventurero",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: zorro aventurero. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblezorroaventurerovitrina",
+      "name": "Vitrina · zorro aventurero",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: zorro aventurero. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblezorroaventurerodiorama",
+      "name": "Diorama · zorro aventurero",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: zorro aventurero. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledragonpequenoturnaround",
+      "name": "Turnaround · dragón pequeño",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dragón pequeño. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledragonpequenoset",
+      "name": "Set · dragón pequeño",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dragón pequeño. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledragonpequenoserie",
+      "name": "Serie · dragón pequeño",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dragón pequeño. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledragonpequenovitrina",
+      "name": "Vitrina · dragón pequeño",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dragón pequeño. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledragonpequenodiorama",
+      "name": "Diorama · dragón pequeño",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dragón pequeño. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblemascotademarcaturnaround",
+      "name": "Turnaround · mascota de marca",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: mascota de marca. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblemascotademarcaset",
+      "name": "Set · mascota de marca",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: mascota de marca. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblemascotademarcaserie",
+      "name": "Serie · mascota de marca",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: mascota de marca. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblemascotademarcavitrina",
+      "name": "Vitrina · mascota de marca",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: mascota de marca. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblemascotademarcadiorama",
+      "name": "Diorama · mascota de marca",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: mascota de marca. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblevehiculominiaturaturnaround",
+      "name": "Turnaround · vehículo miniatura",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: vehículo miniatura. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblevehiculominiaturaset",
+      "name": "Set · vehículo miniatura",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: vehículo miniatura. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblevehiculominiaturaserie",
+      "name": "Serie · vehículo miniatura",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: vehículo miniatura. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblevehiculominiaturavitrina",
+      "name": "Vitrina · vehículo miniatura",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: vehículo miniatura. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblevehiculominiaturadiorama",
+      "name": "Diorama · vehículo miniatura",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: vehículo miniatura. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledinosaurioturnaround",
+      "name": "Turnaround · dinosaurio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dinosaurio. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledinosaurioset",
+      "name": "Set · dinosaurio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dinosaurio. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledinosaurioserie",
+      "name": "Serie · dinosaurio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dinosaurio. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledinosauriovitrina",
+      "name": "Vitrina · dinosaurio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dinosaurio. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibledinosauriodiorama",
+      "name": "Diorama · dinosaurio",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: dinosaurio. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblepersonajedecuentoturnaround",
+      "name": "Turnaround · personaje de cuento",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: personaje de cuento. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblepersonajedecuentoset",
+      "name": "Set · personaje de cuento",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: personaje de cuento. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblepersonajedecuentoserie",
+      "name": "Serie · personaje de cuento",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: personaje de cuento. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblepersonajedecuentovitrina",
+      "name": "Vitrina · personaje de cuento",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: personaje de cuento. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblepersonajedecuentodiorama",
+      "name": "Diorama · personaje de cuento",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: personaje de cuento. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblecriaturamarinaturnaround",
+      "name": "Turnaround · criatura marina",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: criatura marina. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblecriaturamarinaset",
+      "name": "Set · criatura marina",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: criatura marina. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblecriaturamarinaserie",
+      "name": "Serie · criatura marina",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: criatura marina. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblecriaturamarinavitrina",
+      "name": "Vitrina · criatura marina",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: criatura marina. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectiblecriaturamarinadiorama",
+      "name": "Diorama · criatura marina",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: criatura marina. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleexploradorafantasticaturnaround",
+      "name": "Turnaround · exploradora fantástica",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: exploradora fantástica. Diseña una figura coleccionable con tres vistas consistentes y base estable conceptual. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleexploradorafantasticaset",
+      "name": "Set · exploradora fantástica",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: exploradora fantástica. Presenta figura con accesorios separados y escala coherente. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleexploradorafantasticaserie",
+      "name": "Serie · exploradora fantástica",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: exploradora fantástica. Diseña tres variantes de color manteniendo exactamente la misma silueta. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleexploradorafantasticavitrina",
+      "name": "Vitrina · exploradora fantástica",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: exploradora fantástica. Crea presentación premium con caja de ventana y base, sin logotipos ajenos. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    },
+    {
+      "id": "nxdesign3dcollectibleexploradorafantasticadiorama",
+      "name": "Diorama · exploradora fantástica",
+      "cat": "Juguetes y coleccionables",
+      "prompt": "Encargo visual: exploradora fantástica. Sitúa la figura en un escenario miniatura temático con base delimitada y composición legible. Respeta la referencia y los requisitos aportados; evita texto o datos inventados."
+    }
+  ]
+}

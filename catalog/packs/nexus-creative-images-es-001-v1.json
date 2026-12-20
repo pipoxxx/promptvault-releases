@@ -1,0 +1,3010 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-creative-images-es-001",
+  "name": "Nexus Creative Images · 500 en español",
+  "author": "PIPOX.LAB / IA",
+  "source": "Original: 100 encargos temáticos × 5 enfoques.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nxcreativeimagesfantasybibliotecaencantadaconceptart",
+      "name": "Concept art · biblioteca encantada",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: biblioteca encantada. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybibliotecaencantadadiurno",
+      "name": "Diurno · biblioteca encantada",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: biblioteca encantada. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybibliotecaencantadanocturno",
+      "name": "Nocturno · biblioteca encantada",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: biblioteca encantada. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybibliotecaencantadamapavisual",
+      "name": "Mapa visual · biblioteca encantada",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: biblioteca encantada. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybibliotecaencantadaminiatura",
+      "name": "Miniatura · biblioteca encantada",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: biblioteca encantada. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyciudadsobrenubesconceptart",
+      "name": "Concept art · ciudad sobre nubes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: ciudad sobre nubes. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyciudadsobrenubesdiurno",
+      "name": "Diurno · ciudad sobre nubes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: ciudad sobre nubes. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyciudadsobrenubesnocturno",
+      "name": "Nocturno · ciudad sobre nubes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: ciudad sobre nubes. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyciudadsobrenubesmapavisual",
+      "name": "Mapa visual · ciudad sobre nubes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: ciudad sobre nubes. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyciudadsobrenubesminiatura",
+      "name": "Miniatura · ciudad sobre nubes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: ciudad sobre nubes. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybosquedecristalesconceptart",
+      "name": "Concept art · bosque de cristales",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: bosque de cristales. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybosquedecristalesdiurno",
+      "name": "Diurno · bosque de cristales",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: bosque de cristales. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybosquedecristalesnocturno",
+      "name": "Nocturno · bosque de cristales",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: bosque de cristales. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybosquedecristalesmapavisual",
+      "name": "Mapa visual · bosque de cristales",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: bosque de cristales. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasybosquedecristalesminiatura",
+      "name": "Miniatura · bosque de cristales",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: bosque de cristales. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasycastillosumergidoconceptart",
+      "name": "Concept art · castillo sumergido",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: castillo sumergido. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasycastillosumergidodiurno",
+      "name": "Diurno · castillo sumergido",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: castillo sumergido. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasycastillosumergidonocturno",
+      "name": "Nocturno · castillo sumergido",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: castillo sumergido. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasycastillosumergidomapavisual",
+      "name": "Mapa visual · castillo sumergido",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: castillo sumergido. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasycastillosumergidominiatura",
+      "name": "Miniatura · castillo sumergido",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: castillo sumergido. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasymercadodealquimistasconceptart",
+      "name": "Concept art · mercado de alquimistas",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: mercado de alquimistas. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasymercadodealquimistasdiurno",
+      "name": "Diurno · mercado de alquimistas",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: mercado de alquimistas. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasymercadodealquimistasnocturno",
+      "name": "Nocturno · mercado de alquimistas",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: mercado de alquimistas. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasymercadodealquimistasmapavisual",
+      "name": "Mapa visual · mercado de alquimistas",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: mercado de alquimistas. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasymercadodealquimistasminiatura",
+      "name": "Miniatura · mercado de alquimistas",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: mercado de alquimistas. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasypuentederaicesgigantesconceptart",
+      "name": "Concept art · puente de raíces gigantes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: puente de raíces gigantes. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasypuentederaicesgigantesdiurno",
+      "name": "Diurno · puente de raíces gigantes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: puente de raíces gigantes. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasypuentederaicesgigantesnocturno",
+      "name": "Nocturno · puente de raíces gigantes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: puente de raíces gigantes. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasypuentederaicesgigantesmapavisual",
+      "name": "Mapa visual · puente de raíces gigantes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: puente de raíces gigantes. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasypuentederaicesgigantesminiatura",
+      "name": "Miniatura · puente de raíces gigantes",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: puente de raíces gigantes. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasytemplolunarconceptart",
+      "name": "Concept art · templo lunar",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: templo lunar. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasytemplolunardiurno",
+      "name": "Diurno · templo lunar",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: templo lunar. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasytemplolunarnocturno",
+      "name": "Nocturno · templo lunar",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: templo lunar. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasytemplolunarmapavisual",
+      "name": "Mapa visual · templo lunar",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: templo lunar. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasytemplolunarminiatura",
+      "name": "Miniatura · templo lunar",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: templo lunar. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyrefugiodedragonesconceptart",
+      "name": "Concept art · refugio de dragones",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: refugio de dragones. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyrefugiodedragonesdiurno",
+      "name": "Diurno · refugio de dragones",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: refugio de dragones. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyrefugiodedragonesnocturno",
+      "name": "Nocturno · refugio de dragones",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: refugio de dragones. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyrefugiodedragonesmapavisual",
+      "name": "Mapa visual · refugio de dragones",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: refugio de dragones. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyrefugiodedragonesminiatura",
+      "name": "Miniatura · refugio de dragones",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: refugio de dragones. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyportaldepiedraconceptart",
+      "name": "Concept art · portal de piedra",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: portal de piedra. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyportaldepiedradiurno",
+      "name": "Diurno · portal de piedra",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: portal de piedra. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyportaldepiedranocturno",
+      "name": "Nocturno · portal de piedra",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: portal de piedra. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyportaldepiedramapavisual",
+      "name": "Mapa visual · portal de piedra",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: portal de piedra. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyportaldepiedraminiatura",
+      "name": "Miniatura · portal de piedra",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: portal de piedra. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyobservatoriodehechicerosconceptart",
+      "name": "Concept art · observatorio de hechiceros",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: observatorio de hechiceros. Diseña una escena de exploración con tres planos de profundidad, escala humana y arquitectura coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyobservatoriodehechicerosdiurno",
+      "name": "Diurno · observatorio de hechiceros",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: observatorio de hechiceros. Ilustra la vida cotidiana del lugar con luz natural y detalles de su cultura. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyobservatoriodehechicerosnocturno",
+      "name": "Nocturno · observatorio de hechiceros",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: observatorio de hechiceros. Construye una atmósfera de misterio con fuentes de luz diegéticas y siluetas claras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyobservatoriodehechicerosmapavisual",
+      "name": "Mapa visual · observatorio de hechiceros",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: observatorio de hechiceros. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesfantasyobservatoriodehechicerosminiatura",
+      "name": "Miniatura · observatorio de hechiceros",
+      "cat": "Fantasía e historia",
+      "prompt": "Objetivo: observatorio de hechiceros. Convierte el entorno en un diorama fantástico de mesa con materiales táctiles y bordes definidos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificoloniamarcianaconceptoindustrial",
+      "name": "Concepto industrial · colonia marciana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: colonia marciana. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificoloniamarcianautopia",
+      "name": "Utopía · colonia marciana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: colonia marciana. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificoloniamarcianaretrofuturo",
+      "name": "Retro futuro · colonia marciana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: colonia marciana. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificoloniamarcianaexploracion",
+      "name": "Exploración · colonia marciana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: colonia marciana. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificoloniamarcianacorteconceptual",
+      "name": "Corte conceptual · colonia marciana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: colonia marciana. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificiudadsubmarinaconceptoindustrial",
+      "name": "Concepto industrial · ciudad submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: ciudad submarina. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificiudadsubmarinautopia",
+      "name": "Utopía · ciudad submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: ciudad submarina. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificiudadsubmarinaretrofuturo",
+      "name": "Retro futuro · ciudad submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: ciudad submarina. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificiudadsubmarinaexploracion",
+      "name": "Exploración · ciudad submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: ciudad submarina. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscificiudadsubmarinacorteconceptual",
+      "name": "Corte conceptual · ciudad submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: ciudad submarina. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiestacionorbitalconceptoindustrial",
+      "name": "Concepto industrial · estación orbital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: estación orbital. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiestacionorbitalutopia",
+      "name": "Utopía · estación orbital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: estación orbital. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiestacionorbitalretrofuturo",
+      "name": "Retro futuro · estación orbital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: estación orbital. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiestacionorbitalexploracion",
+      "name": "Exploración · estación orbital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: estación orbital. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiestacionorbitalcorteconceptual",
+      "name": "Corte conceptual · estación orbital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: estación orbital. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifitrengravitacionalconceptoindustrial",
+      "name": "Concepto industrial · tren gravitacional",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: tren gravitacional. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifitrengravitacionalutopia",
+      "name": "Utopía · tren gravitacional",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: tren gravitacional. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifitrengravitacionalretrofuturo",
+      "name": "Retro futuro · tren gravitacional",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: tren gravitacional. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifitrengravitacionalexploracion",
+      "name": "Exploración · tren gravitacional",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: tren gravitacional. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifitrengravitacionalcorteconceptual",
+      "name": "Corte conceptual · tren gravitacional",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: tren gravitacional. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiinvernaderoespacialconceptoindustrial",
+      "name": "Concepto industrial · invernadero espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: invernadero espacial. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiinvernaderoespacialutopia",
+      "name": "Utopía · invernadero espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: invernadero espacial. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiinvernaderoespacialretrofuturo",
+      "name": "Retro futuro · invernadero espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: invernadero espacial. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiinvernaderoespacialexploracion",
+      "name": "Exploración · invernadero espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: invernadero espacial. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiinvernaderoespacialcorteconceptual",
+      "name": "Corte conceptual · invernadero espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: invernadero espacial. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifirobotjardineroconceptoindustrial",
+      "name": "Concepto industrial · robot jardinero",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: robot jardinero. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifirobotjardineroutopia",
+      "name": "Utopía · robot jardinero",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: robot jardinero. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifirobotjardineroretrofuturo",
+      "name": "Retro futuro · robot jardinero",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: robot jardinero. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifirobotjardineroexploracion",
+      "name": "Exploración · robot jardinero",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: robot jardinero. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifirobotjardinerocorteconceptual",
+      "name": "Corte conceptual · robot jardinero",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: robot jardinero. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifilaboratoriolunarconceptoindustrial",
+      "name": "Concepto industrial · laboratorio lunar",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: laboratorio lunar. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifilaboratoriolunarutopia",
+      "name": "Utopía · laboratorio lunar",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: laboratorio lunar. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifilaboratoriolunarretrofuturo",
+      "name": "Retro futuro · laboratorio lunar",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: laboratorio lunar. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifilaboratoriolunarexploracion",
+      "name": "Exploración · laboratorio lunar",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: laboratorio lunar. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifilaboratoriolunarcorteconceptual",
+      "name": "Corte conceptual · laboratorio lunar",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: laboratorio lunar. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifipuertodenavesconceptoindustrial",
+      "name": "Concepto industrial · puerto de naves",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: puerto de naves. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifipuertodenavesutopia",
+      "name": "Utopía · puerto de naves",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: puerto de naves. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifipuertodenavesretrofuturo",
+      "name": "Retro futuro · puerto de naves",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: puerto de naves. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifipuertodenavesexploracion",
+      "name": "Exploración · puerto de naves",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: puerto de naves. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifipuertodenavescorteconceptual",
+      "name": "Corte conceptual · puerto de naves",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: puerto de naves. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifimercadodeandroidesconceptoindustrial",
+      "name": "Concepto industrial · mercado de androides",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: mercado de androides. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifimercadodeandroidesutopia",
+      "name": "Utopía · mercado de androides",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: mercado de androides. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifimercadodeandroidesretrofuturo",
+      "name": "Retro futuro · mercado de androides",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: mercado de androides. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifimercadodeandroidesexploracion",
+      "name": "Exploración · mercado de androides",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: mercado de androides. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifimercadodeandroidescorteconceptual",
+      "name": "Corte conceptual · mercado de androides",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: mercado de androides. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiarchivodememoriadigitalconceptoindustrial",
+      "name": "Concepto industrial · archivo de memoria digital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: archivo de memoria digital. Diseña un concepto futurista con componentes plausibles, escala y función legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiarchivodememoriadigitalutopia",
+      "name": "Utopía · archivo de memoria digital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: archivo de memoria digital. Presenta una visión luminosa y habitable con tecnología integrada y vegetación. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiarchivodememoriadigitalretrofuturo",
+      "name": "Retro futuro · archivo de memoria digital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: archivo de memoria digital. Reinterpreta el concepto con controles analógicos, metal esmaltado y estética futurista de los años sesenta. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiarchivodememoriadigitalexploracion",
+      "name": "Exploración · archivo de memoria digital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: archivo de memoria digital. Crea una escena narrativa de descubrimiento, con una figura pequeña que indique escala. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesscifiarchivodememoriadigitalcorteconceptual",
+      "name": "Corte conceptual · archivo de memoria digital",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Objetivo: archivo de memoria digital. Muestra interior y exterior en una sección ilustrada, sin afirmar precisión de ingeniería. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealoceanodentrodeunatazacomposicionimposible",
+      "name": "Composición imposible · océano dentro de una taza",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: océano dentro de una taza. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealoceanodentrodeunatazaminimalismo",
+      "name": "Minimalismo · océano dentro de una taza",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: océano dentro de una taza. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealoceanodentrodeunatazadoblerealidad",
+      "name": "Doble realidad · océano dentro de una taza",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: océano dentro de una taza. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealoceanodentrodeunatazacgitactil",
+      "name": "CGI táctil · océano dentro de una taza",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: océano dentro de una taza. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealoceanodentrodeunatazacollageonirico",
+      "name": "Collage onírico · océano dentro de una taza",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: océano dentro de una taza. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealciudadenunabombillacomposicionimposible",
+      "name": "Composición imposible · ciudad en una bombilla",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ciudad en una bombilla. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealciudadenunabombillaminimalismo",
+      "name": "Minimalismo · ciudad en una bombilla",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ciudad en una bombilla. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealciudadenunabombilladoblerealidad",
+      "name": "Doble realidad · ciudad en una bombilla",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ciudad en una bombilla. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealciudadenunabombillacgitactil",
+      "name": "CGI táctil · ciudad en una bombilla",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ciudad en una bombilla. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealciudadenunabombillacollageonirico",
+      "name": "Collage onírico · ciudad en una bombilla",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ciudad en una bombilla. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealrelojdenubescomposicionimposible",
+      "name": "Composición imposible · reloj de nubes",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: reloj de nubes. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealrelojdenubesminimalismo",
+      "name": "Minimalismo · reloj de nubes",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: reloj de nubes. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealrelojdenubesdoblerealidad",
+      "name": "Doble realidad · reloj de nubes",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: reloj de nubes. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealrelojdenubescgitactil",
+      "name": "CGI táctil · reloj de nubes",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: reloj de nubes. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealrelojdenubescollageonirico",
+      "name": "Collage onírico · reloj de nubes",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: reloj de nubes. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealescalerainfinitacomposicionimposible",
+      "name": "Composición imposible · escalera infinita",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: escalera infinita. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealescalerainfinitaminimalismo",
+      "name": "Minimalismo · escalera infinita",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: escalera infinita. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealescalerainfinitadoblerealidad",
+      "name": "Doble realidad · escalera infinita",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: escalera infinita. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealescalerainfinitacgitactil",
+      "name": "CGI táctil · escalera infinita",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: escalera infinita. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealescalerainfinitacollageonirico",
+      "name": "Collage onírico · escalera infinita",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: escalera infinita. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealmontanadepapelcomposicionimposible",
+      "name": "Composición imposible · montaña de papel",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: montaña de papel. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealmontanadepapelminimalismo",
+      "name": "Minimalismo · montaña de papel",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: montaña de papel. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealmontanadepapeldoblerealidad",
+      "name": "Doble realidad · montaña de papel",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: montaña de papel. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealmontanadepapelcgitactil",
+      "name": "CGI táctil · montaña de papel",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: montaña de papel. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealmontanadepapelcollageonirico",
+      "name": "Collage onírico · montaña de papel",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: montaña de papel. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealisladentrodeunojocomposicionimposible",
+      "name": "Composición imposible · isla dentro de un ojo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: isla dentro de un ojo. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealisladentrodeunojominimalismo",
+      "name": "Minimalismo · isla dentro de un ojo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: isla dentro de un ojo. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealisladentrodeunojodoblerealidad",
+      "name": "Doble realidad · isla dentro de un ojo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: isla dentro de un ojo. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealisladentrodeunojocgitactil",
+      "name": "CGI táctil · isla dentro de un ojo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: isla dentro de un ojo. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealisladentrodeunojocollageonirico",
+      "name": "Collage onírico · isla dentro de un ojo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: isla dentro de un ojo. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurreallluviadepetalossuspendidoscomposicionimposible",
+      "name": "Composición imposible · lluvia de pétalos suspendidos",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: lluvia de pétalos suspendidos. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurreallluviadepetalossuspendidosminimalismo",
+      "name": "Minimalismo · lluvia de pétalos suspendidos",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: lluvia de pétalos suspendidos. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurreallluviadepetalossuspendidosdoblerealidad",
+      "name": "Doble realidad · lluvia de pétalos suspendidos",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: lluvia de pétalos suspendidos. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurreallluviadepetalossuspendidoscgitactil",
+      "name": "CGI táctil · lluvia de pétalos suspendidos",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: lluvia de pétalos suspendidos. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurreallluviadepetalossuspendidoscollageonirico",
+      "name": "Collage onírico · lluvia de pétalos suspendidos",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: lluvia de pétalos suspendidos. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealplanetadeceramicacomposicionimposible",
+      "name": "Composición imposible · planeta de cerámica",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: planeta de cerámica. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealplanetadeceramicaminimalismo",
+      "name": "Minimalismo · planeta de cerámica",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: planeta de cerámica. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealplanetadeceramicadoblerealidad",
+      "name": "Doble realidad · planeta de cerámica",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: planeta de cerámica. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealplanetadeceramicacgitactil",
+      "name": "CGI táctil · planeta de cerámica",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: planeta de cerámica. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealplanetadeceramicacollageonirico",
+      "name": "Collage onírico · planeta de cerámica",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: planeta de cerámica. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealbosquedentrodeuncubocomposicionimposible",
+      "name": "Composición imposible · bosque dentro de un cubo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: bosque dentro de un cubo. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealbosquedentrodeuncubominimalismo",
+      "name": "Minimalismo · bosque dentro de un cubo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: bosque dentro de un cubo. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealbosquedentrodeuncubodoblerealidad",
+      "name": "Doble realidad · bosque dentro de un cubo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: bosque dentro de un cubo. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealbosquedentrodeuncubocgitactil",
+      "name": "CGI táctil · bosque dentro de un cubo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: bosque dentro de un cubo. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealbosquedentrodeuncubocollageonirico",
+      "name": "Collage onírico · bosque dentro de un cubo",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: bosque dentro de un cubo. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealventanahaciaotraestacioncomposicionimposible",
+      "name": "Composición imposible · ventana hacia otra estación",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ventana hacia otra estación. Combina escalas incompatibles en una escena visualmente integrada y con sombras coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealventanahaciaotraestacionminimalismo",
+      "name": "Minimalismo · ventana hacia otra estación",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ventana hacia otra estación. Aísla el concepto sobre fondo liso con pocos elementos y una silueta fuerte. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealventanahaciaotraestaciondoblerealidad",
+      "name": "Doble realidad · ventana hacia otra estación",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ventana hacia otra estación. Contrapone dos realidades en una sola composición sin costuras visibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealventanahaciaotraestacioncgitactil",
+      "name": "CGI táctil · ventana hacia otra estación",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ventana hacia otra estación. Renderiza materiales detallados, reflejos controlados y volumen convincente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagessurrealventanahaciaotraestacioncollageonirico",
+      "name": "Collage onírico · ventana hacia otra estación",
+      "cat": "3D, CGI y surrealismo",
+      "prompt": "Objetivo: ventana hacia otra estación. Usa recortes de papel, textura y capas para expresar el concepto sin perder legibilidad. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagestransformchaquetamaterial",
+      "name": "Material · chaqueta",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: chaqueta. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformchaquetacolor",
+      "name": "Color · chaqueta",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: chaqueta. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformchaquetaenvejecido",
+      "name": "Envejecido · chaqueta",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: chaqueta. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformchaquetarestaurado",
+      "name": "Restaurado · chaqueta",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: chaqueta. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformchaquetaacabadodecorativo",
+      "name": "Acabado decorativo · chaqueta",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: chaqueta. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsombreromaterial",
+      "name": "Material · sombrero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sombrero. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsombrerocolor",
+      "name": "Color · sombrero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sombrero. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsombreroenvejecido",
+      "name": "Envejecido · sombrero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sombrero. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsombrerorestaurado",
+      "name": "Restaurado · sombrero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sombrero. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsombreroacabadodecorativo",
+      "name": "Acabado decorativo · sombrero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sombrero. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformbolsomaterial",
+      "name": "Material · bolso",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: bolso. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformbolsocolor",
+      "name": "Color · bolso",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: bolso. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformbolsoenvejecido",
+      "name": "Envejecido · bolso",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: bolso. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformbolsorestaurado",
+      "name": "Restaurado · bolso",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: bolso. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformbolsoacabadodecorativo",
+      "name": "Acabado decorativo · bolso",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: bolso. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcalzadomaterial",
+      "name": "Material · calzado",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: calzado. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcalzadocolor",
+      "name": "Color · calzado",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: calzado. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcalzadoenvejecido",
+      "name": "Envejecido · calzado",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: calzado. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcalzadorestaurado",
+      "name": "Restaurado · calzado",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: calzado. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcalzadoacabadodecorativo",
+      "name": "Acabado decorativo · calzado",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: calzado. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformparedmaterial",
+      "name": "Material · pared",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: pared. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformparedcolor",
+      "name": "Color · pared",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: pared. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformparedenvejecido",
+      "name": "Envejecido · pared",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: pared. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformparedrestaurado",
+      "name": "Restaurado · pared",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: pared. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformparedacabadodecorativo",
+      "name": "Acabado decorativo · pared",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: pared. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmesamaterial",
+      "name": "Material · mesa",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: mesa. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmesacolor",
+      "name": "Color · mesa",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: mesa. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmesaenvejecido",
+      "name": "Envejecido · mesa",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: mesa. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmesarestaurado",
+      "name": "Restaurado · mesa",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: mesa. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmesaacabadodecorativo",
+      "name": "Acabado decorativo · mesa",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: mesa. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsofamaterial",
+      "name": "Material · sofá",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sofá. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsofacolor",
+      "name": "Color · sofá",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sofá. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsofaenvejecido",
+      "name": "Envejecido · sofá",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sofá. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsofarestaurado",
+      "name": "Restaurado · sofá",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sofá. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformsofaacabadodecorativo",
+      "name": "Acabado decorativo · sofá",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: sofá. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcortinamaterial",
+      "name": "Material · cortina",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: cortina. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcortinacolor",
+      "name": "Color · cortina",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: cortina. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcortinaenvejecido",
+      "name": "Envejecido · cortina",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: cortina. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcortinarestaurado",
+      "name": "Restaurado · cortina",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: cortina. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformcortinaacabadodecorativo",
+      "name": "Acabado decorativo · cortina",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: cortina. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformlamparamaterial",
+      "name": "Material · lámpara",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: lámpara. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformlamparacolor",
+      "name": "Color · lámpara",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: lámpara. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformlamparaenvejecido",
+      "name": "Envejecido · lámpara",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: lámpara. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformlampararestaurado",
+      "name": "Restaurado · lámpara",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: lámpara. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformlamparaacabadodecorativo",
+      "name": "Acabado decorativo · lámpara",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: lámpara. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmaceteromaterial",
+      "name": "Material · macetero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: macetero. Cambia solo el material del elemento a uno que indique el usuario; conserva forma, escala y perspectiva. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmaceterocolor",
+      "name": "Color · macetero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: macetero. Sustituye solo el color solicitado, manteniendo luces, textura, sombras y objetos vecinos. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmaceteroenvejecido",
+      "name": "Envejecido · macetero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: macetero. Añade desgaste natural solo a este elemento, sin dañar el entorno ni modificar el encuadre. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmaceterorestaurado",
+      "name": "Restaurado · macetero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: macetero. Elimina manchas y desgaste únicamente del elemento indicado, sin borrar sus detalles originales. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagestransformmaceteroacabadodecorativo",
+      "name": "Acabado decorativo · macetero",
+      "cat": "Edición de precisión",
+      "prompt": "Objetivo: macetero. Aplica el patrón solicitado únicamente dentro de sus bordes y respeta oclusiones y pliegues. Usa la imagen de referencia; si falta, solicítala."
+    },
+    {
+      "id": "nxcreativeimagescharactercartografademundosficha",
+      "name": "Ficha · cartógrafa de mundos",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: cartógrafa de mundos. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactercartografademundosmomentocotidiano",
+      "name": "Momento cotidiano · cartógrafa de mundos",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: cartógrafa de mundos. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactercartografademundossiluetas",
+      "name": "Siluetas · cartógrafa de mundos",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: cartógrafa de mundos. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactercartografademundosaccesorios",
+      "name": "Accesorios · cartógrafa de mundos",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: cartógrafa de mundos. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactercartografademundosexpresiones",
+      "name": "Expresiones · cartógrafa de mundos",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: cartógrafa de mundos. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactermensajerodeldesiertoficha",
+      "name": "Ficha · mensajero del desierto",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: mensajero del desierto. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactermensajerodeldesiertomomentocotidiano",
+      "name": "Momento cotidiano · mensajero del desierto",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: mensajero del desierto. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactermensajerodeldesiertosiluetas",
+      "name": "Siluetas · mensajero del desierto",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: mensajero del desierto. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactermensajerodeldesiertoaccesorios",
+      "name": "Accesorios · mensajero del desierto",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: mensajero del desierto. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharactermensajerodeldesiertoexpresiones",
+      "name": "Expresiones · mensajero del desierto",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: mensajero del desierto. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterinventoradeautomatasficha",
+      "name": "Ficha · inventora de autómatas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: inventora de autómatas. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterinventoradeautomatasmomentocotidiano",
+      "name": "Momento cotidiano · inventora de autómatas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: inventora de autómatas. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterinventoradeautomatassiluetas",
+      "name": "Siluetas · inventora de autómatas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: inventora de autómatas. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterinventoradeautomatasaccesorios",
+      "name": "Accesorios · inventora de autómatas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: inventora de autómatas. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterinventoradeautomatasexpresiones",
+      "name": "Expresiones · inventora de autómatas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: inventora de autómatas. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterguardiandelbosqueficha",
+      "name": "Ficha · guardián del bosque",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: guardián del bosque. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterguardiandelbosquemomentocotidiano",
+      "name": "Momento cotidiano · guardián del bosque",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: guardián del bosque. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterguardiandelbosquesiluetas",
+      "name": "Siluetas · guardián del bosque",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: guardián del bosque. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterguardiandelbosqueaccesorios",
+      "name": "Accesorios · guardián del bosque",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: guardián del bosque. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterguardiandelbosqueexpresiones",
+      "name": "Expresiones · guardián del bosque",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: guardián del bosque. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterpilotodedirigibleficha",
+      "name": "Ficha · piloto de dirigible",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: piloto de dirigible. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterpilotodedirigiblemomentocotidiano",
+      "name": "Momento cotidiano · piloto de dirigible",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: piloto de dirigible. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterpilotodedirigiblesiluetas",
+      "name": "Siluetas · piloto de dirigible",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: piloto de dirigible. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterpilotodedirigibleaccesorios",
+      "name": "Accesorios · piloto de dirigible",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: piloto de dirigible. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterpilotodedirigibleexpresiones",
+      "name": "Expresiones · piloto de dirigible",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: piloto de dirigible. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterdetectivelunarficha",
+      "name": "Ficha · detective lunar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: detective lunar. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterdetectivelunarmomentocotidiano",
+      "name": "Momento cotidiano · detective lunar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: detective lunar. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterdetectivelunarsiluetas",
+      "name": "Siluetas · detective lunar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: detective lunar. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterdetectivelunaraccesorios",
+      "name": "Accesorios · detective lunar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: detective lunar. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterdetectivelunarexpresiones",
+      "name": "Expresiones · detective lunar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: detective lunar. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterchefdeunanaveficha",
+      "name": "Ficha · chef de una nave",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: chef de una nave. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterchefdeunanavemomentocotidiano",
+      "name": "Momento cotidiano · chef de una nave",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: chef de una nave. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterchefdeunanavesiluetas",
+      "name": "Siluetas · chef de una nave",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: chef de una nave. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterchefdeunanaveaccesorios",
+      "name": "Accesorios · chef de una nave",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: chef de una nave. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterchefdeunanaveexpresiones",
+      "name": "Expresiones · chef de una nave",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: chef de una nave. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterartistadesombrasficha",
+      "name": "Ficha · artista de sombras",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: artista de sombras. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterartistadesombrasmomentocotidiano",
+      "name": "Momento cotidiano · artista de sombras",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: artista de sombras. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterartistadesombrassiluetas",
+      "name": "Siluetas · artista de sombras",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: artista de sombras. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterartistadesombrasaccesorios",
+      "name": "Accesorios · artista de sombras",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: artista de sombras. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterartistadesombrasexpresiones",
+      "name": "Expresiones · artista de sombras",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: artista de sombras. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterexploradorapolarficha",
+      "name": "Ficha · exploradora polar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: exploradora polar. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterexploradorapolarmomentocotidiano",
+      "name": "Momento cotidiano · exploradora polar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: exploradora polar. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterexploradorapolarsiluetas",
+      "name": "Siluetas · exploradora polar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: exploradora polar. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterexploradorapolaraccesorios",
+      "name": "Accesorios · exploradora polar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: exploradora polar. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterexploradorapolarexpresiones",
+      "name": "Expresiones · exploradora polar",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: exploradora polar. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterrelojerodecriaturasficha",
+      "name": "Ficha · relojero de criaturas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: relojero de criaturas. Diseña una hoja de personaje con vista frontal, lateral y posterior, proporciones y vestuario consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterrelojerodecriaturasmomentocotidiano",
+      "name": "Momento cotidiano · relojero de criaturas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: relojero de criaturas. Ilustra al personaje realizando una acción propia de su oficio en un entorno narrativo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterrelojerodecriaturassiluetas",
+      "name": "Siluetas · relojero de criaturas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: relojero de criaturas. Explora cinco siluetas distinguibles para el mismo concepto y presenta una hoja limpia sin texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterrelojerodecriaturasaccesorios",
+      "name": "Accesorios · relojero de criaturas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: relojero de criaturas. Crea una hoja de accesorios funcionales con vistas separadas y escala visual coherente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagescharacterrelojerodecriaturasexpresiones",
+      "name": "Expresiones · relojero de criaturas",
+      "cat": "Arte y personajes",
+      "prompt": "Objetivo: relojero de criaturas. Presenta seis expresiones del mismo personaje con identidad, encuadre y luz constantes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectssiluetahumanacausticas",
+      "name": "Caústicas · silueta humana",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: silueta humana. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectssiluetahumanaprisma",
+      "name": "Prisma · silueta humana",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: silueta humana. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectssiluetahumanaparticulas",
+      "name": "Partículas · silueta humana",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: silueta humana. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectssiluetahumanavolumetria",
+      "name": "Volumetría · silueta humana",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: silueta humana. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectssiluetahumanacontorno",
+      "name": "Contorno · silueta humana",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: silueta humana. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesculturadepiedracausticas",
+      "name": "Caústicas · escultura de piedra",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: escultura de piedra. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesculturadepiedraprisma",
+      "name": "Prisma · escultura de piedra",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: escultura de piedra. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesculturadepiedraparticulas",
+      "name": "Partículas · escultura de piedra",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: escultura de piedra. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesculturadepiedravolumetria",
+      "name": "Volumetría · escultura de piedra",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: escultura de piedra. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesculturadepiedracontorno",
+      "name": "Contorno · escultura de piedra",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: escultura de piedra. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsarbolsolitariocausticas",
+      "name": "Caústicas · árbol solitario",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: árbol solitario. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsarbolsolitarioprisma",
+      "name": "Prisma · árbol solitario",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: árbol solitario. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsarbolsolitarioparticulas",
+      "name": "Partículas · árbol solitario",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: árbol solitario. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsarbolsolitariovolumetria",
+      "name": "Volumetría · árbol solitario",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: árbol solitario. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsarbolsolitariocontorno",
+      "name": "Contorno · árbol solitario",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: árbol solitario. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsautomovildetenidocausticas",
+      "name": "Caústicas · automóvil detenido",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: automóvil detenido. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsautomovildetenidoprisma",
+      "name": "Prisma · automóvil detenido",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: automóvil detenido. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsautomovildetenidoparticulas",
+      "name": "Partículas · automóvil detenido",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: automóvil detenido. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsautomovildetenidovolumetria",
+      "name": "Volumetría · automóvil detenido",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: automóvil detenido. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsautomovildetenidocontorno",
+      "name": "Contorno · automóvil detenido",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: automóvil detenido. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsflorabiertacausticas",
+      "name": "Caústicas · flor abierta",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: flor abierta. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsflorabiertaprisma",
+      "name": "Prisma · flor abierta",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: flor abierta. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsflorabiertaparticulas",
+      "name": "Partículas · flor abierta",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: flor abierta. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsflorabiertavolumetria",
+      "name": "Volumetría · flor abierta",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: flor abierta. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsflorabiertacontorno",
+      "name": "Contorno · flor abierta",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: flor abierta. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsedificiomodernocausticas",
+      "name": "Caústicas · edificio moderno",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: edificio moderno. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsedificiomodernoprisma",
+      "name": "Prisma · edificio moderno",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: edificio moderno. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsedificiomodernoparticulas",
+      "name": "Partículas · edificio moderno",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: edificio moderno. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsedificiomodernovolumetria",
+      "name": "Volumetría · edificio moderno",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: edificio moderno. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsedificiomodernocontorno",
+      "name": "Contorno · edificio moderno",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: edificio moderno. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectscascofuturistacausticas",
+      "name": "Caústicas · casco futurista",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: casco futurista. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectscascofuturistaprisma",
+      "name": "Prisma · casco futurista",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: casco futurista. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectscascofuturistaparticulas",
+      "name": "Partículas · casco futurista",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: casco futurista. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectscascofuturistavolumetria",
+      "name": "Volumetría · casco futurista",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: casco futurista. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectscascofuturistacontorno",
+      "name": "Contorno · casco futurista",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: casco futurista. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsrelojdebolsillocausticas",
+      "name": "Caústicas · reloj de bolsillo",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: reloj de bolsillo. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsrelojdebolsilloprisma",
+      "name": "Prisma · reloj de bolsillo",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: reloj de bolsillo. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsrelojdebolsilloparticulas",
+      "name": "Partículas · reloj de bolsillo",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: reloj de bolsillo. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsrelojdebolsillovolumetria",
+      "name": "Volumetría · reloj de bolsillo",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: reloj de bolsillo. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsrelojdebolsillocontorno",
+      "name": "Contorno · reloj de bolsillo",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: reloj de bolsillo. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesferadevidriocausticas",
+      "name": "Caústicas · esfera de vidrio",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: esfera de vidrio. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesferadevidrioprisma",
+      "name": "Prisma · esfera de vidrio",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: esfera de vidrio. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesferadevidrioparticulas",
+      "name": "Partículas · esfera de vidrio",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: esfera de vidrio. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesferadevidriovolumetria",
+      "name": "Volumetría · esfera de vidrio",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: esfera de vidrio. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectsesferadevidriocontorno",
+      "name": "Contorno · esfera de vidrio",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: esfera de vidrio. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectspasillovaciocausticas",
+      "name": "Caústicas · pasillo vacío",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: pasillo vacío. Ilumina con patrones de luz refractada y reflejos plausibles que sigan el volumen. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectspasillovacioprisma",
+      "name": "Prisma · pasillo vacío",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: pasillo vacío. Crea dispersión cromática localizada, separando el sujeto del fondo sin saturarlo. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectspasillovacioparticulas",
+      "name": "Partículas · pasillo vacío",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: pasillo vacío. Añade partículas en suspensión con profundidad, tamaño variable y luz direccional. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectspasillovaciovolumetria",
+      "name": "Volumetría · pasillo vacío",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: pasillo vacío. Utiliza niebla ligera y haces de luz con sombras físicamente coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimageseffectspasillovaciocontorno",
+      "name": "Contorno · pasillo vacío",
+      "cat": "Iluminación y efectos",
+      "prompt": "Objetivo: pasillo vacío. Destaca la silueta con dos luces de borde complementarias y conserva el detalle central. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperrosalchichacuento",
+      "name": "Cuento · perro salchicha",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro salchicha. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperrosalchichafabula",
+      "name": "Fábula · perro salchicha",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro salchicha. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperrosalchichainsignia",
+      "name": "Insignia · perro salchicha",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro salchicha. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperrosalchichamundominiatura",
+      "name": "Mundo miniatura · perro salchicha",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro salchicha. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperrosalchichaalbum",
+      "name": "Álbum · perro salchicha",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro salchicha. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatoatigradocuento",
+      "name": "Cuento · gato atigrado",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato atigrado. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatoatigradofabula",
+      "name": "Fábula · gato atigrado",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato atigrado. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatoatigradoinsignia",
+      "name": "Insignia · gato atigrado",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato atigrado. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatoatigradomundominiatura",
+      "name": "Mundo miniatura · gato atigrado",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato atigrado. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatoatigradoalbum",
+      "name": "Álbum · gato atigrado",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato atigrado. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetconejocuento",
+      "name": "Cuento · conejo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: conejo. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetconejofabula",
+      "name": "Fábula · conejo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: conejo. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetconejoinsignia",
+      "name": "Insignia · conejo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: conejo. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetconejomundominiatura",
+      "name": "Mundo miniatura · conejo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: conejo. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetconejoalbum",
+      "name": "Álbum · conejo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: conejo. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethuroncuento",
+      "name": "Cuento · hurón",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hurón. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethuronfabula",
+      "name": "Fábula · hurón",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hurón. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethuroninsignia",
+      "name": "Insignia · hurón",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hurón. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethuronmundominiatura",
+      "name": "Mundo miniatura · hurón",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hurón. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethuronalbum",
+      "name": "Álbum · hurón",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hurón. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetlorocuento",
+      "name": "Cuento · loro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: loro. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetlorofabula",
+      "name": "Fábula · loro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: loro. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetloroinsignia",
+      "name": "Insignia · loro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: loro. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetloromundominiatura",
+      "name": "Mundo miniatura · loro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: loro. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetloroalbum",
+      "name": "Álbum · loro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: loro. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespettortugacuento",
+      "name": "Cuento · tortuga",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: tortuga. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespettortugafabula",
+      "name": "Fábula · tortuga",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: tortuga. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespettortugainsignia",
+      "name": "Insignia · tortuga",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: tortuga. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespettortugamundominiatura",
+      "name": "Mundo miniatura · tortuga",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: tortuga. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespettortugaalbum",
+      "name": "Álbum · tortuga",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: tortuga. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethamstercuento",
+      "name": "Cuento · hámster",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hámster. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethamsterfabula",
+      "name": "Fábula · hámster",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hámster. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethamsterinsignia",
+      "name": "Insignia · hámster",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hámster. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethamstermundominiatura",
+      "name": "Mundo miniatura · hámster",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hámster. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespethamsteralbum",
+      "name": "Álbum · hámster",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: hámster. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetcobayacuento",
+      "name": "Cuento · cobaya",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: cobaya. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetcobayafabula",
+      "name": "Fábula · cobaya",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: cobaya. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetcobayainsignia",
+      "name": "Insignia · cobaya",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: cobaya. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetcobayamundominiatura",
+      "name": "Mundo miniatura · cobaya",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: cobaya. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetcobayaalbum",
+      "name": "Álbum · cobaya",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: cobaya. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperromestizocuento",
+      "name": "Cuento · perro mestizo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro mestizo. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperromestizofabula",
+      "name": "Fábula · perro mestizo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro mestizo. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperromestizoinsignia",
+      "name": "Insignia · perro mestizo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro mestizo. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperromestizomundominiatura",
+      "name": "Mundo miniatura · perro mestizo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro mestizo. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetperromestizoalbum",
+      "name": "Álbum · perro mestizo",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: perro mestizo. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatonegrocuento",
+      "name": "Cuento · gato negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato negro. Ilustra una aventura infantil protagonizada por la mascota, conservando rasgos reconocibles de referencia. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatonegrofabula",
+      "name": "Fábula · gato negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato negro. Crea una escena de fábula con objetos a escala y un ambiente acogedor, sin deformar su anatomía. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatonegroinsignia",
+      "name": "Insignia · gato negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato negro. Diseña un emblema gráfico con su silueta característica y formas cerradas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatonegromundominiatura",
+      "name": "Mundo miniatura · gato negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato negro. Sitúa al animal en un escenario diminuto imaginario, con iluminación y proporciones coherentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagespetgatonegroalbum",
+      "name": "Álbum · gato negro",
+      "cat": "Pet Studio · Mascotas",
+      "prompt": "Objetivo: gato negro. Crea un tríptico de momentos ficticios alegres con la misma mascota y apariencia consistente. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryestaciondetrenvaciaestablecimiento",
+      "name": "Establecimiento · estación de tren vacía",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: estación de tren vacía. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryestaciondetrenvaciasuspenso",
+      "name": "Suspenso · estación de tren vacía",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: estación de tren vacía. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryestaciondetrenvacianostalgia",
+      "name": "Nostalgia · estación de tren vacía",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: estación de tren vacía. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryestaciondetrenvaciarevelacion",
+      "name": "Revelación · estación de tren vacía",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: estación de tren vacía. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryestaciondetrenvaciatriptico",
+      "name": "Tríptico · estación de tren vacía",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: estación de tren vacía. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycafeteriaantesdeabrirestablecimiento",
+      "name": "Establecimiento · cafetería antes de abrir",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: cafetería antes de abrir. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycafeteriaantesdeabrirsuspenso",
+      "name": "Suspenso · cafetería antes de abrir",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: cafetería antes de abrir. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycafeteriaantesdeabrirnostalgia",
+      "name": "Nostalgia · cafetería antes de abrir",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: cafetería antes de abrir. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycafeteriaantesdeabrirrevelacion",
+      "name": "Revelación · cafetería antes de abrir",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: cafetería antes de abrir. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycafeteriaantesdeabrirtriptico",
+      "name": "Tríptico · cafetería antes de abrir",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: cafetería antes de abrir. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryteatroabandonadoestablecimiento",
+      "name": "Establecimiento · teatro abandonado",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: teatro abandonado. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryteatroabandonadosuspenso",
+      "name": "Suspenso · teatro abandonado",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: teatro abandonado. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryteatroabandonadonostalgia",
+      "name": "Nostalgia · teatro abandonado",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: teatro abandonado. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryteatroabandonadorevelacion",
+      "name": "Revelación · teatro abandonado",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: teatro abandonado. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryteatroabandonadotriptico",
+      "name": "Tríptico · teatro abandonado",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: teatro abandonado. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryfaroenlacostaestablecimiento",
+      "name": "Establecimiento · faro en la costa",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: faro en la costa. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryfaroenlacostasuspenso",
+      "name": "Suspenso · faro en la costa",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: faro en la costa. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryfaroenlacostanostalgia",
+      "name": "Nostalgia · faro en la costa",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: faro en la costa. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryfaroenlacostarevelacion",
+      "name": "Revelación · faro en la costa",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: faro en la costa. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryfaroenlacostatriptico",
+      "name": "Tríptico · faro en la costa",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: faro en la costa. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorytallerderelojeriaestablecimiento",
+      "name": "Establecimiento · taller de relojería",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: taller de relojería. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorytallerderelojeriasuspenso",
+      "name": "Suspenso · taller de relojería",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: taller de relojería. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorytallerderelojerianostalgia",
+      "name": "Nostalgia · taller de relojería",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: taller de relojería. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorytallerderelojeriarevelacion",
+      "name": "Revelación · taller de relojería",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: taller de relojería. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorytallerderelojeriatriptico",
+      "name": "Tríptico · taller de relojería",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: taller de relojería. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryhotelenlamontanaestablecimiento",
+      "name": "Establecimiento · hotel en la montaña",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: hotel en la montaña. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryhotelenlamontanasuspenso",
+      "name": "Suspenso · hotel en la montaña",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: hotel en la montaña. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryhotelenlamontananostalgia",
+      "name": "Nostalgia · hotel en la montaña",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: hotel en la montaña. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryhotelenlamontanarevelacion",
+      "name": "Revelación · hotel en la montaña",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: hotel en la montaña. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryhotelenlamontanatriptico",
+      "name": "Tríptico · hotel en la montaña",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: hotel en la montaña. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryinvernaderonocturnoestablecimiento",
+      "name": "Establecimiento · invernadero nocturno",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: invernadero nocturno. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryinvernaderonocturnosuspenso",
+      "name": "Suspenso · invernadero nocturno",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: invernadero nocturno. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryinvernaderonocturnonostalgia",
+      "name": "Nostalgia · invernadero nocturno",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: invernadero nocturno. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryinvernaderonocturnorevelacion",
+      "name": "Revelación · invernadero nocturno",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: invernadero nocturno. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryinvernaderonocturnotriptico",
+      "name": "Tríptico · invernadero nocturno",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: invernadero nocturno. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorypuenteenlanieblaestablecimiento",
+      "name": "Establecimiento · puente en la niebla",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: puente en la niebla. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorypuenteenlanieblasuspenso",
+      "name": "Suspenso · puente en la niebla",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: puente en la niebla. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorypuenteenlanieblanostalgia",
+      "name": "Nostalgia · puente en la niebla",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: puente en la niebla. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorypuenteenlanieblarevelacion",
+      "name": "Revelación · puente en la niebla",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: puente en la niebla. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorypuenteenlanieblatriptico",
+      "name": "Tríptico · puente en la niebla",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: puente en la niebla. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryobservatorioastronomicoestablecimiento",
+      "name": "Establecimiento · observatorio astronómico",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: observatorio astronómico. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryobservatorioastronomicosuspenso",
+      "name": "Suspenso · observatorio astronómico",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: observatorio astronómico. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryobservatorioastronomiconostalgia",
+      "name": "Nostalgia · observatorio astronómico",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: observatorio astronómico. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryobservatorioastronomicorevelacion",
+      "name": "Revelación · observatorio astronómico",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: observatorio astronómico. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstoryobservatorioastronomicotriptico",
+      "name": "Tríptico · observatorio astronómico",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: observatorio astronómico. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycalledespuesdelalluviaestablecimiento",
+      "name": "Establecimiento · calle después de la lluvia",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: calle después de la lluvia. Crea un plano general cinematográfico que establezca lugar, escala y atmósfera. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycalledespuesdelalluviasuspenso",
+      "name": "Suspenso · calle después de la lluvia",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: calle después de la lluvia. Sugiere una historia mediante sombras, pistas ambientales y encuadre contenido, sin violencia gráfica. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycalledespuesdelalluvianostalgia",
+      "name": "Nostalgia · calle después de la lluvia",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: calle después de la lluvia. Construye una imagen cálida con objetos que sugieran recuerdos, luz suave y composición pausada. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycalledespuesdelalluviarevelacion",
+      "name": "Revelación · calle después de la lluvia",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: calle después de la lluvia. Usa una apertura visual hacia un elemento central inesperado sin perder coherencia espacial. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesstorycalledespuesdelalluviatriptico",
+      "name": "Tríptico · calle después de la lluvia",
+      "cat": "Escenas de cine",
+      "prompt": "Objetivo: calle después de la lluvia. Presenta tres momentos narrativos del lugar con continuidad de espacio, paleta y objetos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmedusagrabado",
+      "name": "Grabado · medusa",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: medusa. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmedusamosaico",
+      "name": "Mosaico · medusa",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: medusa. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmedusavitral",
+      "name": "Vitral · medusa",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: medusa. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmedusatinta",
+      "name": "Tinta · medusa",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: medusa. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmedusapapel",
+      "name": "Papel · medusa",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: medusa. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcolibrigrabado",
+      "name": "Grabado · colibrí",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: colibrí. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcolibrimosaico",
+      "name": "Mosaico · colibrí",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: colibrí. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcolibrivitral",
+      "name": "Vitral · colibrí",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: colibrí. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcolibritinta",
+      "name": "Tinta · colibrí",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: colibrí. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcolibripapel",
+      "name": "Papel · colibrí",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: colibrí. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartorquideagrabado",
+      "name": "Grabado · orquídea",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: orquídea. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartorquideamosaico",
+      "name": "Mosaico · orquídea",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: orquídea. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartorquideavitral",
+      "name": "Vitral · orquídea",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: orquídea. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartorquideatinta",
+      "name": "Tinta · orquídea",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: orquídea. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartorquideapapel",
+      "name": "Papel · orquídea",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: orquídea. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmontananevadagrabado",
+      "name": "Grabado · montaña nevada",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: montaña nevada. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmontananevadamosaico",
+      "name": "Mosaico · montaña nevada",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: montaña nevada. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmontananevadavitral",
+      "name": "Vitral · montaña nevada",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: montaña nevada. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmontananevadatinta",
+      "name": "Tinta · montaña nevada",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: montaña nevada. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartmontananevadapapel",
+      "name": "Papel · montaña nevada",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: montaña nevada. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartbarcodevelagrabado",
+      "name": "Grabado · barco de vela",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: barco de vela. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartbarcodevelamosaico",
+      "name": "Mosaico · barco de vela",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: barco de vela. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartbarcodevelavitral",
+      "name": "Vitral · barco de vela",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: barco de vela. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartbarcodevelatinta",
+      "name": "Tinta · barco de vela",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: barco de vela. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartbarcodevelapapel",
+      "name": "Papel · barco de vela",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: barco de vela. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartzorrograbado",
+      "name": "Grabado · zorro",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: zorro. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartzorromosaico",
+      "name": "Mosaico · zorro",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: zorro. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartzorrovitral",
+      "name": "Vitral · zorro",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: zorro. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartzorrotinta",
+      "name": "Tinta · zorro",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: zorro. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartzorropapel",
+      "name": "Papel · zorro",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: zorro. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcaracolgrabado",
+      "name": "Grabado · caracol",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: caracol. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcaracolmosaico",
+      "name": "Mosaico · caracol",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: caracol. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcaracolvitral",
+      "name": "Vitral · caracol",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: caracol. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcaracoltinta",
+      "name": "Tinta · caracol",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: caracol. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartcaracolpapel",
+      "name": "Papel · caracol",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: caracol. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartciudadcosteragrabado",
+      "name": "Grabado · ciudad costera",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: ciudad costera. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartciudadcosteramosaico",
+      "name": "Mosaico · ciudad costera",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: ciudad costera. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartciudadcosteravitral",
+      "name": "Vitral · ciudad costera",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: ciudad costera. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartciudadcosteratinta",
+      "name": "Tinta · ciudad costera",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: ciudad costera. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartciudadcosterapapel",
+      "name": "Papel · ciudad costera",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: ciudad costera. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartinstrumentodecuerdagrabado",
+      "name": "Grabado · instrumento de cuerda",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: instrumento de cuerda. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartinstrumentodecuerdamosaico",
+      "name": "Mosaico · instrumento de cuerda",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: instrumento de cuerda. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartinstrumentodecuerdavitral",
+      "name": "Vitral · instrumento de cuerda",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: instrumento de cuerda. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartinstrumentodecuerdatinta",
+      "name": "Tinta · instrumento de cuerda",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: instrumento de cuerda. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartinstrumentodecuerdapapel",
+      "name": "Papel · instrumento de cuerda",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: instrumento de cuerda. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartrelojantiguograbado",
+      "name": "Grabado · reloj antiguo",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: reloj antiguo. Ilustra con líneas de grabado, contraste tonal y textura de papel. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartrelojantiguomosaico",
+      "name": "Mosaico · reloj antiguo",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: reloj antiguo. Compón la figura con teselas visibles y separación clara entre piezas. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartrelojantiguovitral",
+      "name": "Vitral · reloj antiguo",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: reloj antiguo. Diseña zonas translúcidas de color delimitadas por líneas oscuras. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartrelojantiguotinta",
+      "name": "Tinta · reloj antiguo",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: reloj antiguo. Representa el motivo con manchas de tinta controladas, reservas blancas y gestos expresivos. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesartrelojantiguopapel",
+      "name": "Papel · reloj antiguo",
+      "cat": "Ilustración y arte digital",
+      "prompt": "Objetivo: reloj antiguo. Construye una ilustración de capas de papel recortado con sombras ligeras y contornos legibles. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldarchipielagoflotanteatlas",
+      "name": "Atlas · archipiélago flotante",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: archipiélago flotante. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldarchipielagoflotanteisometrico",
+      "name": "Isométrico · archipiélago flotante",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: archipiélago flotante. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldarchipielagoflotanterutas",
+      "name": "Rutas · archipiélago flotante",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: archipiélago flotante. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldarchipielagoflotanteseccion",
+      "name": "Sección · archipiélago flotante",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: archipiélago flotante. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldarchipielagoflotantepostal",
+      "name": "Postal · archipiélago flotante",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: archipiélago flotante. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudaddecanalesatlas",
+      "name": "Atlas · ciudad de canales",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad de canales. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudaddecanalesisometrico",
+      "name": "Isométrico · ciudad de canales",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad de canales. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudaddecanalesrutas",
+      "name": "Rutas · ciudad de canales",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad de canales. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudaddecanalesseccion",
+      "name": "Sección · ciudad de canales",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad de canales. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudaddecanalespostal",
+      "name": "Postal · ciudad de canales",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad de canales. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldreinodeserticoatlas",
+      "name": "Atlas · reino desértico",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: reino desértico. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldreinodeserticoisometrico",
+      "name": "Isométrico · reino desértico",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: reino desértico. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldreinodeserticorutas",
+      "name": "Rutas · reino desértico",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: reino desértico. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldreinodeserticoseccion",
+      "name": "Sección · reino desértico",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: reino desértico. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldreinodeserticopostal",
+      "name": "Postal · reino desértico",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: reino desértico. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldvalledegigantesatlas",
+      "name": "Atlas · valle de gigantes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: valle de gigantes. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldvalledegigantesisometrico",
+      "name": "Isométrico · valle de gigantes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: valle de gigantes. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldvalledegigantesrutas",
+      "name": "Rutas · valle de gigantes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: valle de gigantes. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldvalledegigantesseccion",
+      "name": "Sección · valle de gigantes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: valle de gigantes. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldvalledegigantespostal",
+      "name": "Postal · valle de gigantes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: valle de gigantes. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcuevasbioluminiscentesatlas",
+      "name": "Atlas · cuevas bioluminiscentes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cuevas bioluminiscentes. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcuevasbioluminiscentesisometrico",
+      "name": "Isométrico · cuevas bioluminiscentes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cuevas bioluminiscentes. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcuevasbioluminiscentesrutas",
+      "name": "Rutas · cuevas bioluminiscentes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cuevas bioluminiscentes. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcuevasbioluminiscentesseccion",
+      "name": "Sección · cuevas bioluminiscentes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cuevas bioluminiscentes. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcuevasbioluminiscentespostal",
+      "name": "Postal · cuevas bioluminiscentes",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cuevas bioluminiscentes. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldbosquedeislasatlas",
+      "name": "Atlas · bosque de islas",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: bosque de islas. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldbosquedeislasisometrico",
+      "name": "Isométrico · bosque de islas",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: bosque de islas. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldbosquedeislasrutas",
+      "name": "Rutas · bosque de islas",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: bosque de islas. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldbosquedeislasseccion",
+      "name": "Sección · bosque de islas",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: bosque de islas. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldbosquedeislaspostal",
+      "name": "Postal · bosque de islas",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: bosque de islas. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcordillerafantasticaatlas",
+      "name": "Atlas · cordillera fantástica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cordillera fantástica. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcordillerafantasticaisometrico",
+      "name": "Isométrico · cordillera fantástica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cordillera fantástica. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcordillerafantasticarutas",
+      "name": "Rutas · cordillera fantástica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cordillera fantástica. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcordillerafantasticaseccion",
+      "name": "Sección · cordillera fantástica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cordillera fantástica. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcordillerafantasticapostal",
+      "name": "Postal · cordillera fantástica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: cordillera fantástica. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcoloniaoceanicaatlas",
+      "name": "Atlas · colonia oceánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: colonia oceánica. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcoloniaoceanicaisometrico",
+      "name": "Isométrico · colonia oceánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: colonia oceánica. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcoloniaoceanicarutas",
+      "name": "Rutas · colonia oceánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: colonia oceánica. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcoloniaoceanicaseccion",
+      "name": "Sección · colonia oceánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: colonia oceánica. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldcoloniaoceanicapostal",
+      "name": "Postal · colonia oceánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: colonia oceánica. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudadenunarbolatlas",
+      "name": "Atlas · ciudad en un árbol",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad en un árbol. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudadenunarbolisometrico",
+      "name": "Isométrico · ciudad en un árbol",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad en un árbol. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudadenunarbolrutas",
+      "name": "Rutas · ciudad en un árbol",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad en un árbol. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudadenunarbolseccion",
+      "name": "Sección · ciudad en un árbol",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad en un árbol. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldciudadenunarbolpostal",
+      "name": "Postal · ciudad en un árbol",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: ciudad en un árbol. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldpeninsulavolcanicaatlas",
+      "name": "Atlas · península volcánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: península volcánica. Crea un mapa ilustrado de regiones distinguibles y una leyenda visual sin rótulos inventados. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldpeninsulavolcanicaisometrico",
+      "name": "Isométrico · península volcánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: península volcánica. Representa el mundo en perspectiva isométrica con puntos de interés y escalas consistentes. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldpeninsulavolcanicarutas",
+      "name": "Rutas · península volcánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: península volcánica. Dibuja una ruta de aventura con hitos visuales y topografía conceptual. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldpeninsulavolcanicaseccion",
+      "name": "Sección · península volcánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: península volcánica. Ilustra una sección vertical del territorio mostrando capas y espacios ocultos imaginarios. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    },
+    {
+      "id": "nxcreativeimagesworldpeninsulavolcanicapostal",
+      "name": "Postal · península volcánica",
+      "cat": "Mapas y cartografía creativa",
+      "prompt": "Objetivo: península volcánica. Diseña una vista panorámica de destino ficticio con identidad visual y espacio para un título aportado. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua."
+    }
+  ]
+}

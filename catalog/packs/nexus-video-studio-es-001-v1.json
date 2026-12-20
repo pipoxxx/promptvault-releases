@@ -1,0 +1,3010 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-video-studio-es-001",
+  "name": "Nexus Video Studio · 500 en español",
+  "author": "PIPOX.LAB / IA",
+  "source": "Original: 100 encargos temáticos × 5 enfoques.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nxvideostudiocamerafiguracoleccionableorbita",
+      "name": "Órbita · figura coleccionable",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura coleccionable. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerafiguracoleccionableacercamiento",
+      "name": "Acercamiento · figura coleccionable",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura coleccionable. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerafiguracoleccionablerevelacion",
+      "name": "Revelación · figura coleccionable",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura coleccionable. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerafiguracoleccionablealejamiento",
+      "name": "Alejamiento · figura coleccionable",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura coleccionable. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerafiguracoleccionableascenso",
+      "name": "Ascenso · figura coleccionable",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura coleccionable. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraperfumeorbita",
+      "name": "Órbita · perfume",
+      "cat": "Video y animación",
+      "prompt": "Tema: perfume. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraperfumeacercamiento",
+      "name": "Acercamiento · perfume",
+      "cat": "Video y animación",
+      "prompt": "Tema: perfume. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraperfumerevelacion",
+      "name": "Revelación · perfume",
+      "cat": "Video y animación",
+      "prompt": "Tema: perfume. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraperfumealejamiento",
+      "name": "Alejamiento · perfume",
+      "cat": "Video y animación",
+      "prompt": "Tema: perfume. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraperfumeascenso",
+      "name": "Ascenso · perfume",
+      "cat": "Video y animación",
+      "prompt": "Tema: perfume. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraautomovilestacionadoorbita",
+      "name": "Órbita · automóvil estacionado",
+      "cat": "Video y animación",
+      "prompt": "Tema: automóvil estacionado. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraautomovilestacionadoacercamiento",
+      "name": "Acercamiento · automóvil estacionado",
+      "cat": "Video y animación",
+      "prompt": "Tema: automóvil estacionado. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraautomovilestacionadorevelacion",
+      "name": "Revelación · automóvil estacionado",
+      "cat": "Video y animación",
+      "prompt": "Tema: automóvil estacionado. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraautomovilestacionadoalejamiento",
+      "name": "Alejamiento · automóvil estacionado",
+      "cat": "Video y animación",
+      "prompt": "Tema: automóvil estacionado. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraautomovilestacionadoascenso",
+      "name": "Ascenso · automóvil estacionado",
+      "cat": "Video y animación",
+      "prompt": "Tema: automóvil estacionado. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraretratodeestudioorbita",
+      "name": "Órbita · retrato de estudio",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de estudio. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraretratodeestudioacercamiento",
+      "name": "Acercamiento · retrato de estudio",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de estudio. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraretratodeestudiorevelacion",
+      "name": "Revelación · retrato de estudio",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de estudio. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraretratodeestudioalejamiento",
+      "name": "Alejamiento · retrato de estudio",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de estudio. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraretratodeestudioascenso",
+      "name": "Ascenso · retrato de estudio",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de estudio. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraesculturaorbita",
+      "name": "Órbita · escultura",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraesculturaacercamiento",
+      "name": "Acercamiento · escultura",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraesculturarevelacion",
+      "name": "Revelación · escultura",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraesculturaalejamiento",
+      "name": "Alejamiento · escultura",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraesculturaascenso",
+      "name": "Ascenso · escultura",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraedificioorbita",
+      "name": "Órbita · edificio",
+      "cat": "Video y animación",
+      "prompt": "Tema: edificio. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraedificioacercamiento",
+      "name": "Acercamiento · edificio",
+      "cat": "Video y animación",
+      "prompt": "Tema: edificio. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraedificiorevelacion",
+      "name": "Revelación · edificio",
+      "cat": "Video y animación",
+      "prompt": "Tema: edificio. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraedificioalejamiento",
+      "name": "Alejamiento · edificio",
+      "cat": "Video y animación",
+      "prompt": "Tema: edificio. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraedificioascenso",
+      "name": "Ascenso · edificio",
+      "cat": "Video y animación",
+      "prompt": "Tema: edificio. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameramascotatranquilaorbita",
+      "name": "Órbita · mascota tranquila",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota tranquila. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameramascotatranquilaacercamiento",
+      "name": "Acercamiento · mascota tranquila",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota tranquila. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameramascotatranquilarevelacion",
+      "name": "Revelación · mascota tranquila",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota tranquila. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameramascotatranquilaalejamiento",
+      "name": "Alejamiento · mascota tranquila",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota tranquila. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameramascotatranquilaascenso",
+      "name": "Ascenso · mascota tranquila",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota tranquila. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraplantadeinteriororbita",
+      "name": "Órbita · planta de interior",
+      "cat": "Video y animación",
+      "prompt": "Tema: planta de interior. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraplantadeinterioracercamiento",
+      "name": "Acercamiento · planta de interior",
+      "cat": "Video y animación",
+      "prompt": "Tema: planta de interior. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraplantadeinteriorrevelacion",
+      "name": "Revelación · planta de interior",
+      "cat": "Video y animación",
+      "prompt": "Tema: planta de interior. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraplantadeinterioralejamiento",
+      "name": "Alejamiento · planta de interior",
+      "cat": "Video y animación",
+      "prompt": "Tema: planta de interior. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocameraplantadeinteriorascenso",
+      "name": "Ascenso · planta de interior",
+      "cat": "Video y animación",
+      "prompt": "Tema: planta de interior. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerarelojorbita",
+      "name": "Órbita · reloj",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerarelojacercamiento",
+      "name": "Acercamiento · reloj",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerarelojrevelacion",
+      "name": "Revelación · reloj",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerarelojalejamiento",
+      "name": "Alejamiento · reloj",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerarelojascenso",
+      "name": "Ascenso · reloj",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerapasteldecoradoorbita",
+      "name": "Órbita · pastel decorado",
+      "cat": "Video y animación",
+      "prompt": "Tema: pastel decorado. Video de 5 s: cámara describe un arco suave de 90 grados, sujeto estable y fondo con paralaje. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerapasteldecoradoacercamiento",
+      "name": "Acercamiento · pastel decorado",
+      "cat": "Video y animación",
+      "prompt": "Tema: pastel decorado. Video de 5 s: dolly lento hacia el sujeto, sin zoom abrupto ni deformación. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerapasteldecoradorevelacion",
+      "name": "Revelación · pastel decorado",
+      "cat": "Video y animación",
+      "prompt": "Tema: pastel decorado. Video de 6 s: inicia detrás de un elemento cercano y desplázate lateralmente hasta revelar el sujeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerapasteldecoradoalejamiento",
+      "name": "Alejamiento · pastel decorado",
+      "cat": "Video y animación",
+      "prompt": "Tema: pastel decorado. Video de 6 s: parte del detalle y retrocede hasta mostrar el contexto, con exposición estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocamerapasteldecoradoascenso",
+      "name": "Ascenso · pastel decorado",
+      "cat": "Video y animación",
+      "prompt": "Tema: pastel decorado. Video de 5 s: eleva la cámara lentamente mientras mantiene el punto de interés encuadrado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratohumanovidasutil",
+      "name": "Vida sutil · retrato humano",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato humano. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratohumanoparalaje",
+      "name": "Paralaje · retrato humano",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato humano. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratohumanobrisa",
+      "name": "Brisa · retrato humano",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato humano. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratohumanoluzcambiante",
+      "name": "Luz cambiante · retrato humano",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato humano. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratohumanobucle",
+      "name": "Bucle · retrato humano",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato humano. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodeperrovidasutil",
+      "name": "Vida sutil · retrato de perro",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de perro. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodeperroparalaje",
+      "name": "Paralaje · retrato de perro",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de perro. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodeperrobrisa",
+      "name": "Brisa · retrato de perro",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de perro. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodeperroluzcambiante",
+      "name": "Luz cambiante · retrato de perro",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de perro. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodeperrobucle",
+      "name": "Bucle · retrato de perro",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de perro. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodegatovidasutil",
+      "name": "Vida sutil · retrato de gato",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de gato. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodegatoparalaje",
+      "name": "Paralaje · retrato de gato",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de gato. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodegatobrisa",
+      "name": "Brisa · retrato de gato",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de gato. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodegatoluzcambiante",
+      "name": "Luz cambiante · retrato de gato",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de gato. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateretratodegatobucle",
+      "name": "Bucle · retrato de gato",
+      "cat": "Video y animación",
+      "prompt": "Tema: retrato de gato. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodefamiliavidasutil",
+      "name": "Vida sutil · foto de familia",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de familia. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodefamiliaparalaje",
+      "name": "Paralaje · foto de familia",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de familia. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodefamiliabrisa",
+      "name": "Brisa · foto de familia",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de familia. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodefamilialuzcambiante",
+      "name": "Luz cambiante · foto de familia",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de familia. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodefamiliabucle",
+      "name": "Bucle · foto de familia",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de familia. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateilustraciondeunbosquevidasutil",
+      "name": "Vida sutil · ilustración de un bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: ilustración de un bosque. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateilustraciondeunbosqueparalaje",
+      "name": "Paralaje · ilustración de un bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: ilustración de un bosque. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateilustraciondeunbosquebrisa",
+      "name": "Brisa · ilustración de un bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: ilustración de un bosque. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateilustraciondeunbosqueluzcambiante",
+      "name": "Luz cambiante · ilustración de un bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: ilustración de un bosque. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateilustraciondeunbosquebucle",
+      "name": "Bucle · ilustración de un bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: ilustración de un bosque. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaciudadvidasutil",
+      "name": "Vida sutil · foto de una ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una ciudad. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaciudadparalaje",
+      "name": "Paralaje · foto de una ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una ciudad. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaciudadbrisa",
+      "name": "Brisa · foto de una ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una ciudad. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaciudadluzcambiante",
+      "name": "Luz cambiante · foto de una ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una ciudad. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaciudadbucle",
+      "name": "Bucle · foto de una ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una ciudad. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotografiadeplayavidasutil",
+      "name": "Vida sutil · fotografía de playa",
+      "cat": "Video y animación",
+      "prompt": "Tema: fotografía de playa. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotografiadeplayaparalaje",
+      "name": "Paralaje · fotografía de playa",
+      "cat": "Video y animación",
+      "prompt": "Tema: fotografía de playa. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotografiadeplayabrisa",
+      "name": "Brisa · fotografía de playa",
+      "cat": "Video y animación",
+      "prompt": "Tema: fotografía de playa. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotografiadeplayaluzcambiante",
+      "name": "Luz cambiante · fotografía de playa",
+      "cat": "Video y animación",
+      "prompt": "Tema: fotografía de playa. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotografiadeplayabucle",
+      "name": "Bucle · fotografía de playa",
+      "cat": "Video y animación",
+      "prompt": "Tema: fotografía de playa. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatedibujodeunavevidasutil",
+      "name": "Vida sutil · dibujo de un ave",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo de un ave. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatedibujodeunaveparalaje",
+      "name": "Paralaje · dibujo de un ave",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo de un ave. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatedibujodeunavebrisa",
+      "name": "Brisa · dibujo de un ave",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo de un ave. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatedibujodeunaveluzcambiante",
+      "name": "Luz cambiante · dibujo de un ave",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo de un ave. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatedibujodeunavebucle",
+      "name": "Bucle · dibujo de un ave",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo de un ave. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaflorvidasutil",
+      "name": "Vida sutil · foto de una flor",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una flor. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaflorparalaje",
+      "name": "Paralaje · foto de una flor",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una flor. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaflorbrisa",
+      "name": "Brisa · foto de una flor",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una flor. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaflorluzcambiante",
+      "name": "Luz cambiante · foto de una flor",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una flor. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimatefotodeunaflorbucle",
+      "name": "Bucle · foto de una flor",
+      "cat": "Video y animación",
+      "prompt": "Tema: foto de una flor. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateimagendeunjuguetevidasutil",
+      "name": "Vida sutil · imagen de un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: imagen de un juguete. Anima 4 s con microgestos o movimiento ambiental natural, sin alterar identidad ni composición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateimagendeunjugueteparalaje",
+      "name": "Paralaje · imagen de un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: imagen de un juguete. Separa primer plano y fondo en capas para un movimiento leve de cámara de 5 s. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateimagendeunjuguetebrisa",
+      "name": "Brisa · imagen de un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: imagen de un juguete. Anima solo elementos que puedan moverse con viento durante 5 s, conserva sujetos y geometría. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateimagendeunjugueteluzcambiante",
+      "name": "Luz cambiante · imagen de un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: imagen de un juguete. Anima 6 s de cambio suave de iluminación, manteniendo formas, posición y exposición razonable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioanimateimagendeunjuguetebucle",
+      "name": "Bucle · imagen de un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: imagen de un juguete. Crea un bucle de 6 s con movimiento ambiental que regrese al estado inicial sin salto visible. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductzapatillahero",
+      "name": "Hero · zapatilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: zapatilla. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductzapatilladetalle",
+      "name": "Detalle · zapatilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: zapatilla. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductzapatillademostracion",
+      "name": "Demostración · zapatilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: zapatilla. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductzapatillaunboxing",
+      "name": "Unboxing · zapatilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: zapatilla. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductzapatillaanuncio",
+      "name": "Anuncio · zapatilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: zapatilla. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbolsohero",
+      "name": "Hero · bolso",
+      "cat": "Video y animación",
+      "prompt": "Tema: bolso. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbolsodetalle",
+      "name": "Detalle · bolso",
+      "cat": "Video y animación",
+      "prompt": "Tema: bolso. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbolsodemostracion",
+      "name": "Demostración · bolso",
+      "cat": "Video y animación",
+      "prompt": "Tema: bolso. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbolsounboxing",
+      "name": "Unboxing · bolso",
+      "cat": "Video y animación",
+      "prompt": "Tema: bolso. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbolsoanuncio",
+      "name": "Anuncio · bolso",
+      "cat": "Video y animación",
+      "prompt": "Tema: bolso. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductrelojdepulserahero",
+      "name": "Hero · reloj de pulsera",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj de pulsera. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductrelojdepulseradetalle",
+      "name": "Detalle · reloj de pulsera",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj de pulsera. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductrelojdepulserademostracion",
+      "name": "Demostración · reloj de pulsera",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj de pulsera. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductrelojdepulseraunboxing",
+      "name": "Unboxing · reloj de pulsera",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj de pulsera. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductrelojdepulseraanuncio",
+      "name": "Anuncio · reloj de pulsera",
+      "cat": "Video y animación",
+      "prompt": "Tema: reloj de pulsera. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbotellareutilizablehero",
+      "name": "Hero · botella reutilizable",
+      "cat": "Video y animación",
+      "prompt": "Tema: botella reutilizable. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbotellareutilizabledetalle",
+      "name": "Detalle · botella reutilizable",
+      "cat": "Video y animación",
+      "prompt": "Tema: botella reutilizable. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbotellareutilizabledemostracion",
+      "name": "Demostración · botella reutilizable",
+      "cat": "Video y animación",
+      "prompt": "Tema: botella reutilizable. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbotellareutilizableunboxing",
+      "name": "Unboxing · botella reutilizable",
+      "cat": "Video y animación",
+      "prompt": "Tema: botella reutilizable. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductbotellareutilizableanuncio",
+      "name": "Anuncio · botella reutilizable",
+      "cat": "Video y animación",
+      "prompt": "Tema: botella reutilizable. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductauriculareshero",
+      "name": "Hero · auriculares",
+      "cat": "Video y animación",
+      "prompt": "Tema: auriculares. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductauricularesdetalle",
+      "name": "Detalle · auriculares",
+      "cat": "Video y animación",
+      "prompt": "Tema: auriculares. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductauricularesdemostracion",
+      "name": "Demostración · auriculares",
+      "cat": "Video y animación",
+      "prompt": "Tema: auriculares. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductauricularesunboxing",
+      "name": "Unboxing · auriculares",
+      "cat": "Video y animación",
+      "prompt": "Tema: auriculares. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductauricularesanuncio",
+      "name": "Anuncio · auriculares",
+      "cat": "Video y animación",
+      "prompt": "Tema: auriculares. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlamparaportatilhero",
+      "name": "Hero · lámpara portátil",
+      "cat": "Video y animación",
+      "prompt": "Tema: lámpara portátil. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlamparaportatildetalle",
+      "name": "Detalle · lámpara portátil",
+      "cat": "Video y animación",
+      "prompt": "Tema: lámpara portátil. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlamparaportatildemostracion",
+      "name": "Demostración · lámpara portátil",
+      "cat": "Video y animación",
+      "prompt": "Tema: lámpara portátil. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlamparaportatilunboxing",
+      "name": "Unboxing · lámpara portátil",
+      "cat": "Video y animación",
+      "prompt": "Tema: lámpara portátil. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlamparaportatilanuncio",
+      "name": "Anuncio · lámpara portátil",
+      "cat": "Video y animación",
+      "prompt": "Tema: lámpara portátil. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlibretahero",
+      "name": "Hero · libreta",
+      "cat": "Video y animación",
+      "prompt": "Tema: libreta. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlibretadetalle",
+      "name": "Detalle · libreta",
+      "cat": "Video y animación",
+      "prompt": "Tema: libreta. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlibretademostracion",
+      "name": "Demostración · libreta",
+      "cat": "Video y animación",
+      "prompt": "Tema: libreta. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlibretaunboxing",
+      "name": "Unboxing · libreta",
+      "cat": "Video y animación",
+      "prompt": "Tema: libreta. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductlibretaanuncio",
+      "name": "Anuncio · libreta",
+      "cat": "Video y animación",
+      "prompt": "Tema: libreta. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductcremacosmeticahero",
+      "name": "Hero · crema cosmética",
+      "cat": "Video y animación",
+      "prompt": "Tema: crema cosmética. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductcremacosmeticadetalle",
+      "name": "Detalle · crema cosmética",
+      "cat": "Video y animación",
+      "prompt": "Tema: crema cosmética. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductcremacosmeticademostracion",
+      "name": "Demostración · crema cosmética",
+      "cat": "Video y animación",
+      "prompt": "Tema: crema cosmética. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductcremacosmeticaunboxing",
+      "name": "Unboxing · crema cosmética",
+      "cat": "Video y animación",
+      "prompt": "Tema: crema cosmética. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductcremacosmeticaanuncio",
+      "name": "Anuncio · crema cosmética",
+      "cat": "Video y animación",
+      "prompt": "Tema: crema cosmética. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproducttazaartesanalhero",
+      "name": "Hero · taza artesanal",
+      "cat": "Video y animación",
+      "prompt": "Tema: taza artesanal. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproducttazaartesanaldetalle",
+      "name": "Detalle · taza artesanal",
+      "cat": "Video y animación",
+      "prompt": "Tema: taza artesanal. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproducttazaartesanaldemostracion",
+      "name": "Demostración · taza artesanal",
+      "cat": "Video y animación",
+      "prompt": "Tema: taza artesanal. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproducttazaartesanalunboxing",
+      "name": "Unboxing · taza artesanal",
+      "cat": "Video y animación",
+      "prompt": "Tema: taza artesanal. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproducttazaartesanalanuncio",
+      "name": "Anuncio · taza artesanal",
+      "cat": "Video y animación",
+      "prompt": "Tema: taza artesanal. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductfiguraderesinahero",
+      "name": "Hero · figura de resina",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de resina. Clip de 6 s con fondo limpio, giro leve y reflejos controlados; no cambies diseño ni logotipo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductfiguraderesinadetalle",
+      "name": "Detalle · figura de resina",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de resina. Clip de 5 s con recorrido macro por una característica real del producto y foco gradual. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductfiguraderesinademostracion",
+      "name": "Demostración · figura de resina",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de resina. Clip de 8 s de uso cotidiano plausible, sin atribuir prestaciones no confirmadas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductfiguraderesinaunboxing",
+      "name": "Unboxing · figura de resina",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de resina. Clip de 8 s mostrando apertura ordenada y producto auténtico, sin añadir accesorios no aportados. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioproductfiguraderesinaanuncio",
+      "name": "Anuncio · figura de resina",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de resina. Clip de 7 s con apertura atractiva, plano de detalle y plano final estable con espacio para texto posterior. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbosqueaciudadcortecoincidente",
+      "name": "Corte coincidente · bosque a ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque a ciudad. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbosqueaciudadbarrido",
+      "name": "Barrido · bosque a ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque a ciudad. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbosqueaciudaddisolucion",
+      "name": "Disolución · bosque a ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque a ciudad. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbosqueaciudadtransformacion",
+      "name": "Transformación · bosque a ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque a ciudad. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbosqueaciudadmascara",
+      "name": "Máscara · bosque a ciudad",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque a ciudad. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsinviernoaprimaveracortecoincidente",
+      "name": "Corte coincidente · invierno a primavera",
+      "cat": "Video y animación",
+      "prompt": "Tema: invierno a primavera. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsinviernoaprimaverabarrido",
+      "name": "Barrido · invierno a primavera",
+      "cat": "Video y animación",
+      "prompt": "Tema: invierno a primavera. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsinviernoaprimaveradisolucion",
+      "name": "Disolución · invierno a primavera",
+      "cat": "Video y animación",
+      "prompt": "Tema: invierno a primavera. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsinviernoaprimaveratransformacion",
+      "name": "Transformación · invierno a primavera",
+      "cat": "Video y animación",
+      "prompt": "Tema: invierno a primavera. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsinviernoaprimaveramascara",
+      "name": "Máscara · invierno a primavera",
+      "cat": "Video y animación",
+      "prompt": "Tema: invierno a primavera. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdiaanochecortecoincidente",
+      "name": "Corte coincidente · día a noche",
+      "cat": "Video y animación",
+      "prompt": "Tema: día a noche. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdiaanochebarrido",
+      "name": "Barrido · día a noche",
+      "cat": "Video y animación",
+      "prompt": "Tema: día a noche. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdiaanochedisolucion",
+      "name": "Disolución · día a noche",
+      "cat": "Video y animación",
+      "prompt": "Tema: día a noche. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdiaanochetransformacion",
+      "name": "Transformación · día a noche",
+      "cat": "Video y animación",
+      "prompt": "Tema: día a noche. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdiaanochemascara",
+      "name": "Máscara · día a noche",
+      "cat": "Video y animación",
+      "prompt": "Tema: día a noche. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionspapelaceramicacortecoincidente",
+      "name": "Corte coincidente · papel a cerámica",
+      "cat": "Video y animación",
+      "prompt": "Tema: papel a cerámica. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionspapelaceramicabarrido",
+      "name": "Barrido · papel a cerámica",
+      "cat": "Video y animación",
+      "prompt": "Tema: papel a cerámica. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionspapelaceramicadisolucion",
+      "name": "Disolución · papel a cerámica",
+      "cat": "Video y animación",
+      "prompt": "Tema: papel a cerámica. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionspapelaceramicatransformacion",
+      "name": "Transformación · papel a cerámica",
+      "cat": "Video y animación",
+      "prompt": "Tema: papel a cerámica. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionspapelaceramicamascara",
+      "name": "Máscara · papel a cerámica",
+      "cat": "Video y animación",
+      "prompt": "Tema: papel a cerámica. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdibujoarendercortecoincidente",
+      "name": "Corte coincidente · dibujo a render",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo a render. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdibujoarenderbarrido",
+      "name": "Barrido · dibujo a render",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo a render. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdibujoarenderdisolucion",
+      "name": "Disolución · dibujo a render",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo a render. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdibujoarendertransformacion",
+      "name": "Transformación · dibujo a render",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo a render. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsdibujoarendermascara",
+      "name": "Máscara · dibujo a render",
+      "cat": "Video y animación",
+      "prompt": "Tema: dibujo a render. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsvacioaamuebladocortecoincidente",
+      "name": "Corte coincidente · vacío a amueblado",
+      "cat": "Video y animación",
+      "prompt": "Tema: vacío a amueblado. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsvacioaamuebladobarrido",
+      "name": "Barrido · vacío a amueblado",
+      "cat": "Video y animación",
+      "prompt": "Tema: vacío a amueblado. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsvacioaamuebladodisolucion",
+      "name": "Disolución · vacío a amueblado",
+      "cat": "Video y animación",
+      "prompt": "Tema: vacío a amueblado. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsvacioaamuebladotransformacion",
+      "name": "Transformación · vacío a amueblado",
+      "cat": "Video y animación",
+      "prompt": "Tema: vacío a amueblado. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsvacioaamuebladomascara",
+      "name": "Máscara · vacío a amueblado",
+      "cat": "Video y animación",
+      "prompt": "Tema: vacío a amueblado. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsobjetoaminiaturacortecoincidente",
+      "name": "Corte coincidente · objeto a miniatura",
+      "cat": "Video y animación",
+      "prompt": "Tema: objeto a miniatura. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsobjetoaminiaturabarrido",
+      "name": "Barrido · objeto a miniatura",
+      "cat": "Video y animación",
+      "prompt": "Tema: objeto a miniatura. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsobjetoaminiaturadisolucion",
+      "name": "Disolución · objeto a miniatura",
+      "cat": "Video y animación",
+      "prompt": "Tema: objeto a miniatura. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsobjetoaminiaturatransformacion",
+      "name": "Transformación · objeto a miniatura",
+      "cat": "Video y animación",
+      "prompt": "Tema: objeto a miniatura. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsobjetoaminiaturamascara",
+      "name": "Máscara · objeto a miniatura",
+      "cat": "Video y animación",
+      "prompt": "Tema: objeto a miniatura. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsescenaantiguaamodernacortecoincidente",
+      "name": "Corte coincidente · escena antigua a moderna",
+      "cat": "Video y animación",
+      "prompt": "Tema: escena antigua a moderna. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsescenaantiguaamodernabarrido",
+      "name": "Barrido · escena antigua a moderna",
+      "cat": "Video y animación",
+      "prompt": "Tema: escena antigua a moderna. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsescenaantiguaamodernadisolucion",
+      "name": "Disolución · escena antigua a moderna",
+      "cat": "Video y animación",
+      "prompt": "Tema: escena antigua a moderna. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsescenaantiguaamodernatransformacion",
+      "name": "Transformación · escena antigua a moderna",
+      "cat": "Video y animación",
+      "prompt": "Tema: escena antigua a moderna. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsescenaantiguaamodernamascara",
+      "name": "Máscara · escena antigua a moderna",
+      "cat": "Video y animación",
+      "prompt": "Tema: escena antigua a moderna. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsaguaahielocortecoincidente",
+      "name": "Corte coincidente · agua a hielo",
+      "cat": "Video y animación",
+      "prompt": "Tema: agua a hielo. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsaguaahielobarrido",
+      "name": "Barrido · agua a hielo",
+      "cat": "Video y animación",
+      "prompt": "Tema: agua a hielo. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsaguaahielodisolucion",
+      "name": "Disolución · agua a hielo",
+      "cat": "Video y animación",
+      "prompt": "Tema: agua a hielo. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsaguaahielotransformacion",
+      "name": "Transformación · agua a hielo",
+      "cat": "Video y animación",
+      "prompt": "Tema: agua a hielo. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsaguaahielomascara",
+      "name": "Máscara · agua a hielo",
+      "cat": "Video y animación",
+      "prompt": "Tema: agua a hielo. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbocetoailustracioncortecoincidente",
+      "name": "Corte coincidente · boceto a ilustración",
+      "cat": "Video y animación",
+      "prompt": "Tema: boceto a ilustración. Crea una transición de 6 s con un elemento común en la misma posición y corte por coincidencia. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbocetoailustracionbarrido",
+      "name": "Barrido · boceto a ilustración",
+      "cat": "Video y animación",
+      "prompt": "Tema: boceto a ilustración. Transición de 5 s mediante barrido lateral motivado por un objeto de la escena, sin destellos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbocetoailustraciondisolucion",
+      "name": "Disolución · boceto a ilustración",
+      "cat": "Video y animación",
+      "prompt": "Tema: boceto a ilustración. Mezcla las dos escenas suavemente en 6 s preservando alineación y sin imágenes dobles persistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbocetoailustraciontransformacion",
+      "name": "Transformación · boceto a ilustración",
+      "cat": "Video y animación",
+      "prompt": "Tema: boceto a ilustración. Transforma gradualmente la escena inicial en la final en 7 s con formas intermedias coherentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiotransitionsbocetoailustracionmascara",
+      "name": "Máscara · boceto a ilustración",
+      "cat": "Video y animación",
+      "prompt": "Tema: boceto a ilustración. Usa una frontera visual móvil para revelar la segunda escena en 6 s con continuidad de cámara. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureolascosterasplanofijo",
+      "name": "Plano fijo · olas costeras",
+      "cat": "Video y animación",
+      "prompt": "Tema: olas costeras. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureolascosterastimelapse",
+      "name": "Timelapse · olas costeras",
+      "cat": "Video y animación",
+      "prompt": "Tema: olas costeras. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureolascosterasmacro",
+      "name": "Macro · olas costeras",
+      "cat": "Video y animación",
+      "prompt": "Tema: olas costeras. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureolascosteraspanoramica",
+      "name": "Panorámica · olas costeras",
+      "cat": "Video y animación",
+      "prompt": "Tema: olas costeras. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureolascosterasloopambiental",
+      "name": "Loop ambiental · olas costeras",
+      "cat": "Video y animación",
+      "prompt": "Tema: olas costeras. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturebosqueotonalplanofijo",
+      "name": "Plano fijo · bosque otoñal",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque otoñal. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturebosqueotonaltimelapse",
+      "name": "Timelapse · bosque otoñal",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque otoñal. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturebosqueotonalmacro",
+      "name": "Macro · bosque otoñal",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque otoñal. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturebosqueotonalpanoramica",
+      "name": "Panorámica · bosque otoñal",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque otoñal. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturebosqueotonalloopambiental",
+      "name": "Loop ambiental · bosque otoñal",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque otoñal. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecampodefloresplanofijo",
+      "name": "Plano fijo · campo de flores",
+      "cat": "Video y animación",
+      "prompt": "Tema: campo de flores. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecampodeflorestimelapse",
+      "name": "Timelapse · campo de flores",
+      "cat": "Video y animación",
+      "prompt": "Tema: campo de flores. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecampodefloresmacro",
+      "name": "Macro · campo de flores",
+      "cat": "Video y animación",
+      "prompt": "Tema: campo de flores. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecampodeflorespanoramica",
+      "name": "Panorámica · campo de flores",
+      "cat": "Video y animación",
+      "prompt": "Tema: campo de flores. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecampodefloresloopambiental",
+      "name": "Loop ambiental · campo de flores",
+      "cat": "Video y animación",
+      "prompt": "Tema: campo de flores. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelagoconnieblaplanofijo",
+      "name": "Plano fijo · lago con niebla",
+      "cat": "Video y animación",
+      "prompt": "Tema: lago con niebla. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelagoconnieblatimelapse",
+      "name": "Timelapse · lago con niebla",
+      "cat": "Video y animación",
+      "prompt": "Tema: lago con niebla. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelagoconnieblamacro",
+      "name": "Macro · lago con niebla",
+      "cat": "Video y animación",
+      "prompt": "Tema: lago con niebla. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelagoconnieblapanoramica",
+      "name": "Panorámica · lago con niebla",
+      "cat": "Video y animación",
+      "prompt": "Tema: lago con niebla. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelagoconnieblaloopambiental",
+      "name": "Loop ambiental · lago con niebla",
+      "cat": "Video y animación",
+      "prompt": "Tema: lago con niebla. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturedunasplanofijo",
+      "name": "Plano fijo · dunas",
+      "cat": "Video y animación",
+      "prompt": "Tema: dunas. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturedunastimelapse",
+      "name": "Timelapse · dunas",
+      "cat": "Video y animación",
+      "prompt": "Tema: dunas. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturedunasmacro",
+      "name": "Macro · dunas",
+      "cat": "Video y animación",
+      "prompt": "Tema: dunas. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturedunaspanoramica",
+      "name": "Panorámica · dunas",
+      "cat": "Video y animación",
+      "prompt": "Tema: dunas. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturedunasloopambiental",
+      "name": "Loop ambiental · dunas",
+      "cat": "Video y animación",
+      "prompt": "Tema: dunas. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturemontananevadaplanofijo",
+      "name": "Plano fijo · montaña nevada",
+      "cat": "Video y animación",
+      "prompt": "Tema: montaña nevada. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturemontananevadatimelapse",
+      "name": "Timelapse · montaña nevada",
+      "cat": "Video y animación",
+      "prompt": "Tema: montaña nevada. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturemontananevadamacro",
+      "name": "Macro · montaña nevada",
+      "cat": "Video y animación",
+      "prompt": "Tema: montaña nevada. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturemontananevadapanoramica",
+      "name": "Panorámica · montaña nevada",
+      "cat": "Video y animación",
+      "prompt": "Tema: montaña nevada. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturemontananevadaloopambiental",
+      "name": "Loop ambiental · montaña nevada",
+      "cat": "Video y animación",
+      "prompt": "Tema: montaña nevada. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecascadaplanofijo",
+      "name": "Plano fijo · cascada",
+      "cat": "Video y animación",
+      "prompt": "Tema: cascada. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecascadatimelapse",
+      "name": "Timelapse · cascada",
+      "cat": "Video y animación",
+      "prompt": "Tema: cascada. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecascadamacro",
+      "name": "Macro · cascada",
+      "cat": "Video y animación",
+      "prompt": "Tema: cascada. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecascadapanoramica",
+      "name": "Panorámica · cascada",
+      "cat": "Video y animación",
+      "prompt": "Tema: cascada. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturecascadaloopambiental",
+      "name": "Loop ambiental · cascada",
+      "cat": "Video y animación",
+      "prompt": "Tema: cascada. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelluviaenventanaplanofijo",
+      "name": "Plano fijo · lluvia en ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: lluvia en ventana. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelluviaenventanatimelapse",
+      "name": "Timelapse · lluvia en ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: lluvia en ventana. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelluviaenventanamacro",
+      "name": "Macro · lluvia en ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: lluvia en ventana. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelluviaenventanapanoramica",
+      "name": "Panorámica · lluvia en ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: lluvia en ventana. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturelluviaenventanaloopambiental",
+      "name": "Loop ambiental · lluvia en ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: lluvia en ventana. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturenubesdetormentaplanofijo",
+      "name": "Plano fijo · nubes de tormenta",
+      "cat": "Video y animación",
+      "prompt": "Tema: nubes de tormenta. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturenubesdetormentatimelapse",
+      "name": "Timelapse · nubes de tormenta",
+      "cat": "Video y animación",
+      "prompt": "Tema: nubes de tormenta. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturenubesdetormentamacro",
+      "name": "Macro · nubes de tormenta",
+      "cat": "Video y animación",
+      "prompt": "Tema: nubes de tormenta. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturenubesdetormentapanoramica",
+      "name": "Panorámica · nubes de tormenta",
+      "cat": "Video y animación",
+      "prompt": "Tema: nubes de tormenta. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionaturenubesdetormentaloopambiental",
+      "name": "Loop ambiental · nubes de tormenta",
+      "cat": "Video y animación",
+      "prompt": "Tema: nubes de tormenta. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureriachueloplanofijo",
+      "name": "Plano fijo · riachuelo",
+      "cat": "Video y animación",
+      "prompt": "Tema: riachuelo. Clip de 8 s con cámara fija y movimiento natural del entorno, exposición y horizonte estables. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureriachuelotimelapse",
+      "name": "Timelapse · riachuelo",
+      "cat": "Video y animación",
+      "prompt": "Tema: riachuelo. Secuencia acelerada conceptual de 8 s, cambios de luz y movimiento ambiental continuos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureriachuelomacro",
+      "name": "Macro · riachuelo",
+      "cat": "Video y animación",
+      "prompt": "Tema: riachuelo. Clip de 6 s con detalle cercano, profundidad de campo controlada y movimiento orgánico. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureriachuelopanoramica",
+      "name": "Panorámica · riachuelo",
+      "cat": "Video y animación",
+      "prompt": "Tema: riachuelo. Paneo horizontal lento de 7 s mostrando el entorno sin saltos de escala. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudionatureriachueloloopambiental",
+      "name": "Loop ambiental · riachuelo",
+      "cat": "Video y animación",
+      "prompt": "Tema: riachuelo. Bucle de 8 s con movimiento periódico y transición final discreta, sin cambios bruscos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoviajeroencuentraunacartatresplanos",
+      "name": "Tres planos · viajero encuentra una carta",
+      "cat": "Video y animación",
+      "prompt": "Tema: viajero encuentra una carta. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoviajeroencuentraunacartaplanosecuencia",
+      "name": "Plano secuencia · viajero encuentra una carta",
+      "cat": "Video y animación",
+      "prompt": "Tema: viajero encuentra una carta. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoviajeroencuentraunacartaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · viajero encuentra una carta",
+      "cat": "Video y animación",
+      "prompt": "Tema: viajero encuentra una carta. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoviajeroencuentraunacartadetallenarrativo",
+      "name": "Detalle narrativo · viajero encuentra una carta",
+      "cat": "Video y animación",
+      "prompt": "Tema: viajero encuentra una carta. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoviajeroencuentraunacartafinalemotivo",
+      "name": "Final emotivo · viajero encuentra una carta",
+      "cat": "Video y animación",
+      "prompt": "Tema: viajero encuentra una carta. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoartesanaterminaunapiezatresplanos",
+      "name": "Tres planos · artesana termina una pieza",
+      "cat": "Video y animación",
+      "prompt": "Tema: artesana termina una pieza. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoartesanaterminaunapiezaplanosecuencia",
+      "name": "Plano secuencia · artesana termina una pieza",
+      "cat": "Video y animación",
+      "prompt": "Tema: artesana termina una pieza. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoartesanaterminaunapiezaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · artesana termina una pieza",
+      "cat": "Video y animación",
+      "prompt": "Tema: artesana termina una pieza. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoartesanaterminaunapiezadetallenarrativo",
+      "name": "Detalle narrativo · artesana termina una pieza",
+      "cat": "Video y animación",
+      "prompt": "Tema: artesana termina una pieza. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoartesanaterminaunapiezafinalemotivo",
+      "name": "Final emotivo · artesana termina una pieza",
+      "cat": "Video y animación",
+      "prompt": "Tema: artesana termina una pieza. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideopersonaabreunaventanatresplanos",
+      "name": "Tres planos · persona abre una ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: persona abre una ventana. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideopersonaabreunaventanaplanosecuencia",
+      "name": "Plano secuencia · persona abre una ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: persona abre una ventana. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideopersonaabreunaventanaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · persona abre una ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: persona abre una ventana. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideopersonaabreunaventanadetallenarrativo",
+      "name": "Detalle narrativo · persona abre una ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: persona abre una ventana. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideopersonaabreunaventanafinalemotivo",
+      "name": "Final emotivo · persona abre una ventana",
+      "cat": "Video y animación",
+      "prompt": "Tema: persona abre una ventana. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomascotadescubreunjuguetetresplanos",
+      "name": "Tres planos · mascota descubre un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota descubre un juguete. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomascotadescubreunjugueteplanosecuencia",
+      "name": "Plano secuencia · mascota descubre un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota descubre un juguete. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomascotadescubreunjugueteperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · mascota descubre un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota descubre un juguete. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomascotadescubreunjuguetedetallenarrativo",
+      "name": "Detalle narrativo · mascota descubre un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota descubre un juguete. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomascotadescubreunjuguetefinalemotivo",
+      "name": "Final emotivo · mascota descubre un juguete",
+      "cat": "Video y animación",
+      "prompt": "Tema: mascota descubre un juguete. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideochefdecoraunplatotresplanos",
+      "name": "Tres planos · chef decora un plato",
+      "cat": "Video y animación",
+      "prompt": "Tema: chef decora un plato. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideochefdecoraunplatoplanosecuencia",
+      "name": "Plano secuencia · chef decora un plato",
+      "cat": "Video y animación",
+      "prompt": "Tema: chef decora un plato. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideochefdecoraunplatoperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · chef decora un plato",
+      "cat": "Video y animación",
+      "prompt": "Tema: chef decora un plato. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideochefdecoraunplatodetallenarrativo",
+      "name": "Detalle narrativo · chef decora un plato",
+      "cat": "Video y animación",
+      "prompt": "Tema: chef decora un plato. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideochefdecoraunplatofinalemotivo",
+      "name": "Final emotivo · chef decora un plato",
+      "cat": "Video y animación",
+      "prompt": "Tema: chef decora un plato. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoexploradoraobservaunmapatresplanos",
+      "name": "Tres planos · exploradora observa un mapa",
+      "cat": "Video y animación",
+      "prompt": "Tema: exploradora observa un mapa. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoexploradoraobservaunmapaplanosecuencia",
+      "name": "Plano secuencia · exploradora observa un mapa",
+      "cat": "Video y animación",
+      "prompt": "Tema: exploradora observa un mapa. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoexploradoraobservaunmapaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · exploradora observa un mapa",
+      "cat": "Video y animación",
+      "prompt": "Tema: exploradora observa un mapa. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoexploradoraobservaunmapadetallenarrativo",
+      "name": "Detalle narrativo · exploradora observa un mapa",
+      "cat": "Video y animación",
+      "prompt": "Tema: exploradora observa un mapa. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoexploradoraobservaunmapafinalemotivo",
+      "name": "Final emotivo · exploradora observa un mapa",
+      "cat": "Video y animación",
+      "prompt": "Tema: exploradora observa un mapa. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoestudiantedescubreunaideatresplanos",
+      "name": "Tres planos · estudiante descubre una idea",
+      "cat": "Video y animación",
+      "prompt": "Tema: estudiante descubre una idea. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoestudiantedescubreunaideaplanosecuencia",
+      "name": "Plano secuencia · estudiante descubre una idea",
+      "cat": "Video y animación",
+      "prompt": "Tema: estudiante descubre una idea. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoestudiantedescubreunaideaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · estudiante descubre una idea",
+      "cat": "Video y animación",
+      "prompt": "Tema: estudiante descubre una idea. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoestudiantedescubreunaideadetallenarrativo",
+      "name": "Detalle narrativo · estudiante descubre una idea",
+      "cat": "Video y animación",
+      "prompt": "Tema: estudiante descubre una idea. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideoestudiantedescubreunaideafinalemotivo",
+      "name": "Final emotivo · estudiante descubre una idea",
+      "cat": "Video y animación",
+      "prompt": "Tema: estudiante descubre una idea. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideorobotcuidaunaplantatresplanos",
+      "name": "Tres planos · robot cuida una planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: robot cuida una planta. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideorobotcuidaunaplantaplanosecuencia",
+      "name": "Plano secuencia · robot cuida una planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: robot cuida una planta. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideorobotcuidaunaplantaperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · robot cuida una planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: robot cuida una planta. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideorobotcuidaunaplantadetallenarrativo",
+      "name": "Detalle narrativo · robot cuida una planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: robot cuida una planta. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideorobotcuidaunaplantafinalemotivo",
+      "name": "Final emotivo · robot cuida una planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: robot cuida una planta. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomusicopreparauninstrumentotresplanos",
+      "name": "Tres planos · músico prepara un instrumento",
+      "cat": "Video y animación",
+      "prompt": "Tema: músico prepara un instrumento. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomusicopreparauninstrumentoplanosecuencia",
+      "name": "Plano secuencia · músico prepara un instrumento",
+      "cat": "Video y animación",
+      "prompt": "Tema: músico prepara un instrumento. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomusicopreparauninstrumentoperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · músico prepara un instrumento",
+      "cat": "Video y animación",
+      "prompt": "Tema: músico prepara un instrumento. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomusicopreparauninstrumentodetallenarrativo",
+      "name": "Detalle narrativo · músico prepara un instrumento",
+      "cat": "Video y animación",
+      "prompt": "Tema: músico prepara un instrumento. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideomusicopreparauninstrumentofinalemotivo",
+      "name": "Final emotivo · músico prepara un instrumento",
+      "cat": "Video y animación",
+      "prompt": "Tema: músico prepara un instrumento. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideolectorabreunlibrotresplanos",
+      "name": "Tres planos · lector abre un libro",
+      "cat": "Video y animación",
+      "prompt": "Tema: lector abre un libro. Storyboard para 9 s: establecimiento, acción y cierre, con continuidad de sujeto y objetos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideolectorabreunlibroplanosecuencia",
+      "name": "Plano secuencia · lector abre un libro",
+      "cat": "Video y animación",
+      "prompt": "Tema: lector abre un libro. Clip de 8 s en un plano continuo, acción sencilla y cámara estable. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideolectorabreunlibroperspectivasubjetiva",
+      "name": "Perspectiva subjetiva · lector abre un libro",
+      "cat": "Video y animación",
+      "prompt": "Tema: lector abre un libro. Clip de 6 s desde el punto de vista del personaje, manos coherentes y movimiento contenido. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideolectorabreunlibrodetallenarrativo",
+      "name": "Detalle narrativo · lector abre un libro",
+      "cat": "Video y animación",
+      "prompt": "Tema: lector abre un libro. Clip de 7 s centrado en el objeto clave y gesto revelador, sin texto generado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoryvideolectorabreunlibrofinalemotivo",
+      "name": "Final emotivo · lector abre un libro",
+      "cat": "Video y animación",
+      "prompt": "Tema: lector abre un libro. Clip de 8 s con un comienzo cotidiano y cierre visual significativo, sin diálogo necesario. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopmunecodearcillastopmotion",
+      "name": "Stop motion · muñeco de arcilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: muñeco de arcilla. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopmunecodearcillaconstruccion",
+      "name": "Construcción · muñeco de arcilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: muñeco de arcilla. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopmunecodearcillagirodemesa",
+      "name": "Giro de mesa · muñeco de arcilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: muñeco de arcilla. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopmunecodearcillabucledegesto",
+      "name": "Bucle de gesto · muñeco de arcilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: muñeco de arcilla. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopmunecodearcillateatrominiatura",
+      "name": "Teatro miniatura · muñeco de arcilla",
+      "cat": "Video y animación",
+      "prompt": "Tema: muñeco de arcilla. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradepapelstopmotion",
+      "name": "Stop motion · figura de papel",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de papel. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradepapelconstruccion",
+      "name": "Construcción · figura de papel",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de papel. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradepapelgirodemesa",
+      "name": "Giro de mesa · figura de papel",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de papel. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradepapelbucledegesto",
+      "name": "Bucle de gesto · figura de papel",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de papel. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradepapelteatrominiatura",
+      "name": "Teatro miniatura · figura de papel",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de papel. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopanimaldefieltrostopmotion",
+      "name": "Stop motion · animal de fieltro",
+      "cat": "Video y animación",
+      "prompt": "Tema: animal de fieltro. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopanimaldefieltroconstruccion",
+      "name": "Construcción · animal de fieltro",
+      "cat": "Video y animación",
+      "prompt": "Tema: animal de fieltro. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopanimaldefieltrogirodemesa",
+      "name": "Giro de mesa · animal de fieltro",
+      "cat": "Video y animación",
+      "prompt": "Tema: animal de fieltro. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopanimaldefieltrobucledegesto",
+      "name": "Bucle de gesto · animal de fieltro",
+      "cat": "Video y animación",
+      "prompt": "Tema: animal de fieltro. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopanimaldefieltroteatrominiatura",
+      "name": "Teatro miniatura · animal de fieltro",
+      "cat": "Video y animación",
+      "prompt": "Tema: animal de fieltro. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopbloquesdemaderastopmotion",
+      "name": "Stop motion · bloques de madera",
+      "cat": "Video y animación",
+      "prompt": "Tema: bloques de madera. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopbloquesdemaderaconstruccion",
+      "name": "Construcción · bloques de madera",
+      "cat": "Video y animación",
+      "prompt": "Tema: bloques de madera. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopbloquesdemaderagirodemesa",
+      "name": "Giro de mesa · bloques de madera",
+      "cat": "Video y animación",
+      "prompt": "Tema: bloques de madera. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopbloquesdemaderabucledegesto",
+      "name": "Bucle de gesto · bloques de madera",
+      "cat": "Video y animación",
+      "prompt": "Tema: bloques de madera. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopbloquesdemaderateatrominiatura",
+      "name": "Teatro miniatura · bloques de madera",
+      "cat": "Video y animación",
+      "prompt": "Tema: bloques de madera. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoporigamistopmotion",
+      "name": "Stop motion · origami",
+      "cat": "Video y animación",
+      "prompt": "Tema: origami. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoporigamiconstruccion",
+      "name": "Construcción · origami",
+      "cat": "Video y animación",
+      "prompt": "Tema: origami. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoporigamigirodemesa",
+      "name": "Giro de mesa · origami",
+      "cat": "Video y animación",
+      "prompt": "Tema: origami. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoporigamibucledegesto",
+      "name": "Bucle de gesto · origami",
+      "cat": "Video y animación",
+      "prompt": "Tema: origami. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostoporigamiteatrominiatura",
+      "name": "Teatro miniatura · origami",
+      "cat": "Video y animación",
+      "prompt": "Tema: origami. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopletrasdecartonstopmotion",
+      "name": "Stop motion · letras de cartón",
+      "cat": "Video y animación",
+      "prompt": "Tema: letras de cartón. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopletrasdecartonconstruccion",
+      "name": "Construcción · letras de cartón",
+      "cat": "Video y animación",
+      "prompt": "Tema: letras de cartón. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopletrasdecartongirodemesa",
+      "name": "Giro de mesa · letras de cartón",
+      "cat": "Video y animación",
+      "prompt": "Tema: letras de cartón. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopletrasdecartonbucledegesto",
+      "name": "Bucle de gesto · letras de cartón",
+      "cat": "Video y animación",
+      "prompt": "Tema: letras de cartón. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopletrasdecartonteatrominiatura",
+      "name": "Teatro miniatura · letras de cartón",
+      "cat": "Video y animación",
+      "prompt": "Tema: letras de cartón. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopjuguetedecuerdastopmotion",
+      "name": "Stop motion · juguete de cuerda",
+      "cat": "Video y animación",
+      "prompt": "Tema: juguete de cuerda. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopjuguetedecuerdaconstruccion",
+      "name": "Construcción · juguete de cuerda",
+      "cat": "Video y animación",
+      "prompt": "Tema: juguete de cuerda. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopjuguetedecuerdagirodemesa",
+      "name": "Giro de mesa · juguete de cuerda",
+      "cat": "Video y animación",
+      "prompt": "Tema: juguete de cuerda. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopjuguetedecuerdabucledegesto",
+      "name": "Bucle de gesto · juguete de cuerda",
+      "cat": "Video y animación",
+      "prompt": "Tema: juguete de cuerda. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopjuguetedecuerdateatrominiatura",
+      "name": "Teatro miniatura · juguete de cuerda",
+      "cat": "Video y animación",
+      "prompt": "Tema: juguete de cuerda. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopminiaturadecocinastopmotion",
+      "name": "Stop motion · miniatura de cocina",
+      "cat": "Video y animación",
+      "prompt": "Tema: miniatura de cocina. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopminiaturadecocinaconstruccion",
+      "name": "Construcción · miniatura de cocina",
+      "cat": "Video y animación",
+      "prompt": "Tema: miniatura de cocina. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopminiaturadecocinagirodemesa",
+      "name": "Giro de mesa · miniatura de cocina",
+      "cat": "Video y animación",
+      "prompt": "Tema: miniatura de cocina. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopminiaturadecocinabucledegesto",
+      "name": "Bucle de gesto · miniatura de cocina",
+      "cat": "Video y animación",
+      "prompt": "Tema: miniatura de cocina. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopminiaturadecocinateatrominiatura",
+      "name": "Teatro miniatura · miniatura de cocina",
+      "cat": "Video y animación",
+      "prompt": "Tema: miniatura de cocina. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopesculturadealambrestopmotion",
+      "name": "Stop motion · escultura de alambre",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura de alambre. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopesculturadealambreconstruccion",
+      "name": "Construcción · escultura de alambre",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura de alambre. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopesculturadealambregirodemesa",
+      "name": "Giro de mesa · escultura de alambre",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura de alambre. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopesculturadealambrebucledegesto",
+      "name": "Bucle de gesto · escultura de alambre",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura de alambre. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopesculturadealambreteatrominiatura",
+      "name": "Teatro miniatura · escultura de alambre",
+      "cat": "Video y animación",
+      "prompt": "Tema: escultura de alambre. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradecrochetstopmotion",
+      "name": "Stop motion · figura de crochet",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de crochet. Clip de 6 s con desplazamientos pequeños por fotograma, iluminación fija y textura artesanal. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradecrochetconstruccion",
+      "name": "Construcción · figura de crochet",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de crochet. Clip de 8 s donde las piezas se reúnen progresivamente hasta formar el objeto. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradecrochetgirodemesa",
+      "name": "Giro de mesa · figura de crochet",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de crochet. Clip de 6 s con rotación por pasos sobre una base estable, misma forma y textura. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradecrochetbucledegesto",
+      "name": "Bucle de gesto · figura de crochet",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de crochet. Clip de 5 s con un gesto simple y repetible, posición inicial y final idénticas. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiostopfiguradecrochetteatrominiatura",
+      "name": "Teatro miniatura · figura de crochet",
+      "cat": "Video y animación",
+      "prompt": "Tema: figura de crochet. Clip de 8 s con escenario de mesa, acción breve y movimientos claramente manuales. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionlogotipogeometricoentrada",
+      "name": "Entrada · logotipo geométrico",
+      "cat": "Video y animación",
+      "prompt": "Tema: logotipo geométrico. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionlogotipogeometricorevelado",
+      "name": "Revelado · logotipo geométrico",
+      "cat": "Video y animación",
+      "prompt": "Tema: logotipo geométrico. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionlogotipogeometricoloop",
+      "name": "Loop · logotipo geométrico",
+      "cat": "Video y animación",
+      "prompt": "Tema: logotipo geométrico. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionlogotipogeometricoidentidad",
+      "name": "Identidad · logotipo geométrico",
+      "cat": "Video y animación",
+      "prompt": "Tema: logotipo geométrico. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionlogotipogeometricotransicion",
+      "name": "Transición · logotipo geométrico",
+      "cat": "Video y animación",
+      "prompt": "Tema: logotipo geométrico. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotioniconodenubeentrada",
+      "name": "Entrada · icono de nube",
+      "cat": "Video y animación",
+      "prompt": "Tema: icono de nube. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotioniconodenuberevelado",
+      "name": "Revelado · icono de nube",
+      "cat": "Video y animación",
+      "prompt": "Tema: icono de nube. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotioniconodenubeloop",
+      "name": "Loop · icono de nube",
+      "cat": "Video y animación",
+      "prompt": "Tema: icono de nube. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotioniconodenubeidentidad",
+      "name": "Identidad · icono de nube",
+      "cat": "Video y animación",
+      "prompt": "Tema: icono de nube. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotioniconodenubetransicion",
+      "name": "Transición · icono de nube",
+      "cat": "Video y animación",
+      "prompt": "Tema: icono de nube. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontipografiadetituloentrada",
+      "name": "Entrada · tipografía de título",
+      "cat": "Video y animación",
+      "prompt": "Tema: tipografía de título. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontipografiadetitulorevelado",
+      "name": "Revelado · tipografía de título",
+      "cat": "Video y animación",
+      "prompt": "Tema: tipografía de título. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontipografiadetituloloop",
+      "name": "Loop · tipografía de título",
+      "cat": "Video y animación",
+      "prompt": "Tema: tipografía de título. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontipografiadetituloidentidad",
+      "name": "Identidad · tipografía de título",
+      "cat": "Video y animación",
+      "prompt": "Tema: tipografía de título. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontipografiadetitulotransicion",
+      "name": "Transición · tipografía de título",
+      "cat": "Video y animación",
+      "prompt": "Tema: tipografía de título. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiondiagramadeprocesoentrada",
+      "name": "Entrada · diagrama de proceso",
+      "cat": "Video y animación",
+      "prompt": "Tema: diagrama de proceso. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiondiagramadeprocesorevelado",
+      "name": "Revelado · diagrama de proceso",
+      "cat": "Video y animación",
+      "prompt": "Tema: diagrama de proceso. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiondiagramadeprocesoloop",
+      "name": "Loop · diagrama de proceso",
+      "cat": "Video y animación",
+      "prompt": "Tema: diagrama de proceso. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiondiagramadeprocesoidentidad",
+      "name": "Identidad · diagrama de proceso",
+      "cat": "Video y animación",
+      "prompt": "Tema: diagrama de proceso. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiondiagramadeprocesotransicion",
+      "name": "Transición · diagrama de proceso",
+      "cat": "Video y animación",
+      "prompt": "Tema: diagrama de proceso. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiongraficoabstractoentrada",
+      "name": "Entrada · gráfico abstracto",
+      "cat": "Video y animación",
+      "prompt": "Tema: gráfico abstracto. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiongraficoabstractorevelado",
+      "name": "Revelado · gráfico abstracto",
+      "cat": "Video y animación",
+      "prompt": "Tema: gráfico abstracto. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiongraficoabstractoloop",
+      "name": "Loop · gráfico abstracto",
+      "cat": "Video y animación",
+      "prompt": "Tema: gráfico abstracto. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiongraficoabstractoidentidad",
+      "name": "Identidad · gráfico abstracto",
+      "cat": "Video y animación",
+      "prompt": "Tema: gráfico abstracto. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiongraficoabstractotransicion",
+      "name": "Transición · gráfico abstracto",
+      "cat": "Video y animación",
+      "prompt": "Tema: gráfico abstracto. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionmapaderutaentrada",
+      "name": "Entrada · mapa de ruta",
+      "cat": "Video y animación",
+      "prompt": "Tema: mapa de ruta. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionmapaderutarevelado",
+      "name": "Revelado · mapa de ruta",
+      "cat": "Video y animación",
+      "prompt": "Tema: mapa de ruta. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionmapaderutaloop",
+      "name": "Loop · mapa de ruta",
+      "cat": "Video y animación",
+      "prompt": "Tema: mapa de ruta. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionmapaderutaidentidad",
+      "name": "Identidad · mapa de ruta",
+      "cat": "Video y animación",
+      "prompt": "Tema: mapa de ruta. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionmapaderutatransicion",
+      "name": "Transición · mapa de ruta",
+      "cat": "Video y animación",
+      "prompt": "Tema: mapa de ruta. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionemblemadeportivoentrada",
+      "name": "Entrada · emblema deportivo",
+      "cat": "Video y animación",
+      "prompt": "Tema: emblema deportivo. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionemblemadeportivorevelado",
+      "name": "Revelado · emblema deportivo",
+      "cat": "Video y animación",
+      "prompt": "Tema: emblema deportivo. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionemblemadeportivoloop",
+      "name": "Loop · emblema deportivo",
+      "cat": "Video y animación",
+      "prompt": "Tema: emblema deportivo. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionemblemadeportivoidentidad",
+      "name": "Identidad · emblema deportivo",
+      "cat": "Video y animación",
+      "prompt": "Tema: emblema deportivo. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionemblemadeportivotransicion",
+      "name": "Transición · emblema deportivo",
+      "cat": "Video y animación",
+      "prompt": "Tema: emblema deportivo. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionpatronmodularentrada",
+      "name": "Entrada · patrón modular",
+      "cat": "Video y animación",
+      "prompt": "Tema: patrón modular. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionpatronmodularrevelado",
+      "name": "Revelado · patrón modular",
+      "cat": "Video y animación",
+      "prompt": "Tema: patrón modular. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionpatronmodularloop",
+      "name": "Loop · patrón modular",
+      "cat": "Video y animación",
+      "prompt": "Tema: patrón modular. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionpatronmodularidentidad",
+      "name": "Identidad · patrón modular",
+      "cat": "Video y animación",
+      "prompt": "Tema: patrón modular. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionpatronmodulartransicion",
+      "name": "Transición · patrón modular",
+      "cat": "Video y animación",
+      "prompt": "Tema: patrón modular. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontarjetadepresentacionentrada",
+      "name": "Entrada · tarjeta de presentación",
+      "cat": "Video y animación",
+      "prompt": "Tema: tarjeta de presentación. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontarjetadepresentacionrevelado",
+      "name": "Revelado · tarjeta de presentación",
+      "cat": "Video y animación",
+      "prompt": "Tema: tarjeta de presentación. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontarjetadepresentacionloop",
+      "name": "Loop · tarjeta de presentación",
+      "cat": "Video y animación",
+      "prompt": "Tema: tarjeta de presentación. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontarjetadepresentacionidentidad",
+      "name": "Identidad · tarjeta de presentación",
+      "cat": "Video y animación",
+      "prompt": "Tema: tarjeta de presentación. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotiontarjetadepresentaciontransicion",
+      "name": "Transición · tarjeta de presentación",
+      "cat": "Video y animación",
+      "prompt": "Tema: tarjeta de presentación. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionportadadeaplicacionentrada",
+      "name": "Entrada · portada de aplicación",
+      "cat": "Video y animación",
+      "prompt": "Tema: portada de aplicación. Anima 4 s de aparición por capas con desaceleración suave y cierre limpio. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionportadadeaplicacionrevelado",
+      "name": "Revelado · portada de aplicación",
+      "cat": "Video y animación",
+      "prompt": "Tema: portada de aplicación. Clip de 5 s con revelado mediante máscara y trazos, sin deformar texto aportado. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionportadadeaplicacionloop",
+      "name": "Loop · portada de aplicación",
+      "cat": "Video y animación",
+      "prompt": "Tema: portada de aplicación. Bucle de 6 s de formas y color, con primer y último fotograma coincidentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionportadadeaplicacionidentidad",
+      "name": "Identidad · portada de aplicación",
+      "cat": "Video y animación",
+      "prompt": "Tema: portada de aplicación. Animación de 5 s que termina en una composición legible y fiel a la marca aportada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiomotionportadadeaplicaciontransicion",
+      "name": "Transición · portada de aplicación",
+      "cat": "Video y animación",
+      "prompt": "Tema: portada de aplicación. Clip de 4 s de salida por elementos con dirección coherente y espacio libre para la escena siguiente. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacallenocturnaamanecer",
+      "name": "Amanecer · calle nocturna",
+      "cat": "Video y animación",
+      "prompt": "Tema: calle nocturna. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacallenocturnamisterio",
+      "name": "Misterio · calle nocturna",
+      "cat": "Video y animación",
+      "prompt": "Tema: calle nocturna. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacallenocturnanostalgia",
+      "name": "Nostalgia · calle nocturna",
+      "cat": "Video y animación",
+      "prompt": "Tema: calle nocturna. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacallenocturnalluvia",
+      "name": "Lluvia · calle nocturna",
+      "cat": "Video y animación",
+      "prompt": "Tema: calle nocturna. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacallenocturnaplanofinal",
+      "name": "Plano final · calle nocturna",
+      "cat": "Video y animación",
+      "prompt": "Tema: calle nocturna. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematallervacioamanecer",
+      "name": "Amanecer · taller vacío",
+      "cat": "Video y animación",
+      "prompt": "Tema: taller vacío. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematallervaciomisterio",
+      "name": "Misterio · taller vacío",
+      "cat": "Video y animación",
+      "prompt": "Tema: taller vacío. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematallervacionostalgia",
+      "name": "Nostalgia · taller vacío",
+      "cat": "Video y animación",
+      "prompt": "Tema: taller vacío. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematallervaciolluvia",
+      "name": "Lluvia · taller vacío",
+      "cat": "Video y animación",
+      "prompt": "Tema: taller vacío. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematallervacioplanofinal",
+      "name": "Plano final · taller vacío",
+      "cat": "Video y animación",
+      "prompt": "Tema: taller vacío. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemafaroamanecer",
+      "name": "Amanecer · faro",
+      "cat": "Video y animación",
+      "prompt": "Tema: faro. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemafaromisterio",
+      "name": "Misterio · faro",
+      "cat": "Video y animación",
+      "prompt": "Tema: faro. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemafaronostalgia",
+      "name": "Nostalgia · faro",
+      "cat": "Video y animación",
+      "prompt": "Tema: faro. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemafarolluvia",
+      "name": "Lluvia · faro",
+      "cat": "Video y animación",
+      "prompt": "Tema: faro. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemafaroplanofinal",
+      "name": "Plano final · faro",
+      "cat": "Video y animación",
+      "prompt": "Tema: faro. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematrenamanecer",
+      "name": "Amanecer · tren",
+      "cat": "Video y animación",
+      "prompt": "Tema: tren. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematrenmisterio",
+      "name": "Misterio · tren",
+      "cat": "Video y animación",
+      "prompt": "Tema: tren. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematrennostalgia",
+      "name": "Nostalgia · tren",
+      "cat": "Video y animación",
+      "prompt": "Tema: tren. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematrenlluvia",
+      "name": "Lluvia · tren",
+      "cat": "Video y animación",
+      "prompt": "Tema: tren. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinematrenplanofinal",
+      "name": "Plano final · tren",
+      "cat": "Video y animación",
+      "prompt": "Tema: tren. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacafeteriaamanecer",
+      "name": "Amanecer · cafetería",
+      "cat": "Video y animación",
+      "prompt": "Tema: cafetería. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacafeteriamisterio",
+      "name": "Misterio · cafetería",
+      "cat": "Video y animación",
+      "prompt": "Tema: cafetería. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacafeterianostalgia",
+      "name": "Nostalgia · cafetería",
+      "cat": "Video y animación",
+      "prompt": "Tema: cafetería. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacafeterialluvia",
+      "name": "Lluvia · cafetería",
+      "cat": "Video y animación",
+      "prompt": "Tema: cafetería. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemacafeteriaplanofinal",
+      "name": "Plano final · cafetería",
+      "cat": "Video y animación",
+      "prompt": "Tema: cafetería. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemabosqueamanecer",
+      "name": "Amanecer · bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemabosquemisterio",
+      "name": "Misterio · bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemabosquenostalgia",
+      "name": "Nostalgia · bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemabosquelluvia",
+      "name": "Lluvia · bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemabosqueplanofinal",
+      "name": "Plano final · bosque",
+      "cat": "Video y animación",
+      "prompt": "Tema: bosque. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemateatroamanecer",
+      "name": "Amanecer · teatro",
+      "cat": "Video y animación",
+      "prompt": "Tema: teatro. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemateatromisterio",
+      "name": "Misterio · teatro",
+      "cat": "Video y animación",
+      "prompt": "Tema: teatro. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemateatronostalgia",
+      "name": "Nostalgia · teatro",
+      "cat": "Video y animación",
+      "prompt": "Tema: teatro. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemateatrolluvia",
+      "name": "Lluvia · teatro",
+      "cat": "Video y animación",
+      "prompt": "Tema: teatro. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemateatroplanofinal",
+      "name": "Plano final · teatro",
+      "cat": "Video y animación",
+      "prompt": "Tema: teatro. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemaazoteaamanecer",
+      "name": "Amanecer · azotea",
+      "cat": "Video y animación",
+      "prompt": "Tema: azotea. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemaazoteamisterio",
+      "name": "Misterio · azotea",
+      "cat": "Video y animación",
+      "prompt": "Tema: azotea. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemaazoteanostalgia",
+      "name": "Nostalgia · azotea",
+      "cat": "Video y animación",
+      "prompt": "Tema: azotea. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemaazotealluvia",
+      "name": "Lluvia · azotea",
+      "cat": "Video y animación",
+      "prompt": "Tema: azotea. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemaazoteaplanofinal",
+      "name": "Plano final · azotea",
+      "cat": "Video y animación",
+      "prompt": "Tema: azotea. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemahotelamanecer",
+      "name": "Amanecer · hotel",
+      "cat": "Video y animación",
+      "prompt": "Tema: hotel. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemahotelmisterio",
+      "name": "Misterio · hotel",
+      "cat": "Video y animación",
+      "prompt": "Tema: hotel. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemahotelnostalgia",
+      "name": "Nostalgia · hotel",
+      "cat": "Video y animación",
+      "prompt": "Tema: hotel. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemahotellluvia",
+      "name": "Lluvia · hotel",
+      "cat": "Video y animación",
+      "prompt": "Tema: hotel. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemahotelplanofinal",
+      "name": "Plano final · hotel",
+      "cat": "Video y animación",
+      "prompt": "Tema: hotel. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemainvernaderoamanecer",
+      "name": "Amanecer · invernadero",
+      "cat": "Video y animación",
+      "prompt": "Tema: invernadero. Clip de 7 s con luz de amanecer progresiva, cámara estable y atmósfera natural. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemainvernaderomisterio",
+      "name": "Misterio · invernadero",
+      "cat": "Video y animación",
+      "prompt": "Tema: invernadero. Clip de 6 s con sombras y revelación lenta de un detalle, sin sobresaltos. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemainvernaderonostalgia",
+      "name": "Nostalgia · invernadero",
+      "cat": "Video y animación",
+      "prompt": "Tema: invernadero. Clip de 8 s con color analógico moderado y movimiento contemplativo. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemainvernaderolluvia",
+      "name": "Lluvia · invernadero",
+      "cat": "Video y animación",
+      "prompt": "Tema: invernadero. Clip de 6 s con gotas y reflejos coherentes, sin alterar arquitectura ni perspectiva. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudiocinemainvernaderoplanofinal",
+      "name": "Plano final · invernadero",
+      "cat": "Video y animación",
+      "prompt": "Tema: invernadero. Clip de 5 s que mantiene una composición estable al cierre, espacio negativo y continuidad de luz. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionorganizarescritoriodemostracion",
+      "name": "Demostración · organizar escritorio",
+      "cat": "Video y animación",
+      "prompt": "Tema: organizar escritorio. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionorganizarescritoriocenital",
+      "name": "Cenital · organizar escritorio",
+      "cat": "Video y animación",
+      "prompt": "Tema: organizar escritorio. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionorganizarescritoriodetalle",
+      "name": "Detalle · organizar escritorio",
+      "cat": "Video y animación",
+      "prompt": "Tema: organizar escritorio. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionorganizarescritorioantesdespues",
+      "name": "Antes después · organizar escritorio",
+      "cat": "Video y animación",
+      "prompt": "Tema: organizar escritorio. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionorganizarescritorioexplicacionvisual",
+      "name": "Explicación visual · organizar escritorio",
+      "cat": "Video y animación",
+      "prompt": "Tema: organizar escritorio. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionensamblarcajademostracion",
+      "name": "Demostración · ensamblar caja",
+      "cat": "Video y animación",
+      "prompt": "Tema: ensamblar caja. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionensamblarcajacenital",
+      "name": "Cenital · ensamblar caja",
+      "cat": "Video y animación",
+      "prompt": "Tema: ensamblar caja. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionensamblarcajadetalle",
+      "name": "Detalle · ensamblar caja",
+      "cat": "Video y animación",
+      "prompt": "Tema: ensamblar caja. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionensamblarcajaantesdespues",
+      "name": "Antes después · ensamblar caja",
+      "cat": "Video y animación",
+      "prompt": "Tema: ensamblar caja. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionensamblarcajaexplicacionvisual",
+      "name": "Explicación visual · ensamblar caja",
+      "cat": "Video y animación",
+      "prompt": "Tema: ensamblar caja. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionregarplantademostracion",
+      "name": "Demostración · regar planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: regar planta. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionregarplantacenital",
+      "name": "Cenital · regar planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: regar planta. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionregarplantadetalle",
+      "name": "Detalle · regar planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: regar planta. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionregarplantaantesdespues",
+      "name": "Antes después · regar planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: regar planta. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionregarplantaexplicacionvisual",
+      "name": "Explicación visual · regar planta",
+      "cat": "Video y animación",
+      "prompt": "Tema: regar planta. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructiondoblarcamisetademostracion",
+      "name": "Demostración · doblar camiseta",
+      "cat": "Video y animación",
+      "prompt": "Tema: doblar camiseta. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructiondoblarcamisetacenital",
+      "name": "Cenital · doblar camiseta",
+      "cat": "Video y animación",
+      "prompt": "Tema: doblar camiseta. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructiondoblarcamisetadetalle",
+      "name": "Detalle · doblar camiseta",
+      "cat": "Video y animación",
+      "prompt": "Tema: doblar camiseta. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructiondoblarcamisetaantesdespues",
+      "name": "Antes después · doblar camiseta",
+      "cat": "Video y animación",
+      "prompt": "Tema: doblar camiseta. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructiondoblarcamisetaexplicacionvisual",
+      "name": "Explicación visual · doblar camiseta",
+      "cat": "Video y animación",
+      "prompt": "Tema: doblar camiseta. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionprepararcafedemostracion",
+      "name": "Demostración · preparar café",
+      "cat": "Video y animación",
+      "prompt": "Tema: preparar café. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionprepararcafecenital",
+      "name": "Cenital · preparar café",
+      "cat": "Video y animación",
+      "prompt": "Tema: preparar café. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionprepararcafedetalle",
+      "name": "Detalle · preparar café",
+      "cat": "Video y animación",
+      "prompt": "Tema: preparar café. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionprepararcafeantesdespues",
+      "name": "Antes después · preparar café",
+      "cat": "Video y animación",
+      "prompt": "Tema: preparar café. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionprepararcafeexplicacionvisual",
+      "name": "Explicación visual · preparar café",
+      "cat": "Video y animación",
+      "prompt": "Tema: preparar café. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionordenarherramientasdemostracion",
+      "name": "Demostración · ordenar herramientas",
+      "cat": "Video y animación",
+      "prompt": "Tema: ordenar herramientas. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionordenarherramientascenital",
+      "name": "Cenital · ordenar herramientas",
+      "cat": "Video y animación",
+      "prompt": "Tema: ordenar herramientas. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionordenarherramientasdetalle",
+      "name": "Detalle · ordenar herramientas",
+      "cat": "Video y animación",
+      "prompt": "Tema: ordenar herramientas. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionordenarherramientasantesdespues",
+      "name": "Antes después · ordenar herramientas",
+      "cat": "Video y animación",
+      "prompt": "Tema: ordenar herramientas. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionordenarherramientasexplicacionvisual",
+      "name": "Explicación visual · ordenar herramientas",
+      "cat": "Video y animación",
+      "prompt": "Tema: ordenar herramientas. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionempacarregalodemostracion",
+      "name": "Demostración · empacar regalo",
+      "cat": "Video y animación",
+      "prompt": "Tema: empacar regalo. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionempacarregalocenital",
+      "name": "Cenital · empacar regalo",
+      "cat": "Video y animación",
+      "prompt": "Tema: empacar regalo. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionempacarregalodetalle",
+      "name": "Detalle · empacar regalo",
+      "cat": "Video y animación",
+      "prompt": "Tema: empacar regalo. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionempacarregaloantesdespues",
+      "name": "Antes después · empacar regalo",
+      "cat": "Video y animación",
+      "prompt": "Tema: empacar regalo. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionempacarregaloexplicacionvisual",
+      "name": "Explicación visual · empacar regalo",
+      "cat": "Video y animación",
+      "prompt": "Tema: empacar regalo. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionlimpiarlentedemostracion",
+      "name": "Demostración · limpiar lente",
+      "cat": "Video y animación",
+      "prompt": "Tema: limpiar lente. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionlimpiarlentecenital",
+      "name": "Cenital · limpiar lente",
+      "cat": "Video y animación",
+      "prompt": "Tema: limpiar lente. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionlimpiarlentedetalle",
+      "name": "Detalle · limpiar lente",
+      "cat": "Video y animación",
+      "prompt": "Tema: limpiar lente. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionlimpiarlenteantesdespues",
+      "name": "Antes después · limpiar lente",
+      "cat": "Video y animación",
+      "prompt": "Tema: limpiar lente. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionlimpiarlenteexplicacionvisual",
+      "name": "Explicación visual · limpiar lente",
+      "cat": "Video y animación",
+      "prompt": "Tema: limpiar lente. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionmontarrompecabezasdemostracion",
+      "name": "Demostración · montar rompecabezas",
+      "cat": "Video y animación",
+      "prompt": "Tema: montar rompecabezas. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionmontarrompecabezascenital",
+      "name": "Cenital · montar rompecabezas",
+      "cat": "Video y animación",
+      "prompt": "Tema: montar rompecabezas. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionmontarrompecabezasdetalle",
+      "name": "Detalle · montar rompecabezas",
+      "cat": "Video y animación",
+      "prompt": "Tema: montar rompecabezas. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionmontarrompecabezasantesdespues",
+      "name": "Antes después · montar rompecabezas",
+      "cat": "Video y animación",
+      "prompt": "Tema: montar rompecabezas. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionmontarrompecabezasexplicacionvisual",
+      "name": "Explicación visual · montar rompecabezas",
+      "cat": "Video y animación",
+      "prompt": "Tema: montar rompecabezas. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionclasificarlibrosdemostracion",
+      "name": "Demostración · clasificar libros",
+      "cat": "Video y animación",
+      "prompt": "Tema: clasificar libros. Storyboard de 10 s en tres pasos observables con manos y objetos consistentes. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionclasificarlibroscenital",
+      "name": "Cenital · clasificar libros",
+      "cat": "Video y animación",
+      "prompt": "Tema: clasificar libros. Clip de 8 s desde arriba mostrando una acción clara sobre superficie ordenada. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionclasificarlibrosdetalle",
+      "name": "Detalle · clasificar libros",
+      "cat": "Video y animación",
+      "prompt": "Tema: clasificar libros. Clip de 6 s enfocado en el gesto esencial, sin movimientos de cámara innecesarios. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionclasificarlibrosantesdespues",
+      "name": "Antes después · clasificar libros",
+      "cat": "Video y animación",
+      "prompt": "Tema: clasificar libros. Video de 8 s con estado inicial, acción y estado final comparables, sin alterar la escena. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    },
+    {
+      "id": "nxvideostudioinstructionclasificarlibrosexplicacionvisual",
+      "name": "Explicación visual · clasificar libros",
+      "cat": "Video y animación",
+      "prompt": "Tema: clasificar libros. Guion de 10 s con planos numerados, acciones y espacio para subtítulos añadidos en edición. Si hay referencia, conserva su identidad y elementos. Si el motor no genera video, entrega un guion visual."
+    }
+  ]
+}
