@@ -544,6 +544,86 @@
       "count": 500,
       "size": 241131,
       "sha256": "3a75787509292c1803c207fb04a5dbffa598348835f577a0027fdb6446802c7f"
+    },
+    {
+      "id": "nexus-mega6-ui-es-001",
+      "name": "Nexus UI & Interface Lab · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 481509,
+      "sha256": "cde85615ca569e0c6a2d2f7a6426ce0b51674ef2564598b3b6ed22eb8bebbccb"
+    },
+    {
+      "id": "nexus-mega6-science-es-001",
+      "name": "Nexus Scientific Visualization · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 494990,
+      "sha256": "94bea03b9cfb1fce34974360c9faebb5d99f0aed6503cb4ef82cdbd9f3d1b408"
+    },
+    {
+      "id": "nexus-mega6-auto-es-001",
+      "name": "Nexus Automotive Universe · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 487742,
+      "sha256": "9cbaa75e8d16af25f1c652bb5318b87e10b9ad014d35e8b1b315b9a406fbec66"
+    },
+    {
+      "id": "nexus-mega6-fashion-es-001",
+      "name": "Nexus Fashion Atelier · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 485731,
+      "sha256": "a39c155d02042fb6686653266fcb476019277bde7a1ace8ae7579e809e9194e8"
+    },
+    {
+      "id": "nexus-mega6-arch-es-001",
+      "name": "Nexus Architecture Engineering · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 491137,
+      "sha256": "d962f8d8510813533374626d9d08aa0c69efde069b0170b7cd9550158bdaab3a"
+    },
+    {
+      "id": "nexus-mega6-nature-es-001",
+      "name": "Nexus Nature & Ecosystems · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 493394,
+      "sha256": "952546d9178fb6716a20ebc264a014cefc03e0104c5e3283c71784be14c07125"
+    },
+    {
+      "id": "nexus-mega6-sports-es-001",
+      "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 487952,
+      "sha256": "06036e6fc79d9c28afd93ff4d3d7e1e9353db48ef544a4d4a2e818b07d3f2d33"
+    },
+    {
+      "id": "nexus-mega6-maps-es-001",
+      "name": "Nexus Maps & Cartography · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 485961,
+      "sha256": "3d09b7e02d6f324e8806f911a701497ae2fe357ec09a8db96f4ae208e24460d9"
+    },
+    {
+      "id": "nexus-mega6-events-es-001",
+      "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 486866,
+      "sha256": "f289b5721295cb3d7004a6ebfbc07f57127f20751660852d8c4a449518258b9b"
+    },
+    {
+      "id": "nexus-mega6-future-es-001",
+      "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
+      "version": 1,
+      "count": 500,
+      "size": 500804,
+      "sha256": "9a0d71a710f38e2235865bf7cea6220bae3cd9b8e174620b36b0f2646c8a1005"
     }
   ]
 }
