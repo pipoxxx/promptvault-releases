@@ -784,6 +784,14 @@
       "count": 40,
       "size": 19986,
       "sha256": "f6a6dc440afaf2897fe75a79d8893feade8b1b96d9eee0032a7e32f400d935c3"
+    },
+    {
+      "id": "mascotas-creativas-es-001",
+      "name": "Mascotas Creativas · Fotografía, arte y composición",
+      "version": 1,
+      "count": 31,
+      "size": 14965,
+      "sha256": "010509ee81ca35eddd5cb894d1f0fcc13051ca0201cee50db6d8b054699155c2"
     }
   ]
 }
