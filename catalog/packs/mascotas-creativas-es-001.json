@@ -1,0 +1,196 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "mascotas-creativas-es-001",
+  "name": "Mascotas Creativas · Fotografía, arte y composición",
+  "author": "PromptVault",
+  "source": "Colección original de prompts en español",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "petportrait",
+      "name": "Retrato profesional de mascota",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Crea un retrato fotográfico profesional de la mascota de referencia. Conserva exactamente su identidad: especie, raza o tipo, proporciones, pelaje, colores, manchas, ojos, hocico, orejas y rasgos distintivos. Usa iluminación de estudio suave, fondo limpio y elegante, enfoque nítido en los ojos y textura natural del pelo. No cambies su edad aparente ni inventes marcas o características."
+    },
+    {
+      "id": "petstudio",
+      "name": "Retrato de estudio con fondo personalizado",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Fotografía a la mascota de referencia en un estudio profesional. Mantén su identidad y anatomía sin alteraciones. Aplica un fondo de color [COLOR O ESTILO], iluminación de retrato equilibrada, sombras suaves y encuadre de cuerpo completo o medio cuerpo según convenga. El animal debe verse natural, cómodo y reconocible."
+    },
+    {
+      "id": "petoutdoor",
+      "name": "Retrato exterior en luz dorada",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Integra a la mascota de referencia en un entorno exterior natural durante la hora dorada. Conserva fielmente su identidad, pelaje, marcas, ojos y proporciones. Utiliza luz cálida realista, fondo con desenfoque óptico suave, perspectiva coherente y fotografía profesional. Evita poses forzadas y elementos que oculten su rostro."
+    },
+    {
+      "id": "petroyal",
+      "name": "Retrato elegante estilo editorial",
+      "cat": "Fotografía artística",
+      "prompt": "Crea un retrato editorial elegante de la mascota de referencia, como una sesión fotográfica de revista. Mantén intactos sus rasgos identificatorios. Añade iluminación cinematográfica controlada, fondo sofisticado, composición refinada y detalles de pelaje realistas. Los accesorios, si se incluyen, no deben tapar ni modificar sus características."
+    },
+    {
+      "id": "petcloseup",
+      "name": "Primer plano detallado del rostro",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Genera un primer plano fotográfico del rostro de la mascota. Conserva forma de ojos, hocico, nariz, orejas, patrones y colores originales. Enfoca con precisión los ojos y reproduce la textura real del pelaje. No humanices la expresión ni alteres la anatomía."
+    },
+    {
+      "id": "petaction",
+      "name": "Mascota en movimiento",
+      "cat": "Fotografía de acción",
+      "prompt": "Representa a la mascota de referencia corriendo, saltando o jugando en una escena dinámica. Conserva su identidad, anatomía, tamaño y marcas. Congela el movimiento con nitidez, postura físicamente posible, iluminación natural y fondo coherente. Evita extremidades adicionales o deformaciones."
+    },
+    {
+      "id": "petcostume",
+      "name": "Mascota con vestuario temático",
+      "cat": "Creatividad con mascotas",
+      "prompt": "Viste a la mascota de referencia con un atuendo inspirado en [TEMA], adaptado de forma cómoda y realista a su anatomía. Mantén sin cambios su identidad, rostro, pelaje, colores y proporciones. El vestuario no debe ocultar sus rasgos distintivos ni alterar su especie."
+    },
+    {
+      "id": "petbirthday",
+      "name": "Celebración de cumpleaños de mascota",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Crea una fotografía de cumpleaños para la mascota de referencia, con decoración de [COLORES/TEMA], pequeños elementos festivos y una composición alegre. Conserva exactamente su identidad y anatomía. La decoración debe rodearla sin tapar su rostro. No añadas otros animales salvo que se solicite."
+    },
+    {
+      "id": "petchristmas",
+      "name": "Retrato navideño de mascota",
+      "cat": "Fotografía de temporada",
+      "prompt": "Crea una fotografía navideña fotorrealista de la mascota de referencia. Conserva su identidad y características físicas. Integra luces cálidas, árbol y decoración navideña desenfocados, ambiente acogedor y exposición profesional. Los adornos no deben deformar ni ocultar al animal."
+    },
+    {
+      "id": "petwinter",
+      "name": "Mascota en paisaje invernal",
+      "cat": "Fotografía de temporada",
+      "prompt": "Sitúa a la mascota de referencia en un paisaje invernal seguro y natural. Mantén su identidad, pelaje y proporciones exactas. Añade nieve, luz fría suave y profundidad ambiental realista. No cambies la raza ni inventes patrones en el pelaje."
+    },
+    {
+      "id": "petbeach",
+      "name": "Retrato de mascota en la playa",
+      "cat": "Fotografía exterior",
+      "prompt": "Crea una fotografía natural de la mascota de referencia en una playa. Conserva todos sus rasgos identificatorios. Muestra arena, mar y luz ambiental coherentes, con una pose espontánea y anatomía correcta. Evita accesorios innecesarios y no alteres el color del pelaje."
+    },
+    {
+      "id": "petwatercolor",
+      "name": "Ilustración en acuarela de mascota",
+      "cat": "Ilustración artística",
+      "prompt": "Transforma la fotografía de referencia en una ilustración de acuarela, preservando la identidad reconocible de la mascota: silueta, colores, manchas, ojos, hocico y orejas. Utiliza pigmentos delicados, textura de papel y bordes pictóricos controlados. No añadas rasgos que no existan."
+    },
+    {
+      "id": "petanime",
+      "name": "Mascota estilo anime",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Reinterpreta a la mascota de referencia en estilo anime, manteniendo sus características distintivas y reconocibles: colores, marcas, forma del rostro, ojos, orejas y silueta. Aplica un diseño limpio y expresivo sin convertirla en otra especie ni mezclar rasgos de otros animales."
+    },
+    {
+      "id": "pet3d",
+      "name": "Figura 3D coleccionable de mascota",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Convierte a la mascota de referencia en una figura 3D coleccionable. Conserva su identidad, colores, marcas, forma del hocico, orejas y proporciones esenciales. Presenta una figura completa, material y acabado [MATERIAL/ACABADO], iluminación de producto y fondo neutro. No agregues extremidades ni accesorios no solicitados."
+    },
+    {
+      "id": "petfunko",
+      "name": "Mascota estilo figura vinilo cabezona",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Transforma a la mascota de referencia en una figura de vinilo coleccionable de cabeza grande y cuerpo pequeño. Mantén los rasgos que permiten reconocer a ese animal: patrón del pelaje, colores, orejas, hocico y marcas. Estética de figura fabricada, acabado limpio, cuerpo completo y fondo de producto. No la conviertas en humano."
+    },
+    {
+      "id": "petclay",
+      "name": "Mascota estilo arcilla artesanal",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Representa a la mascota como una figura artesanal de arcilla modelada a mano. Conserva su identidad mediante colores, manchas, silueta y rasgos faciales. Muestra textura mate de arcilla, pequeñas huellas de modelado y acabado cuidado. Anatomía estilizada pero reconocible."
+    },
+    {
+      "id": "petlego",
+      "name": "Mascota construida con bloques tipo LEGO",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Recrea a la mascota como una construcción de bloques plásticos tipo LEGO. Traduce sus colores, manchas, orejas y silueta a piezas ensambladas, manteniendo una semejanza clara con el animal original. Muestra el modelo completo, iluminación de fotografía de producto y fondo sencillo."
+    },
+    {
+      "id": "petsticker",
+      "name": "Sticker troquelado de mascota",
+      "cat": "Diseño gráfico",
+      "prompt": "Crea una ilustración tipo sticker troquelado de la mascota de referencia. Conserva su identidad y rasgos distintivos. Recorta limpiamente la silueta, añade borde blanco uniforme y sombra sutil, con fondo transparente. No agregues texto ni elementos adicionales salvo que se indiquen."
+    },
+    {
+      "id": "petlogo",
+      "name": "Mascota convertida en emblema ilustrado",
+      "cat": "Branding y creatividad",
+      "prompt": "Diseña un emblema ilustrado basado en la mascota de referencia. Conserva sus rasgos más reconocibles, colores y silueta. Estilo [ESTILO GRÁFICO], composición equilibrada, líneas limpias y legibilidad a tamaños pequeños. No inventes texto, iniciales ni símbolos de marcas."
+    },
+    {
+      "id": "petmemorial",
+      "name": "Retrato conmemorativo delicado de mascota",
+      "cat": "Fotografía emocional",
+      "prompt": "Crea un retrato conmemorativo respetuoso de la mascota de referencia. Preserva fielmente su apariencia e identidad. Utiliza luz suave, fondo sereno y composición cálida y digna. No añadas alas, halos, texto ni símbolos religiosos a menos que se soliciten explícitamente."
+    },
+    {
+      "id": "petfamily",
+      "name": "Retrato familiar con una mascota",
+      "cat": "Personas y mascotas",
+      "prompt": "Crea una fotografía familiar natural usando las personas y la mascota de las referencias. Conserva por separado la identidad de cada persona y del animal. Respeta rostros, edades aparentes, tonos de piel, cabello, pelaje, marcas, tamaños y proporciones. Colócalos juntos en una misma escena con perspectiva, iluminación y sombras coherentes. No omitas ni dupliques sujetos."
+    },
+    {
+      "id": "groupfusion",
+      "name": "GroupFusion: unir personas y mascotas",
+      "cat": "Composición grupal",
+      "prompt": "Combina todas las fotografías de referencia en una única fotografía grupal fotorrealista. Admite personas con personas, mascotas con mascotas y grupos mixtos de personas y mascotas. Conserva por separado la identidad de cada sujeto: rostros y rasgos de cada persona; especie, raza, pelaje, manchas, ojos, hocico, orejas y proporciones de cada animal. Incluye exactamente una vez a cada sujeto de referencia; no inventes, dupliques, omitas ni mezcles identidades. Integra a todos en una escena común con escala, perspectiva, iluminación, sombras y profundidad de campo coherentes. Fondo: [FONDO]. Encuadre: [VERTICAL/HORIZONTAL/CUADRADO]. Si alguna referencia es ambigua, no inventes características; conserva lo visible."
+    },
+    {
+      "id": "petgroup",
+      "name": "Retrato grupal de varias mascotas",
+      "cat": "Composición grupal",
+      "prompt": "Reúne todas las mascotas de las fotografías de referencia en una sola fotografía grupal. Conserva individualmente especie, raza o tipo, tamaño, pelaje, colores, manchas, ojos, hocico y orejas. Cada animal debe aparecer una sola vez y todos deben ser visibles. Respeta las diferencias de tamaño y evita intercambiar características. Unifica iluminación, perspectiva y sombras como si estuvieran juntos en el mismo lugar."
+    },
+    {
+      "id": "petduo",
+      "name": "Retrato de dos mascotas juntas",
+      "cat": "Composición grupal",
+      "prompt": "Crea una fotografía realista con las dos mascotas de las imágenes de referencia. Mantén intacta la identidad de cada una y sus diferencias físicas. Ubícalas juntas en una pose natural, ambas completamente visibles, con tamaños relativos correctos y luz coherente. No combines sus rasgos ni generes un tercer animal."
+    },
+    {
+      "id": "petreunion",
+      "name": "Reunión de mascotas en un mismo escenario",
+      "cat": "Composición grupal",
+      "prompt": "Integra las mascotas de varias fotografías en una escena común elegida: [ESCENARIO]. Mantén la identidad individual de cada animal y su escala relativa. Distribúyelos naturalmente, sin superposiciones ni duplicados. Ajusta el fondo y la iluminación para que parezca una única toma fotográfica, no un collage."
+    },
+    {
+      "id": "petcomparison",
+      "name": "Retrato comparativo antes y ahora",
+      "cat": "Fotografía emocional",
+      "prompt": "Crea una composición fotográfica de la misma mascota en dos etapas o fotografías de referencia, lado a lado o en una escena comparativa. Conserva fielmente la identidad de cada etapa sin inventar cambios. Mantén proporciones y rasgos reconocibles. No presentes dos animales diferentes como si fueran el mismo."
+    },
+    {
+      "id": "petadoption",
+      "name": "Retrato para anuncio de adopción",
+      "cat": "Publicidad y mascotas",
+      "prompt": "Crea una fotografía atractiva y honesta de la mascota de referencia para un anuncio de adopción. Conserva su apariencia real, tamaño, colores y rasgos. Usa fondo luminoso y limpio, expresión natural y espacio libre para añadir posteriormente información. No inventes raza, edad, salud ni datos del animal."
+    },
+    {
+      "id": "petproduct",
+      "name": "Fotografía publicitaria con mascota y producto",
+      "cat": "Publicidad y mascotas",
+      "prompt": "Crea una fotografía comercial donde la mascota de referencia aparezca junto al producto [PRODUCTO]. Conserva la identidad y anatomía del animal. El producto debe mantener su forma, etiqueta y características de referencia. Composición publicitaria profesional, iluminación controlada y relación visual clara entre mascota y producto."
+    },
+    {
+      "id": "petcalendar",
+      "name": "Fotografía de mascota para calendario",
+      "cat": "Fotografía editorial",
+      "prompt": "Crea una imagen de calendario protagonizada por la mascota de referencia, con temática [MES/ESTACIÓN]. Conserva su identidad y rasgos físicos. Deja espacio limpio para añadir calendario y textos posteriormente; no generes letras ni fechas. Fotografía profesional y composición equilibrada."
+    },
+    {
+      "id": "petportraitpair",
+      "name": "Dos referencias de la misma mascota: identidad consistente",
+      "cat": "Identidad y referencia",
+      "prompt": "Utiliza todas las fotografías proporcionadas como referencias de una misma mascota. Combina la información visual para mantener una identidad coherente, sin duplicar al animal. Conserva los rasgos consistentes entre las imágenes y evita promediar o mezclar características que sean claramente distintas. Produce [TIPO DE RETRATO] con apariencia natural."
+    },
+    {
+      "id": "petbackground",
+      "name": "Cambiar fondo sin alterar mascota",
+      "cat": "Edición fotográfica",
+      "prompt": "Sustituye únicamente el fondo de la fotografía por [FONDO]. Mantén a la mascota exactamente como aparece en la referencia: identidad, postura, anatomía, pelaje, colores, marcas, ojos y accesorios existentes. Integra bordes, iluminación y sombras de forma realista. No retoques ni rediseñes al animal."
+    }
+  ]
+}
