@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-tattoo-es-001",
+  "name": "Nexus Tattoo & Body Art Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-tattoo-001-001",
+      "name": "Diseño botánico para antebrazo · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño botánico para antebrazo, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-002",
+      "name": "Diseño botánico para antebrazo · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño botánico para antebrazo, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-003",
+      "name": "Diseño botánico para antebrazo · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño botánico para antebrazo, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-004",
+      "name": "Diseño botánico para antebrazo · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño botánico para antebrazo, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-005",
+      "name": "Diseño botánico para antebrazo · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño botánico para antebrazo, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-006",
+      "name": "Composición ornamental · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición ornamental, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-007",
+      "name": "Composición ornamental · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición ornamental, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-008",
+      "name": "Composición ornamental · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición ornamental, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-009",
+      "name": "Composición ornamental · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición ornamental, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-010",
+      "name": "Composición ornamental · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición ornamental, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-011",
+      "name": "Motivo geométrico · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en motivo geométrico, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-012",
+      "name": "Motivo geométrico · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en motivo geométrico, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-013",
+      "name": "Motivo geométrico · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en motivo geométrico, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-014",
+      "name": "Motivo geométrico · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en motivo geométrico, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-015",
+      "name": "Motivo geométrico · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en motivo geométrico, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-016",
+      "name": "Diseño tradicional · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño tradicional, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-017",
+      "name": "Diseño tradicional · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño tradicional, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-018",
+      "name": "Diseño tradicional · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño tradicional, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-019",
+      "name": "Diseño tradicional · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño tradicional, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-020",
+      "name": "Diseño tradicional · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en diseño tradicional, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-021",
+      "name": "Pieza blackwork · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en pieza blackwork, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-022",
+      "name": "Pieza blackwork · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en pieza blackwork, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-023",
+      "name": "Pieza blackwork · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en pieza blackwork, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-024",
+      "name": "Pieza blackwork · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en pieza blackwork, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-025",
+      "name": "Pieza blackwork · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en pieza blackwork, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-026",
+      "name": "Ilustración neotradicional · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en ilustración neotradicional, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-027",
+      "name": "Ilustración neotradicional · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en ilustración neotradicional, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-028",
+      "name": "Ilustración neotradicional · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en ilustración neotradicional, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-029",
+      "name": "Ilustración neotradicional · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en ilustración neotradicional, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-030",
+      "name": "Ilustración neotradicional · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en ilustración neotradicional, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-031",
+      "name": "Composición para espalda · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición para espalda, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    },
+    {
+      "id": "nxu-tattoo-001-032",
+      "name": "Composición para espalda · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición para espalda, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-033",
+      "name": "Composición para espalda · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición para espalda, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-034",
+      "name": "Composición para espalda · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición para espalda, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-035",
+      "name": "Composición para espalda · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en composición para espalda, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-036",
+      "name": "Símbolo minimalista · línea fina",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en símbolo minimalista, con técnica visual línea fina. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-tattoo-001-037",
+      "name": "Símbolo minimalista · blackwork de alto contraste",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en símbolo minimalista, con técnica visual blackwork de alto contraste. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para portafolio creativo."
+    },
+    {
+      "id": "nxu-tattoo-001-038",
+      "name": "Símbolo minimalista · grabado",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en símbolo minimalista, con técnica visual grabado. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para presentación de cliente."
+    },
+    {
+      "id": "nxu-tattoo-001-039",
+      "name": "Símbolo minimalista · acuarela controlada",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en símbolo minimalista, con técnica visual acuarela controlada. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para campaña comercial."
+    },
+    {
+      "id": "nxu-tattoo-001-040",
+      "name": "Símbolo minimalista · ornamental simétrico",
+      "cat": "Tatuajes y arte corporal",
+      "prompt": "Crea un diseño original de tatuaje basado en símbolo minimalista, con técnica visual ornamental simétrico. Presenta líneas limpias, masas negras equilibradas, espacios negativos y detalle apropiado para el tamaño previsto. El diseño debe ser legible sobre piel y adaptable a la curvatura corporal indicada; evita líneas imposiblemente finas y microdetalles que se fusionen. Muestra el arte sin simular una copia de un tatuaje existente, listo como referencia para catálogo profesional."
+    }
+  ]
+}

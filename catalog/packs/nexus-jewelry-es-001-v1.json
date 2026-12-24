@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-jewelry-es-001",
+  "name": "Nexus Jewelry & Luxury Objects Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-jewelry-001-001",
+      "name": "Anillo de compromiso · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de anillo de compromiso con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-002",
+      "name": "Anillo de compromiso · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de anillo de compromiso con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-003",
+      "name": "Anillo de compromiso · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de anillo de compromiso con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-004",
+      "name": "Anillo de compromiso · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de anillo de compromiso con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-005",
+      "name": "Anillo de compromiso · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de anillo de compromiso con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-006",
+      "name": "Collar con colgante · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de collar con colgante con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-007",
+      "name": "Collar con colgante · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de collar con colgante con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-008",
+      "name": "Collar con colgante · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de collar con colgante con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-009",
+      "name": "Collar con colgante · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de collar con colgante con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-010",
+      "name": "Collar con colgante · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de collar con colgante con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-011",
+      "name": "Reloj de pulsera · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de reloj de pulsera con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-012",
+      "name": "Reloj de pulsera · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de reloj de pulsera con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-013",
+      "name": "Reloj de pulsera · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de reloj de pulsera con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-014",
+      "name": "Reloj de pulsera · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de reloj de pulsera con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-015",
+      "name": "Reloj de pulsera · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de reloj de pulsera con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-016",
+      "name": "Pendientes escultóricos · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pendientes escultóricos con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-017",
+      "name": "Pendientes escultóricos · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pendientes escultóricos con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-018",
+      "name": "Pendientes escultóricos · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pendientes escultóricos con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-019",
+      "name": "Pendientes escultóricos · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pendientes escultóricos con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-020",
+      "name": "Pendientes escultóricos · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pendientes escultóricos con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-021",
+      "name": "Pulsera artesanal · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pulsera artesanal con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-022",
+      "name": "Pulsera artesanal · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pulsera artesanal con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-023",
+      "name": "Pulsera artesanal · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pulsera artesanal con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-024",
+      "name": "Pulsera artesanal · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pulsera artesanal con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-025",
+      "name": "Pulsera artesanal · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pulsera artesanal con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-026",
+      "name": "Pieza de alta joyería · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pieza de alta joyería con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-027",
+      "name": "Pieza de alta joyería · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pieza de alta joyería con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-028",
+      "name": "Pieza de alta joyería · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pieza de alta joyería con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-029",
+      "name": "Pieza de alta joyería · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pieza de alta joyería con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-030",
+      "name": "Pieza de alta joyería · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de pieza de alta joyería con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-031",
+      "name": "Gema tallada · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de gema tallada con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    },
+    {
+      "id": "nxu-jewelry-001-032",
+      "name": "Gema tallada · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de gema tallada con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-033",
+      "name": "Gema tallada · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de gema tallada con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-034",
+      "name": "Gema tallada · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de gema tallada con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-035",
+      "name": "Gema tallada · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de gema tallada con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-036",
+      "name": "Accesorio metálico · macro de lujo",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de accesorio metálico con acabado macro de lujo. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-jewelry-001-037",
+      "name": "Accesorio metálico · catálogo minimalista",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de accesorio metálico con acabado catálogo minimalista. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para portafolio creativo."
+    },
+    {
+      "id": "nxu-jewelry-001-038",
+      "name": "Accesorio metálico · editorial dramático",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de accesorio metálico con acabado editorial dramático. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para presentación de cliente."
+    },
+    {
+      "id": "nxu-jewelry-001-039",
+      "name": "Accesorio metálico · render de producto",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de accesorio metálico con acabado render de producto. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para campaña comercial."
+    },
+    {
+      "id": "nxu-jewelry-001-040",
+      "name": "Accesorio metálico · luz de estudio suave",
+      "cat": "Joyería y objetos de lujo",
+      "prompt": "Crea una imagen de producto de accesorio metálico con acabado luz de estudio suave. Representa metal, piedras, vidrio y reflejos con comportamiento óptico plausible; conserva proporciones, engastes y detalles especificados. Evita gemas deformes, cierres imposibles, piezas flotantes y marcas inventadas. Usa fondo y escala adecuados para mostrar calidad y fabricación, con resultado premium para catálogo profesional."
+    }
+  ]
+}

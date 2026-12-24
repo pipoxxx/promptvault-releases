@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-pet-composition-es-001",
+  "name": "Nexus Pets Identity & Multi-Photo Composition",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-pet-composition-001-001",
+      "name": "Dos perros de fotografías distintas · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear dos perros de fotografías distintas en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-002",
+      "name": "Dos perros de fotografías distintas · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear dos perros de fotografías distintas en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-003",
+      "name": "Dos perros de fotografías distintas · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear dos perros de fotografías distintas en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-004",
+      "name": "Dos perros de fotografías distintas · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear dos perros de fotografías distintas en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-005",
+      "name": "Dos perros de fotografías distintas · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear dos perros de fotografías distintas en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-006",
+      "name": "Gato y perro en una misma escena · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear gato y perro en una misma escena en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-007",
+      "name": "Gato y perro en una misma escena · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear gato y perro en una misma escena en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-008",
+      "name": "Gato y perro en una misma escena · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear gato y perro en una misma escena en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-009",
+      "name": "Gato y perro en una misma escena · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear gato y perro en una misma escena en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-010",
+      "name": "Gato y perro en una misma escena · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear gato y perro en una misma escena en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-011",
+      "name": "Varias mascotas familiares · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear varias mascotas familiares en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-012",
+      "name": "Varias mascotas familiares · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear varias mascotas familiares en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-013",
+      "name": "Varias mascotas familiares · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear varias mascotas familiares en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-014",
+      "name": "Varias mascotas familiares · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear varias mascotas familiares en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-015",
+      "name": "Varias mascotas familiares · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear varias mascotas familiares en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-016",
+      "name": "Mascota junto a su tutor · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota junto a su tutor en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-017",
+      "name": "Mascota junto a su tutor · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota junto a su tutor en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-018",
+      "name": "Mascota junto a su tutor · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota junto a su tutor en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-019",
+      "name": "Mascota junto a su tutor · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota junto a su tutor en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-020",
+      "name": "Mascota junto a su tutor · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota junto a su tutor en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-021",
+      "name": "Retrato con tres animales · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear retrato con tres animales en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-022",
+      "name": "Retrato con tres animales · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear retrato con tres animales en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-023",
+      "name": "Retrato con tres animales · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear retrato con tres animales en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-024",
+      "name": "Retrato con tres animales · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear retrato con tres animales en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-025",
+      "name": "Retrato con tres animales · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear retrato con tres animales en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-026",
+      "name": "Mascota conmemorativa · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota conmemorativa en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-027",
+      "name": "Mascota conmemorativa · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota conmemorativa en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-028",
+      "name": "Mascota conmemorativa · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota conmemorativa en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-029",
+      "name": "Mascota conmemorativa · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota conmemorativa en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-030",
+      "name": "Mascota conmemorativa · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear mascota conmemorativa en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-031",
+      "name": "Grupo de mascotas de distintas edades · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear grupo de mascotas de distintas edades en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-032",
+      "name": "Grupo de mascotas de distintas edades · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear grupo de mascotas de distintas edades en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-033",
+      "name": "Grupo de mascotas de distintas edades · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear grupo de mascotas de distintas edades en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-034",
+      "name": "Grupo de mascotas de distintas edades · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear grupo de mascotas de distintas edades en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-035",
+      "name": "Grupo de mascotas de distintas edades · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear grupo de mascotas de distintas edades en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-036",
+      "name": "Composición de mascota en entorno nuevo · retrato de estudio conjunto",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear composición de mascota en entorno nuevo en una composición retrato de estudio conjunto. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-037",
+      "name": "Composición de mascota en entorno nuevo · escena familiar natural",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear composición de mascota en entorno nuevo en una composición escena familiar natural. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-038",
+      "name": "Composición de mascota en entorno nuevo · composición cinematográfica",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear composición de mascota en entorno nuevo en una composición composición cinematográfica. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-039",
+      "name": "Composición de mascota en entorno nuevo · fotografía exterior realista",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear composición de mascota en entorno nuevo en una composición fotografía exterior realista. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    },
+    {
+      "id": "nxu-pet-composition-001-040",
+      "name": "Composición de mascota en entorno nuevo · retrato editorial emotivo",
+      "cat": "Mascotas: identidad y composición avanzada",
+      "prompt": "Combina las referencias para crear composición de mascota en entorno nuevo en una composición retrato editorial emotivo. Aplica Identity Lock animal individual: conserva para cada mascota especie, raza o tipo, tamaño relativo, patrón y color del pelaje, manchas, ojos, hocico, orejas, edad aparente y rasgos únicos. No fusiones identidades ni intercambies marcas entre animales. Ajusta perspectiva, escala, iluminación, sombras y contacto con el suelo para integrar a todos de forma natural. Si aparece una persona, conserva también su identidad sin alterar rasgos. No fuerces posturas incómodas ni añadas accesorios no solicitados."
+    }
+  ]
+}

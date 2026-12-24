@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-packaging-es-001",
+  "name": "Nexus Packaging & Product Identity Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-packaging-001-001",
+      "name": "Caja de cosmética · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de cosmética con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-002",
+      "name": "Caja de cosmética · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de cosmética con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-003",
+      "name": "Caja de cosmética · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de cosmética con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-004",
+      "name": "Caja de cosmética · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de cosmética con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-005",
+      "name": "Caja de cosmética · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de cosmética con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-006",
+      "name": "Envase de alimento · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de envase de alimento con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-007",
+      "name": "Envase de alimento · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de envase de alimento con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-008",
+      "name": "Envase de alimento · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de envase de alimento con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-009",
+      "name": "Envase de alimento · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de envase de alimento con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-010",
+      "name": "Envase de alimento · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de envase de alimento con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-011",
+      "name": "Botella de cuidado personal · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de botella de cuidado personal con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-012",
+      "name": "Botella de cuidado personal · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de botella de cuidado personal con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-013",
+      "name": "Botella de cuidado personal · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de botella de cuidado personal con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-014",
+      "name": "Botella de cuidado personal · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de botella de cuidado personal con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-015",
+      "name": "Botella de cuidado personal · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de botella de cuidado personal con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-016",
+      "name": "Bolsa de café · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de bolsa de café con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-017",
+      "name": "Bolsa de café · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de bolsa de café con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-018",
+      "name": "Bolsa de café · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de bolsa de café con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-019",
+      "name": "Bolsa de café · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de bolsa de café con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-020",
+      "name": "Bolsa de café · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de bolsa de café con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-021",
+      "name": "Etiqueta de producto artesanal · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de etiqueta de producto artesanal con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-022",
+      "name": "Etiqueta de producto artesanal · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de etiqueta de producto artesanal con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-023",
+      "name": "Etiqueta de producto artesanal · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de etiqueta de producto artesanal con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-024",
+      "name": "Etiqueta de producto artesanal · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de etiqueta de producto artesanal con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-025",
+      "name": "Etiqueta de producto artesanal · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de etiqueta de producto artesanal con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-026",
+      "name": "Packaging sostenible · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de packaging sostenible con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-027",
+      "name": "Packaging sostenible · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de packaging sostenible con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-028",
+      "name": "Packaging sostenible · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de packaging sostenible con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-029",
+      "name": "Packaging sostenible · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de packaging sostenible con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-030",
+      "name": "Packaging sostenible · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de packaging sostenible con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-031",
+      "name": "Caja de tecnología · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de tecnología con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    },
+    {
+      "id": "nxu-packaging-001-032",
+      "name": "Caja de tecnología · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de tecnología con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-033",
+      "name": "Caja de tecnología · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de tecnología con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-034",
+      "name": "Caja de tecnología · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de tecnología con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-035",
+      "name": "Caja de tecnología · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de caja de tecnología con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-036",
+      "name": "Estuche de regalo · minimalista premium",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de estuche de regalo con dirección visual minimalista premium. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-packaging-001-037",
+      "name": "Estuche de regalo · sostenible natural",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de estuche de regalo con dirección visual sostenible natural. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para portafolio creativo."
+    },
+    {
+      "id": "nxu-packaging-001-038",
+      "name": "Estuche de regalo · editorial de lujo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de estuche de regalo con dirección visual editorial de lujo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para presentación de cliente."
+    },
+    {
+      "id": "nxu-packaging-001-039",
+      "name": "Estuche de regalo · sistema modular",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de estuche de regalo con dirección visual sistema modular. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para campaña comercial."
+    },
+    {
+      "id": "nxu-packaging-001-040",
+      "name": "Estuche de regalo · retail contemporáneo",
+      "cat": "Packaging y diseño de envases",
+      "prompt": "Diseña el packaging de estuche de regalo con dirección visual retail contemporáneo. Prioriza jerarquía de marca, legibilidad, estructura fabricable, apertura lógica y coherencia entre frente, laterales y reverso. Usa solo textos, medidas y atributos proporcionados; no inventes certificaciones, claims ni códigos. Presenta un mockup claro que permita evaluar materialidad y presencia en estantería para catálogo profesional."
+    }
+  ]
+}

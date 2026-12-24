@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-gastronomy-es-001",
+  "name": "Nexus Food & Gastronomy Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-gastronomy-001-001",
+      "name": "Plato de autor · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de plato de autor con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-002",
+      "name": "Plato de autor · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de plato de autor con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-003",
+      "name": "Plato de autor · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de plato de autor con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-004",
+      "name": "Plato de autor · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de plato de autor con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-005",
+      "name": "Plato de autor · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de plato de autor con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-006",
+      "name": "Postre de vitrina · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de postre de vitrina con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-007",
+      "name": "Postre de vitrina · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de postre de vitrina con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-008",
+      "name": "Postre de vitrina · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de postre de vitrina con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-009",
+      "name": "Postre de vitrina · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de postre de vitrina con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-010",
+      "name": "Postre de vitrina · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de postre de vitrina con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-011",
+      "name": "Pan artesanal · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de pan artesanal con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-012",
+      "name": "Pan artesanal · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de pan artesanal con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-013",
+      "name": "Pan artesanal · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de pan artesanal con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-014",
+      "name": "Pan artesanal · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de pan artesanal con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-015",
+      "name": "Pan artesanal · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de pan artesanal con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-016",
+      "name": "Cóctel sin marca · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de cóctel sin marca con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-017",
+      "name": "Cóctel sin marca · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de cóctel sin marca con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-018",
+      "name": "Cóctel sin marca · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de cóctel sin marca con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-019",
+      "name": "Cóctel sin marca · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de cóctel sin marca con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-020",
+      "name": "Cóctel sin marca · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de cóctel sin marca con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-021",
+      "name": "Ingredientes frescos · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de ingredientes frescos con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-022",
+      "name": "Ingredientes frescos · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de ingredientes frescos con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-023",
+      "name": "Ingredientes frescos · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de ingredientes frescos con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-024",
+      "name": "Ingredientes frescos · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de ingredientes frescos con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-025",
+      "name": "Ingredientes frescos · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de ingredientes frescos con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-026",
+      "name": "Menú degustación · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de menú degustación con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-027",
+      "name": "Menú degustación · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de menú degustación con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-028",
+      "name": "Menú degustación · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de menú degustación con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-029",
+      "name": "Menú degustación · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de menú degustación con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-030",
+      "name": "Menú degustación · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de menú degustación con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-031",
+      "name": "Comida callejera · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de comida callejera con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-gastronomy-001-032",
+      "name": "Comida callejera · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de comida callejera con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-033",
+      "name": "Comida callejera · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de comida callejera con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-034",
+      "name": "Comida callejera · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de comida callejera con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-035",
+      "name": "Comida callejera · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de comida callejera con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-036",
+      "name": "Producto gourmet · editorial de restaurante",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de producto gourmet con enfoque editorial de restaurante. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-gastronomy-001-037",
+      "name": "Producto gourmet · publicidad premium",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de producto gourmet con enfoque publicidad premium. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-gastronomy-001-038",
+      "name": "Producto gourmet · fotografía cenital",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de producto gourmet con enfoque fotografía cenital. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-gastronomy-001-039",
+      "name": "Producto gourmet · macro de textura",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de producto gourmet con enfoque macro de textura. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-gastronomy-001-040",
+      "name": "Producto gourmet · luz lateral natural",
+      "cat": "Gastronomía y fotografía culinaria",
+      "prompt": "Crea una imagen gastronómica profesional de producto gourmet con enfoque luz lateral natural. Respeta la apariencia realista y apetitosa de los ingredientes, proporciones y texturas; controla brillos, vapor, gotas y sombras para que parezcan físicamente coherentes. La composición debe dirigir la mirada al alimento, con fondo y utilería discretos. No inventes marcas, etiquetas ni ingredientes que no se hayan indicado. Entrega una imagen limpia, de alta calidad comercial y adecuada para catálogo profesional."
+    }
+  ]
+}

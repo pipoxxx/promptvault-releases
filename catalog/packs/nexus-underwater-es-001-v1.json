@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-underwater-es-001",
+  "name": "Nexus Underwater & Ocean Imaging Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-underwater-001-001",
+      "name": "Buceador en arrecife · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de buceador en arrecife con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-002",
+      "name": "Buceador en arrecife · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de buceador en arrecife con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-003",
+      "name": "Buceador en arrecife · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de buceador en arrecife con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-004",
+      "name": "Buceador en arrecife · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de buceador en arrecife con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-005",
+      "name": "Buceador en arrecife · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de buceador en arrecife con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-006",
+      "name": "Tortuga marina · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de tortuga marina con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-007",
+      "name": "Tortuga marina · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de tortuga marina con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-008",
+      "name": "Tortuga marina · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de tortuga marina con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-009",
+      "name": "Tortuga marina · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de tortuga marina con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-010",
+      "name": "Tortuga marina · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de tortuga marina con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-011",
+      "name": "Bosque de kelp · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de bosque de kelp con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-012",
+      "name": "Bosque de kelp · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de bosque de kelp con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-013",
+      "name": "Bosque de kelp · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de bosque de kelp con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-014",
+      "name": "Bosque de kelp · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de bosque de kelp con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-015",
+      "name": "Bosque de kelp · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de bosque de kelp con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-016",
+      "name": "Cardumen de peces · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de cardumen de peces con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-017",
+      "name": "Cardumen de peces · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de cardumen de peces con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-018",
+      "name": "Cardumen de peces · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de cardumen de peces con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-019",
+      "name": "Cardumen de peces · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de cardumen de peces con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-020",
+      "name": "Cardumen de peces · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de cardumen de peces con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-021",
+      "name": "Macro de vida marina · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de macro de vida marina con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-022",
+      "name": "Macro de vida marina · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de macro de vida marina con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-023",
+      "name": "Macro de vida marina · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de macro de vida marina con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-024",
+      "name": "Macro de vida marina · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de macro de vida marina con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-025",
+      "name": "Macro de vida marina · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de macro de vida marina con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-026",
+      "name": "Naufragio histórico · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de naufragio histórico con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-027",
+      "name": "Naufragio histórico · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de naufragio histórico con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-028",
+      "name": "Naufragio histórico · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de naufragio histórico con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-029",
+      "name": "Naufragio histórico · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de naufragio histórico con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-030",
+      "name": "Naufragio histórico · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de naufragio histórico con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-031",
+      "name": "Rayo de sol bajo el agua · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de rayo de sol bajo el agua con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    },
+    {
+      "id": "nxu-underwater-001-032",
+      "name": "Rayo de sol bajo el agua · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de rayo de sol bajo el agua con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-033",
+      "name": "Rayo de sol bajo el agua · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de rayo de sol bajo el agua con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-034",
+      "name": "Rayo de sol bajo el agua · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de rayo de sol bajo el agua con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-035",
+      "name": "Rayo de sol bajo el agua · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de rayo de sol bajo el agua con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-036",
+      "name": "Paisaje abisal · documental naturalista",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de paisaje abisal con tratamiento documental naturalista. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-underwater-001-037",
+      "name": "Paisaje abisal · macro submarino",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de paisaje abisal con tratamiento macro submarino. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para portafolio creativo."
+    },
+    {
+      "id": "nxu-underwater-001-038",
+      "name": "Paisaje abisal · gran angular azul",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de paisaje abisal con tratamiento gran angular azul. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para presentación de cliente."
+    },
+    {
+      "id": "nxu-underwater-001-039",
+      "name": "Paisaje abisal · luz volumétrica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de paisaje abisal con tratamiento luz volumétrica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para campaña comercial."
+    },
+    {
+      "id": "nxu-underwater-001-040",
+      "name": "Paisaje abisal · fotografía científica",
+      "cat": "Fotografía submarina y océanos",
+      "prompt": "Crea una imagen submarina de paisaje abisal con tratamiento fotografía científica. Representa refracción, partículas suspendidas, pérdida de contraste y dirección de luz de forma físicamente coherente. Conserva anatomía y comportamiento natural de la fauna; no añadas especies incompatibles ni interacciones dañinas. La escena debe transmitir escala y profundidad sin colores artificiales excesivos, adecuada para catálogo profesional."
+    }
+  ]
+}

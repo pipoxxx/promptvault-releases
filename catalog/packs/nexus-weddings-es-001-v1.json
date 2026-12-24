@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-weddings-es-001",
+  "name": "Nexus Wedding & Celebration Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-weddings-001-001",
+      "name": "Retrato de pareja recién casada · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de retrato de pareja recién casada en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-002",
+      "name": "Retrato de pareja recién casada · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de retrato de pareja recién casada en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-003",
+      "name": "Retrato de pareja recién casada · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de retrato de pareja recién casada en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-004",
+      "name": "Retrato de pareja recién casada · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de retrato de pareja recién casada en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-005",
+      "name": "Retrato de pareja recién casada · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de retrato de pareja recién casada en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-006",
+      "name": "Ceremonia al aire libre · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ceremonia al aire libre en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-007",
+      "name": "Ceremonia al aire libre · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ceremonia al aire libre en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-008",
+      "name": "Ceremonia al aire libre · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ceremonia al aire libre en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-009",
+      "name": "Ceremonia al aire libre · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ceremonia al aire libre en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-010",
+      "name": "Ceremonia al aire libre · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ceremonia al aire libre en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-011",
+      "name": "Ramo de novia · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ramo de novia en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-012",
+      "name": "Ramo de novia · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ramo de novia en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-013",
+      "name": "Ramo de novia · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ramo de novia en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-014",
+      "name": "Ramo de novia · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ramo de novia en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-015",
+      "name": "Ramo de novia · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de ramo de novia en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-016",
+      "name": "Detalle de anillos · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de detalle de anillos en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-017",
+      "name": "Detalle de anillos · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de detalle de anillos en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-018",
+      "name": "Detalle de anillos · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de detalle de anillos en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-019",
+      "name": "Detalle de anillos · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de detalle de anillos en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-020",
+      "name": "Detalle de anillos · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de detalle de anillos en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-021",
+      "name": "Mesa de recepción · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de mesa de recepción en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-022",
+      "name": "Mesa de recepción · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de mesa de recepción en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-023",
+      "name": "Mesa de recepción · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de mesa de recepción en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-024",
+      "name": "Mesa de recepción · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de mesa de recepción en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-025",
+      "name": "Mesa de recepción · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de mesa de recepción en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-026",
+      "name": "Baile de celebración · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de baile de celebración en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-027",
+      "name": "Baile de celebración · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de baile de celebración en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-028",
+      "name": "Baile de celebración · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de baile de celebración en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-029",
+      "name": "Baile de celebración · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de baile de celebración en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-030",
+      "name": "Baile de celebración · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de baile de celebración en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-031",
+      "name": "Fotografía familiar · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de fotografía familiar en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    },
+    {
+      "id": "nxu-weddings-001-032",
+      "name": "Fotografía familiar · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de fotografía familiar en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-033",
+      "name": "Fotografía familiar · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de fotografía familiar en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-034",
+      "name": "Fotografía familiar · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de fotografía familiar en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-035",
+      "name": "Fotografía familiar · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de fotografía familiar en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-036",
+      "name": "Papelería de boda · documental emotivo",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de papelería de boda en estilo documental emotivo. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-weddings-001-037",
+      "name": "Papelería de boda · editorial elegante",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de papelería de boda en estilo editorial elegante. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para portafolio creativo."
+    },
+    {
+      "id": "nxu-weddings-001-038",
+      "name": "Papelería de boda · luz dorada",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de papelería de boda en estilo luz dorada. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para presentación de cliente."
+    },
+    {
+      "id": "nxu-weddings-001-039",
+      "name": "Papelería de boda · blanco y negro atemporal",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de papelería de boda en estilo blanco y negro atemporal. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para campaña comercial."
+    },
+    {
+      "id": "nxu-weddings-001-040",
+      "name": "Papelería de boda · detalle macro",
+      "cat": "Bodas y celebraciones",
+      "prompt": "Crea una fotografía de boda de papelería de boda en estilo detalle macro. Mantén la identidad de las personas de referencia, edades aparentes, rasgos faciales y vestuario indicado; no sustituyas rostros ni añadas invitados inexistentes. Cuida gestos naturales, anatomía de manos, iluminación coherente y ambiente respetuoso. La imagen debe sentirse auténtica, elegante y emocional, apta para catálogo profesional."
+    }
+  ]
+}

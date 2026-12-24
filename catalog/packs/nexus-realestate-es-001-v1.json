@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-realestate-es-001",
+  "name": "Nexus Real Estate Visualization Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-realestate-001-001",
+      "name": "Living de departamento · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de living de departamento con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-002",
+      "name": "Living de departamento · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de living de departamento con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-003",
+      "name": "Living de departamento · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de living de departamento con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-004",
+      "name": "Living de departamento · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de living de departamento con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-005",
+      "name": "Living de departamento · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de living de departamento con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-006",
+      "name": "Cocina residencial · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de cocina residencial con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-007",
+      "name": "Cocina residencial · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de cocina residencial con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-008",
+      "name": "Cocina residencial · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de cocina residencial con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-009",
+      "name": "Cocina residencial · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de cocina residencial con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-010",
+      "name": "Cocina residencial · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de cocina residencial con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-011",
+      "name": "Fachada contemporánea · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de fachada contemporánea con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-012",
+      "name": "Fachada contemporánea · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de fachada contemporánea con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-013",
+      "name": "Fachada contemporánea · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de fachada contemporánea con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-014",
+      "name": "Fachada contemporánea · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de fachada contemporánea con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-015",
+      "name": "Fachada contemporánea · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de fachada contemporánea con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-016",
+      "name": "Terraza urbana · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de terraza urbana con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-017",
+      "name": "Terraza urbana · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de terraza urbana con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-018",
+      "name": "Terraza urbana · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de terraza urbana con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-019",
+      "name": "Terraza urbana · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de terraza urbana con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-020",
+      "name": "Terraza urbana · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de terraza urbana con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-021",
+      "name": "Dormitorio principal · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de dormitorio principal con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-022",
+      "name": "Dormitorio principal · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de dormitorio principal con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-023",
+      "name": "Dormitorio principal · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de dormitorio principal con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-024",
+      "name": "Dormitorio principal · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de dormitorio principal con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-025",
+      "name": "Dormitorio principal · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de dormitorio principal con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-026",
+      "name": "Local comercial · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de local comercial con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-027",
+      "name": "Local comercial · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de local comercial con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-028",
+      "name": "Local comercial · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de local comercial con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-029",
+      "name": "Local comercial · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de local comercial con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-030",
+      "name": "Local comercial · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de local comercial con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-031",
+      "name": "Planta arquitectónica amoblada · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de planta arquitectónica amoblada con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    },
+    {
+      "id": "nxu-realestate-001-032",
+      "name": "Planta arquitectónica amoblada · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de planta arquitectónica amoblada con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-033",
+      "name": "Planta arquitectónica amoblada · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de planta arquitectónica amoblada con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-034",
+      "name": "Planta arquitectónica amoblada · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de planta arquitectónica amoblada con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-035",
+      "name": "Planta arquitectónica amoblada · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de planta arquitectónica amoblada con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-036",
+      "name": "Espacio de cowork · fotografía inmobiliaria natural",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de espacio de cowork con tratamiento fotografía inmobiliaria natural. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-realestate-001-037",
+      "name": "Espacio de cowork · visualización arquitectónica",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de espacio de cowork con tratamiento visualización arquitectónica. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para portafolio creativo."
+    },
+    {
+      "id": "nxu-realestate-001-038",
+      "name": "Espacio de cowork · estilo editorial cálido",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de espacio de cowork con tratamiento estilo editorial cálido. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para presentación de cliente."
+    },
+    {
+      "id": "nxu-realestate-001-039",
+      "name": "Espacio de cowork · luz de mañana",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de espacio de cowork con tratamiento luz de mañana. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para campaña comercial."
+    },
+    {
+      "id": "nxu-realestate-001-040",
+      "name": "Espacio de cowork · atardecer exterior",
+      "cat": "Inmobiliaria y visualización de propiedades",
+      "prompt": "Genera una visualización de espacio de cowork con tratamiento atardecer exterior. Respeta la distribución, escala, vanos y elementos constructivos proporcionados; no agregues habitaciones, ventanas ni vistas que contradigan la referencia. Mantén verticales corregidas, perspectiva creíble, materiales consistentes y luz natural equilibrada. Presenta el espacio ordenado pero habitable, sin ocultar defectos ni falsear características relevantes, para catálogo profesional."
+    }
+  ]
+}

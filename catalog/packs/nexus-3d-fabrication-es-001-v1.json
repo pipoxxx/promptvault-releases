@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-fabrication-es-001",
+  "name": "Nexus 3D Fabrication & Print Engineering",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-3d-fabrication-001-001",
+      "name": "Busto de una persona · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar busto de una persona mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-002",
+      "name": "Busto de una persona · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar busto de una persona mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-003",
+      "name": "Busto de una persona · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar busto de una persona mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-004",
+      "name": "Busto de una persona · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar busto de una persona mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-005",
+      "name": "Busto de una persona · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar busto de una persona mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-006",
+      "name": "Figura articulada · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar figura articulada mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-007",
+      "name": "Figura articulada · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar figura articulada mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-008",
+      "name": "Figura articulada · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar figura articulada mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-009",
+      "name": "Figura articulada · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar figura articulada mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-010",
+      "name": "Figura articulada · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar figura articulada mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-011",
+      "name": "Miniatura de arquitectura · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar miniatura de arquitectura mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-012",
+      "name": "Miniatura de arquitectura · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar miniatura de arquitectura mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-013",
+      "name": "Miniatura de arquitectura · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar miniatura de arquitectura mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-014",
+      "name": "Miniatura de arquitectura · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar miniatura de arquitectura mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-015",
+      "name": "Miniatura de arquitectura · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar miniatura de arquitectura mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-016",
+      "name": "Pieza funcional con encastres · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar pieza funcional con encastres mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-017",
+      "name": "Pieza funcional con encastres · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar pieza funcional con encastres mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-018",
+      "name": "Pieza funcional con encastres · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar pieza funcional con encastres mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-019",
+      "name": "Pieza funcional con encastres · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar pieza funcional con encastres mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-020",
+      "name": "Pieza funcional con encastres · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar pieza funcional con encastres mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-021",
+      "name": "Carcasa electrónica · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar carcasa electrónica mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-022",
+      "name": "Carcasa electrónica · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar carcasa electrónica mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-023",
+      "name": "Carcasa electrónica · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar carcasa electrónica mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-024",
+      "name": "Carcasa electrónica · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar carcasa electrónica mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-025",
+      "name": "Carcasa electrónica · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar carcasa electrónica mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-026",
+      "name": "Llavero multicolor · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar llavero multicolor mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-027",
+      "name": "Llavero multicolor · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar llavero multicolor mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-028",
+      "name": "Llavero multicolor · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar llavero multicolor mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-029",
+      "name": "Llavero multicolor · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar llavero multicolor mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-030",
+      "name": "Llavero multicolor · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar llavero multicolor mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-031",
+      "name": "Escultura orgánica · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar escultura orgánica mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-032",
+      "name": "Escultura orgánica · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar escultura orgánica mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-033",
+      "name": "Escultura orgánica · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar escultura orgánica mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-034",
+      "name": "Escultura orgánica · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar escultura orgánica mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-035",
+      "name": "Escultura orgánica · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar escultura orgánica mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-036",
+      "name": "Soporte mecánico · FDM con PLA/PLA+",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar soporte mecánico mediante FDM con PLA/PLA+. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-037",
+      "name": "Soporte mecánico · resina SLA",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar soporte mecánico mediante resina SLA. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-038",
+      "name": "Soporte mecánico · multicolor con AMS",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar soporte mecánico mediante multicolor con AMS. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-039",
+      "name": "Soporte mecánico · prototipo funcional",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar soporte mecánico mediante prototipo funcional. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    },
+    {
+      "id": "nxu-3d-fabrication-001-040",
+      "name": "Soporte mecánico · miniatura de alta resolución",
+      "cat": "Ingeniería de impresión 3D",
+      "prompt": "Desarrolla una propuesta técnica para fabricar soporte mecánico mediante miniatura de alta resolución. Define orientación de impresión, soportes, espesores mínimos, tolerancias de encaje, división en piezas y zonas críticas. Distingue claramente lo que puede inferirse de lo que requiere medidas o pruebas. No afirmes que una malla es imprimible ni que un STL/3MF está validado sin inspección; entrega recomendaciones verificables para preparar el modelo en CAD y el laminador."
+    }
+  ]
+}

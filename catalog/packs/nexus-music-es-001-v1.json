@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-music-es-001",
+  "name": "Nexus Music Artwork Studio",
+  "author": "PIPOX.LAB",
+  "source": "Nexus Mega Expansion 2027",
+  "license": "Uso personal y comercial sujeto a las políticas de la herramienta de IA utilizada.",
+  "prompts": [
+    {
+      "id": "nxu-music-001-001",
+      "name": "Portada de sencillo pop · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para portada de sencillo pop con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-002",
+      "name": "Portada de sencillo pop · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para portada de sencillo pop con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-003",
+      "name": "Portada de sencillo pop · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para portada de sencillo pop con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-004",
+      "name": "Portada de sencillo pop · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para portada de sencillo pop con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-005",
+      "name": "Portada de sencillo pop · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para portada de sencillo pop con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-006",
+      "name": "Arte de álbum instrumental · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte de álbum instrumental con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-007",
+      "name": "Arte de álbum instrumental · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte de álbum instrumental con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-008",
+      "name": "Arte de álbum instrumental · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte de álbum instrumental con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-009",
+      "name": "Arte de álbum instrumental · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte de álbum instrumental con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-010",
+      "name": "Arte de álbum instrumental · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte de álbum instrumental con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-011",
+      "name": "Visual de concierto · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visual de concierto con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-012",
+      "name": "Visual de concierto · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visual de concierto con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-013",
+      "name": "Visual de concierto · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visual de concierto con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-014",
+      "name": "Visual de concierto · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visual de concierto con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-015",
+      "name": "Visual de concierto · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visual de concierto con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-016",
+      "name": "Póster de gira · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para póster de gira con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-017",
+      "name": "Póster de gira · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para póster de gira con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-018",
+      "name": "Póster de gira · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para póster de gira con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-019",
+      "name": "Póster de gira · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para póster de gira con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-020",
+      "name": "Póster de gira · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para póster de gira con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-021",
+      "name": "Retrato promocional de artista · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para retrato promocional de artista con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-022",
+      "name": "Retrato promocional de artista · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para retrato promocional de artista con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-023",
+      "name": "Retrato promocional de artista · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para retrato promocional de artista con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-024",
+      "name": "Retrato promocional de artista · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para retrato promocional de artista con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-025",
+      "name": "Retrato promocional de artista · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para retrato promocional de artista con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-026",
+      "name": "Carátula electrónica · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para carátula electrónica con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-027",
+      "name": "Carátula electrónica · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para carátula electrónica con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-028",
+      "name": "Carátula electrónica · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para carátula electrónica con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-029",
+      "name": "Carátula electrónica · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para carátula electrónica con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-030",
+      "name": "Carátula electrónica · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para carátula electrónica con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-031",
+      "name": "Arte para podcast musical · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte para podcast musical con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    },
+    {
+      "id": "nxu-music-001-032",
+      "name": "Arte para podcast musical · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte para podcast musical con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-033",
+      "name": "Arte para podcast musical · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte para podcast musical con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-034",
+      "name": "Arte para podcast musical · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte para podcast musical con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-035",
+      "name": "Arte para podcast musical · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para arte para podcast musical con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-036",
+      "name": "Visualizador de música · minimalista conceptual",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visualizador de música con dirección de arte minimalista conceptual. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para publicación para redes sociales."
+    },
+    {
+      "id": "nxu-music-001-037",
+      "name": "Visualizador de música · surrealismo cinematográfico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visualizador de música con dirección de arte surrealismo cinematográfico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para portafolio creativo."
+    },
+    {
+      "id": "nxu-music-001-038",
+      "name": "Visualizador de música · retro analógico",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visualizador de música con dirección de arte retro analógico. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para presentación de cliente."
+    },
+    {
+      "id": "nxu-music-001-039",
+      "name": "Visualizador de música · neón contemporáneo",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visualizador de música con dirección de arte neón contemporáneo. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para campaña comercial."
+    },
+    {
+      "id": "nxu-music-001-040",
+      "name": "Visualizador de música · fotografía editorial",
+      "cat": "Música y arte discográfico",
+      "prompt": "Diseña una pieza visual musical para visualizador de música con dirección de arte fotografía editorial. Comunica el género y la emoción mediante color, luz, composición y símbolos originales. Si se solicita texto, deja espacio legible y utiliza únicamente el título y artista proporcionados; no inventes logotipos ni imites portadas existentes. Mantén jerarquía visual clara y acabado profesional para catálogo profesional."
+    }
+  ]
+}
