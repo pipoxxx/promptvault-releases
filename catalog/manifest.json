@@ -792,6 +792,86 @@
       "count": 12,
       "size": 6110,
       "sha256": "d8d3ab27420f67482664bd5d281e599d6afb777fbfaaf49b9894187adbaa5c48"
+    },
+    {
+      "id": "nexus-gastronomy-es-001",
+      "name": "Nexus Food & Gastronomy Studio",
+      "version": 1,
+      "count": 40,
+      "size": 28260,
+      "sha256": "0adaeea039eac611cdf1448a892c72d94d5c8c9e85b9ca0540af07a5ba0c8785"
+    },
+    {
+      "id": "nexus-weddings-es-001",
+      "name": "Nexus Wedding & Celebration Studio",
+      "version": 1,
+      "count": 40,
+      "size": 24054,
+      "sha256": "64bd50141f769c84ca275a4360b7dda941bbf384ae2f70f64d77ebbb57070da4"
+    },
+    {
+      "id": "nexus-music-es-001",
+      "name": "Nexus Music Artwork Studio",
+      "version": 1,
+      "count": 40,
+      "size": 24877,
+      "sha256": "0be8993f38deb1b02d39f258f0b9d07fc2c375ec1992b7556266535fa36c4c29"
+    },
+    {
+      "id": "nexus-tattoo-es-001",
+      "name": "Nexus Tattoo & Body Art Studio",
+      "version": 1,
+      "count": 40,
+      "size": 26800,
+      "sha256": "0b112b3ba1c73a3b4cc0693b5280235e99bb5ac1ebfce88c01ad35549da95a8a"
+    },
+    {
+      "id": "nexus-jewelry-es-001",
+      "name": "Nexus Jewelry & Luxury Objects Studio",
+      "version": 1,
+      "count": 40,
+      "size": 23900,
+      "sha256": "2bb58ecdabce1f655337cc9c71d760b814aed5157c54d391ef6623e4cbe08e30"
+    },
+    {
+      "id": "nexus-realestate-es-001",
+      "name": "Nexus Real Estate Visualization Studio",
+      "version": 1,
+      "count": 40,
+      "size": 27700,
+      "sha256": "a73a0d33ae6e78c2fb53f294f46012157f9a89711984da8ca3dfdbc831336408"
+    },
+    {
+      "id": "nexus-underwater-es-001",
+      "name": "Nexus Underwater & Ocean Imaging Studio",
+      "version": 1,
+      "count": 40,
+      "size": 25301,
+      "sha256": "4733da4823789ea27ee21b77565bf20c8adfc7a8ac8491b28f16c3e1b009bc06"
+    },
+    {
+      "id": "nexus-packaging-es-001",
+      "name": "Nexus Packaging & Product Identity Studio",
+      "version": 1,
+      "count": 40,
+      "size": 24734,
+      "sha256": "d24fc9e2f6426169f67ce663c9d3ac4fafc84ead3ad50ef8608208e753981d1c"
+    },
+    {
+      "id": "nexus-3d-fabrication-es-001",
+      "name": "Nexus 3D Fabrication & Print Engineering",
+      "version": 1,
+      "count": 40,
+      "size": 26718,
+      "sha256": "e58fae7c86bc39d928d805bb3a6a721eb9534a5f1c1ad28af871d46c26122829"
+    },
+    {
+      "id": "nexus-pet-composition-es-001",
+      "name": "Nexus Pets Identity & Multi-Photo Composition",
+      "version": 1,
+      "count": 40,
+      "size": 34180,
+      "sha256": "891efe4142dbc0dc6c4632fada6bb1754df09d35001a32e6428c0127ab5c48be"
     }
   ]
 }
