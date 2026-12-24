@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-scifi-future-tech-es-001",
+  "name": "Nexus Sci-Fi & Future Technology · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "scififuturetech001",
+      "name": "Metrópolis cyberpunk bajo lluvia neón",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza metrópolis cyberpunk bajo lluvia neón como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech002",
+      "name": "Estación orbital sobre planeta oceánico",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza estación orbital sobre planeta oceánico como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech003",
+      "name": "Colonia humana en luna helada",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza colonia humana en luna helada como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech004",
+      "name": "Ciudad vertical dentro de un asteroide",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza ciudad vertical dentro de un asteroide como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech005",
+      "name": "Laboratorio de inteligencia artificial avanzada",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza laboratorio de inteligencia artificial avanzada como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech006",
+      "name": "Archivo digital holográfico",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza archivo digital holográfico como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech007",
+      "name": "Mercado tecnológico en megaciudad",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza mercado tecnológico en megaciudad como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech008",
+      "name": "Puerto espacial al amanecer",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza puerto espacial al amanecer como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech009",
+      "name": "Invernadero automatizado en Marte",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza invernadero automatizado en Marte como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech010",
+      "name": "Observatorio en el borde de un agujero negro",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza observatorio en el borde de un agujero negro como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech011",
+      "name": "Androide de asistencia con diseño amable",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza androide de asistencia con diseño amable como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech012",
+      "name": "Robot explorador de terreno volcánico",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza robot explorador de terreno volcánico como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech013",
+      "name": "Autómata mecánico de estética retro",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza autómata mecánico de estética retro como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech014",
+      "name": "Dron de rescate futurista",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza dron de rescate futurista como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech015",
+      "name": "Robot médico en entorno clínico ficticio",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza robot médico en entorno clínico ficticio como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech016",
+      "name": "Exoesqueleto industrial conceptual",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza exoesqueleto industrial conceptual como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech017",
+      "name": "Humano sintético con piel translúcida",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza humano sintético con piel translúcida como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech018",
+      "name": "Robot doméstico modular",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza robot doméstico modular como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech019",
+      "name": "Androide músico en escenario",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza androide músico en escenario como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech020",
+      "name": "Máquina autónoma para exploración submarina",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza máquina autónoma para exploración submarina como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech021",
+      "name": "Interfaz holográfica de navegación espacial",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza interfaz holográfica de navegación espacial como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech022",
+      "name": "Panel de control de nave con jerarquía clara",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza panel de control de nave con jerarquía clara como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech023",
+      "name": "Visualización de red neuronal abstracta",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza visualización de red neuronal abstracta como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech024",
+      "name": "Centro de datos submarino futurista",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza centro de datos submarino futurista como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech025",
+      "name": "Dispositivo wearable de salud conceptual",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza dispositivo wearable de salud conceptual como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech026",
+      "name": "Vehículo eléctrico autónomo de ciencia ficción",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza vehículo eléctrico autónomo de ciencia ficción como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech027",
+      "name": "Tren magnético entre rascacielos",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza tren magnético entre rascacielos como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech028",
+      "name": "Prótesis robótica de diseño especulativo",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza prótesis robótica de diseño especulativo como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech029",
+      "name": "Casco de realidad mixta futurista",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza casco de realidad mixta futurista como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech030",
+      "name": "Terminal portátil para exploradores espaciales",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza terminal portátil para exploradores espaciales como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech031",
+      "name": "Criatura biomecánica en planeta remoto",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza criatura biomecánica en planeta remoto como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech032",
+      "name": "Bosque alienígena con flora luminosa",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza bosque alienígena con flora luminosa como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech033",
+      "name": "Océano extraterrestre bajo dos lunas",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza océano extraterrestre bajo dos lunas como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech034",
+      "name": "Desierto de cristal en mundo lejano",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza desierto de cristal en mundo lejano como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech035",
+      "name": "Ruinas de civilización no humana",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza ruinas de civilización no humana como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech036",
+      "name": "Tormenta electromagnética sobre ciudad",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza tormenta electromagnética sobre ciudad como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech037",
+      "name": "Portal cuántico en instalación científica",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza portal cuántico en instalación científica como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech038",
+      "name": "Ascensor orbital visto desde el espacio",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza ascensor orbital visto desde el espacio como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech039",
+      "name": "Biblioteca de recuerdos digitales",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza biblioteca de recuerdos digitales como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    },
+    {
+      "id": "scififuturetech040",
+      "name": "Panorama de civilización futurista sostenible",
+      "cat": "Ciencia ficción y tecnología",
+      "prompt": "Visualiza panorama de civilización futurista sostenible como una propuesta de ciencia ficción original. Define función aparente, escala, materiales, fuentes de energía visuales y relación con el entorno. Usa iluminación atmosférica y diseño coherente; evita interfaces con texto ilegible y componentes sin propósito."
+    }
+  ]
+}

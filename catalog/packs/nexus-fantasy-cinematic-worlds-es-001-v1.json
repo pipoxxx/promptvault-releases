@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-fantasy-cinematic-worlds-es-001",
+  "name": "Nexus Fantasy & Cinematic Worlds · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "fantasycinematicworlds001",
+      "name": "Ciudadela flotante entre nubes tormentosas",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de ciudadela flotante entre nubes tormentosas. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds002",
+      "name": "Bosque bioluminiscente con sendero antiguo",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de bosque bioluminiscente con sendero antiguo. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds003",
+      "name": "Reino submarino bajo una bóveda de cristal",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de reino submarino bajo una bóveda de cristal. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds004",
+      "name": "Biblioteca arcana excavada en una montaña",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de biblioteca arcana excavada en una montaña. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds005",
+      "name": "Castillo sobre un acantilado volcánico",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de castillo sobre un acantilado volcánico. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds006",
+      "name": "Mercado fantástico en una ciudad desértica",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de mercado fantástico en una ciudad desértica. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds007",
+      "name": "Templo lunar rodeado de agua quieta",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de templo lunar rodeado de agua quieta. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds008",
+      "name": "Aldea construida sobre árboles colosales",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de aldea construida sobre árboles colosales. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds009",
+      "name": "Puente de piedra entre dos reinos suspendidos",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de puente de piedra entre dos reinos suspendidos. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds010",
+      "name": "Observatorio astral en una isla flotante",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de observatorio astral en una isla flotante. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds011",
+      "name": "Guerrera nómada con armadura ceremonial",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de guerrera nómada con armadura ceremonial. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds012",
+      "name": "Mago cartógrafo con mapas vivientes",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de mago cartógrafo con mapas vivientes. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds013",
+      "name": "Exploradora de ruinas con equipo artesanal",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de exploradora de ruinas con equipo artesanal. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds014",
+      "name": "Guardián de un portal de obsidiana",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de guardián de un portal de obsidiana. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds015",
+      "name": "Reina de hielo con vestuario escultórico",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de reina de hielo con vestuario escultórico. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds016",
+      "name": "Caballero errante bajo lluvia cinematográfica",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de caballero errante bajo lluvia cinematográfica. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds017",
+      "name": "Mensajero alado sobre una metrópolis antigua",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de mensajero alado sobre una metrópolis antigua. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds018",
+      "name": "Alquimista en un taller lleno de frascos",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de alquimista en un taller lleno de frascos. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds019",
+      "name": "Arquera del bosque con capa texturizada",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de arquera del bosque con capa texturizada. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds020",
+      "name": "Piloto de criatura voladora fantástica",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de piloto de criatura voladora fantástica. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds021",
+      "name": "Dragón de cristal translúcido",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de dragón de cristal translúcido. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds022",
+      "name": "Zorro espiritual con colas luminosas",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de zorro espiritual con colas luminosas. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds023",
+      "name": "Ciervo gigantesco con astas vegetales",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de ciervo gigantesco con astas vegetales. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds024",
+      "name": "Ave fénix emergiendo de cenizas",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de ave fénix emergiendo de cenizas. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds025",
+      "name": "Serpiente marina entre arrecifes",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de serpiente marina entre arrecifes. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds026",
+      "name": "Gólem de roca cubierto de musgo",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de gólem de roca cubierto de musgo. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds027",
+      "name": "Criatura diminuta que habita hongos",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de criatura diminuta que habita hongos. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds028",
+      "name": "Felino astral con pelaje estrellado",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de felino astral con pelaje estrellado. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds029",
+      "name": "Tortuga-isla con ecosistema propio",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de tortuga-isla con ecosistema propio. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds030",
+      "name": "Mariposas de energía alrededor de un árbol",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de mariposas de energía alrededor de un árbol. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds031",
+      "name": "Batalla épica vista desde una colina distante",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de batalla épica vista desde una colina distante. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds032",
+      "name": "Procesión de antorchas en una fortaleza",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de procesión de antorchas en una fortaleza. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds033",
+      "name": "Portal dimensional abierto en un desierto",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de portal dimensional abierto en un desierto. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds034",
+      "name": "Tormenta mágica sobre un campo de batalla",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de tormenta mágica sobre un campo de batalla. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds035",
+      "name": "Viaje en barco por un río de estrellas",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de viaje en barco por un río de estrellas. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds036",
+      "name": "Ruinas antiguas bajo una aurora",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de ruinas antiguas bajo una aurora. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds037",
+      "name": "Festival de máscaras en una capital fantástica",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de festival de máscaras en una capital fantástica. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds038",
+      "name": "Ascenso por una escalera monumental imposible",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de ascenso por una escalera monumental imposible. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds039",
+      "name": "Encuentro entre dos mundos en una estación",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de encuentro entre dos mundos en una estación. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    },
+    {
+      "id": "fantasycinematicworlds040",
+      "name": "Plano panorámico de un reino al amanecer",
+      "cat": "Fantasía y mundos cinematográficos",
+      "prompt": "Crea una imagen cinematográfica de plano panorámico de un reino al amanecer. Construye una escala legible, perspectiva consistente, atmósfera por capas, materiales diferenciados y una fuente de luz dominante. Añade detalles narrativos secundarios sin saturar el encuadre y mantén coherencia visual de mundo."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-branding-business-es-001",
+  "name": "Nexus Branding & Business Studio · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "brandingbusiness001",
+      "name": "Logotipo geométrico para marca tecnológica",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para logotipo geométrico para marca tecnológica. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness002",
+      "name": "Identidad visual para cafetería de especialidad",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para identidad visual para cafetería de especialidad. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness003",
+      "name": "Marca premium de cosmética natural",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para marca premium de cosmética natural. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness004",
+      "name": "Logotipo tipográfico para estudio creativo",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para logotipo tipográfico para estudio creativo. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness005",
+      "name": "Identidad para tienda de ropa urbana",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para identidad para tienda de ropa urbana. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness006",
+      "name": "Marca artesanal de productos gourmet",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para marca artesanal de productos gourmet. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness007",
+      "name": "Sistema visual para clínica profesional",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para sistema visual para clínica profesional. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness008",
+      "name": "Branding para empresa de energía limpia",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para branding para empresa de energía limpia. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness009",
+      "name": "Identidad para marca de mascotas",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para identidad para marca de mascotas. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness010",
+      "name": "Logotipo minimalista para arquitectura",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para logotipo minimalista para arquitectura. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness011",
+      "name": "Paleta cromática y tipografía de marca",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para paleta cromática y tipografía de marca. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness012",
+      "name": "Sistema de retícula para identidad corporativa",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para sistema de retícula para identidad corporativa. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness013",
+      "name": "Sistema de pictogramas propietario para marca",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para sistema de pictogramas propietario para marca. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness014",
+      "name": "Patrón gráfico derivado del logotipo",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para patrón gráfico derivado del logotipo. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness015",
+      "name": "Manual de marca de una página",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para manual de marca de una página. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness016",
+      "name": "Guía de tono visual para redes",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para guía de tono visual para redes. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness017",
+      "name": "Papelería corporativa coordinada",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para papelería corporativa coordinada. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness018",
+      "name": "Firma de correo con identidad visual",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para firma de correo con identidad visual. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness019",
+      "name": "Dossier de servicios empresariales",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para dossier de servicios empresariales. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness020",
+      "name": "Plantilla de propuesta comercial",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para plantilla de propuesta comercial. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness021",
+      "name": "Mockup de packaging para producto premium",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para mockup de packaging para producto premium. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness022",
+      "name": "Etiqueta para botella artesanal",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para etiqueta para botella artesanal. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness023",
+      "name": "Caja de envío con gráfica de marca",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para caja de envío con gráfica de marca. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness024",
+      "name": "Bolsa comercial reutilizable",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para bolsa comercial reutilizable. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness025",
+      "name": "Uniforme corporativo con marca discreta",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para uniforme corporativo con marca discreta. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness026",
+      "name": "Señalética interior para local comercial",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para señalética interior para local comercial. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness027",
+      "name": "Fachada de tienda con identidad aplicada",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para fachada de tienda con identidad aplicada. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness028",
+      "name": "Vehículo de reparto con gráfica corporativa",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para vehículo de reparto con gráfica corporativa. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness029",
+      "name": "Stand ferial modular de marca",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para stand ferial modular de marca. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness030",
+      "name": "Merchandising de marca para evento",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para merchandising de marca para evento. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness031",
+      "name": "Portada de presentación corporativa",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para portada de presentación corporativa. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness032",
+      "name": "Diapositiva de propuesta de valor",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para diapositiva de propuesta de valor. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness033",
+      "name": "Presentación de identidad visual a cliente",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para presentación de identidad visual a cliente. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness034",
+      "name": "Pitch deck para emprendimiento",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para pitch deck para emprendimiento. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness035",
+      "name": "Informe anual con diseño editorial",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para informe anual con diseño editorial. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness036",
+      "name": "Plantilla de catálogo de servicios",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para plantilla de catálogo de servicios. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness037",
+      "name": "Infografía de proceso empresarial",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para infografía de proceso empresarial. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness038",
+      "name": "Presentación de estrategia de marca",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para presentación de estrategia de marca. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness039",
+      "name": "Mockup de campaña de lanzamiento",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para mockup de campaña de lanzamiento. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    },
+    {
+      "id": "brandingbusiness040",
+      "name": "Sistema visual integral para empresa emergente",
+      "cat": "Branding y creatividad empresarial",
+      "prompt": "Desarrolla una propuesta de identidad para sistema visual integral para empresa emergente. Define concepto de marca, jerarquía, geometría, paleta cromática, tipografía sugerida y aplicaciones coherentes. Prioriza legibilidad, originalidad y escalabilidad; evita copiar marcas existentes y no generes texto de marca ilegible."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-anime-art-styles-es-001",
+  "name": "Nexus Anime & Artistic Styles · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "animeartstyles001",
+      "name": "Personaje anime con diseño de vestuario original",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra personaje anime con diseño de vestuario original con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles002",
+      "name": "Retrato manga con tinta expresiva",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra retrato manga con tinta expresiva con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles003",
+      "name": "Escena escolar anime en hora dorada",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra escena escolar anime en hora dorada con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles004",
+      "name": "Protagonista shonen en pose dinámica",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra protagonista shonen en pose dinámica con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles005",
+      "name": "Heroína shojo en jardín florido",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra heroína shojo en jardín florido con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles006",
+      "name": "Personaje seinen en ciudad lluviosa",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra personaje seinen en ciudad lluviosa con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles007",
+      "name": "Dupla de rivales en composición simétrica",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra dupla de rivales en composición simétrica con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles008",
+      "name": "Mascota fantástica estilo anime",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra mascota fantástica estilo anime con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles009",
+      "name": "Retrato anime con iluminación cinematográfica",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra retrato anime con iluminación cinematográfica con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles010",
+      "name": "Grupo de aventureros con siluetas diferenciadas",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra grupo de aventureros con siluetas diferenciadas con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles011",
+      "name": "Viñeta manga de acción con líneas cinéticas",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra viñeta manga de acción con líneas cinéticas con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles012",
+      "name": "Página manga de conversación íntima",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra página manga de conversación íntima con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles013",
+      "name": "Portada de manga de aventura",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra portada de manga de aventura con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles014",
+      "name": "Secuencia de tres viñetas con continuidad",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra secuencia de tres viñetas con continuidad con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles015",
+      "name": "Onomatopeya integrada en composición",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra onomatopeya integrada en composición con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles016",
+      "name": "Cómic europeo de línea limpia",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra cómic europeo de línea limpia con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles017",
+      "name": "Superhéroe original en portada de cómic",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra superhéroe original en portada de cómic con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles018",
+      "name": "Novela gráfica con paleta limitada",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra novela gráfica con paleta limitada con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles019",
+      "name": "Escena noir ilustrada en tinta",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra escena noir ilustrada en tinta con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles020",
+      "name": "Storyboard ilustrado de persecución",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra storyboard ilustrado de persecución con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles021",
+      "name": "Escultura clay art de personaje",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra escultura clay art de personaje con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles022",
+      "name": "Miniatura de arcilla polimérica",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra miniatura de arcilla polimérica con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles023",
+      "name": "Paisaje en acuarela húmeda",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra paisaje en acuarela húmeda con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles024",
+      "name": "Retrato en acuarela con bordes orgánicos",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra retrato en acuarela con bordes orgánicos con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles025",
+      "name": "Ilustración gouache de mercado antiguo",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra ilustración gouache de mercado antiguo con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles026",
+      "name": "Pintura digital de fantasía luminosa",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra pintura digital de fantasía luminosa con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles027",
+      "name": "Óleo digital con pincelada visible",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra óleo digital con pincelada visible con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles028",
+      "name": "Grabado botánico de estilo clásico",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra grabado botánico de estilo clásico con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles029",
+      "name": "Collage analógico de formas y papel",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra collage analógico de formas y papel con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles030",
+      "name": "Ilustración infantil con lápiz de color",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra ilustración infantil con lápiz de color con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles031",
+      "name": "Arte abstracto geométrico editorial",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra arte abstracto geométrico editorial con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles032",
+      "name": "Surrealismo con objetos cotidianos",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra surrealismo con objetos cotidianos con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles033",
+      "name": "Estudio de color inspirado en vitral",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra estudio de color inspirado en vitral con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles034",
+      "name": "Ilustración art nouveau ornamental",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra ilustración art nouveau ornamental con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles035",
+      "name": "Cartel retrofuturista serigrafiado",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra cartel retrofuturista serigrafiado con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles036",
+      "name": "Boceto conceptual con grafito",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra boceto conceptual con grafito con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles037",
+      "name": "Paisaje impresionista de costa",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra paisaje impresionista de costa con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles038",
+      "name": "Naturaleza muerta en estilo cubista",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra naturaleza muerta en estilo cubista con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles039",
+      "name": "Ilustración isométrica de mundo diminuto",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra ilustración isométrica de mundo diminuto con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    },
+    {
+      "id": "animeartstyles040",
+      "name": "Portada artística con tipografía integrada",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Ilustra portada artística con tipografía integrada con lenguaje visual consistente y acabado artístico deliberado. Define silueta, gesto, paleta, ritmo de líneas y tratamiento de luz adecuados al estilo. Mantén anatomía y perspectiva coherentes, controla el nivel de detalle y evita mezclar estilos incompatibles."
+    }
+  ]
+}

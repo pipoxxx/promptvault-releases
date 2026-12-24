@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-social-media-studio-es-001",
+  "name": "Nexus Social Media Studio · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "socialmediastudio001",
+      "name": "Carrusel educativo de cinco láminas",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre carrusel educativo de cinco láminas. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio002",
+      "name": "Post de lanzamiento de producto",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre post de lanzamiento de producto. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio003",
+      "name": "Historia interactiva de encuesta",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre historia interactiva de encuesta. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio004",
+      "name": "Portada de reel con titular breve",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre portada de reel con titular breve. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio005",
+      "name": "Miniatura de video con foco en rostro",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre miniatura de video con foco en rostro. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio006",
+      "name": "Plantilla de testimonio de cliente",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre plantilla de testimonio de cliente. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio007",
+      "name": "Publicación de antes y después",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre publicación de antes y después. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio008",
+      "name": "Carrusel de consejos prácticos",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre carrusel de consejos prácticos. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio009",
+      "name": "Post de preguntas frecuentes",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre post de preguntas frecuentes. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio010",
+      "name": "Historia de cuenta regresiva",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre historia de cuenta regresiva. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio011",
+      "name": "Portada destacada para servicios",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre portada destacada para servicios. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio012",
+      "name": "Sistema visual de iconos para highlights",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre sistema visual de iconos para highlights. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio013",
+      "name": "Feed de marca con nueve publicaciones",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre feed de marca con nueve publicaciones. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio014",
+      "name": "Plantilla de frase para comunidad",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre plantilla de frase para comunidad. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio015",
+      "name": "Anuncio vertical de promoción",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre anuncio vertical de promoción. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio016",
+      "name": "Story de menú diario",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre story de menú diario. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio017",
+      "name": "Post de agenda y disponibilidad",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre post de agenda y disponibilidad. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio018",
+      "name": "Carrusel de presentación de equipo",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre carrusel de presentación de equipo. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio019",
+      "name": "Publicación de caso de éxito",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre publicación de caso de éxito. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio020",
+      "name": "Portada de tutorial paso a paso",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre portada de tutorial paso a paso. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio021",
+      "name": "Creatividad TikTok para reto de marca",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre creatividad TikTok para reto de marca. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio022",
+      "name": "Portada de serie de videos cortos",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre portada de serie de videos cortos. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio023",
+      "name": "Composición para anuncio vertical",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre composición para anuncio vertical. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio024",
+      "name": "Marco gráfico para entrevista",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre marco gráfico para entrevista. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio025",
+      "name": "Plantilla de subtítulos visuales",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre plantilla de subtítulos visuales. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio026",
+      "name": "Escena de creador mostrando producto",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre escena de creador mostrando producto. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio027",
+      "name": "Portada de live de preguntas",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre portada de live de preguntas. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio028",
+      "name": "Miniatura para tutorial de tecnología",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre miniatura para tutorial de tecnología. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio029",
+      "name": "Anuncio de evento en formato story",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre anuncio de evento en formato story. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio030",
+      "name": "Secuencia visual para lanzamiento",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre secuencia visual para lanzamiento. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio031",
+      "name": "Publicación de Facebook para negocio local",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre publicación de Facebook para negocio local. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio032",
+      "name": "Banner de portada para página empresarial",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre banner de portada para página empresarial. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio033",
+      "name": "Post comunitario de evento local",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre post comunitario de evento local. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio034",
+      "name": "Gráfico de horarios y ubicación",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre gráfico de horarios y ubicación. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio035",
+      "name": "Anuncio de catálogo para Facebook",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre anuncio de catálogo para Facebook. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio036",
+      "name": "Carrusel de productos destacados",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre carrusel de productos destacados. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio037",
+      "name": "Creatividad de campaña de temporada",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre creatividad de campaña de temporada. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio038",
+      "name": "Publicación de convocatoria y registro",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre publicación de convocatoria y registro. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio039",
+      "name": "Plantilla de reseña destacada",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre plantilla de reseña destacada. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    },
+    {
+      "id": "socialmediastudio040",
+      "name": "Kit visual coherente para campaña multiplataforma",
+      "cat": "Redes sociales",
+      "prompt": "Crea una pieza visual para redes sociales sobre kit visual coherente para campaña multiplataforma. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado."
+    }
+  ]
+}

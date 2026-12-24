@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-architecture-design-es-001",
+  "name": "Nexus Architecture & Design Studio · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "architecturedesign001",
+      "name": "Casa patio de hormigón y madera",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de casa patio de hormigón y madera. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign002",
+      "name": "Vivienda compacta en terreno estrecho",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de vivienda compacta en terreno estrecho. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign003",
+      "name": "Cabaña contemporánea en bosque lluvioso",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de cabaña contemporánea en bosque lluvioso. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign004",
+      "name": "Casa costera con ventilación cruzada",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de casa costera con ventilación cruzada. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign005",
+      "name": "Refugio de montaña de bajo impacto",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de refugio de montaña de bajo impacto. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign006",
+      "name": "Vivienda rural con galerías sombreadas",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de vivienda rural con galerías sombreadas. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign007",
+      "name": "Casa mediterránea con patio interior",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de casa mediterránea con patio interior. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign008",
+      "name": "Edificio residencial de fachada porosa",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de edificio residencial de fachada porosa. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign009",
+      "name": "Biblioteca pública de luz cenital",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de biblioteca pública de luz cenital. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign010",
+      "name": "Centro cultural integrado al paisaje",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de centro cultural integrado al paisaje. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign011",
+      "name": "Sala de estar japandi cálida",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de sala de estar japandi cálida. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign012",
+      "name": "Cocina minimalista con isla central",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de cocina minimalista con isla central. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign013",
+      "name": "Dormitorio sereno con textiles naturales",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de dormitorio sereno con textiles naturales. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign014",
+      "name": "Baño tipo spa con piedra clara",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de baño tipo spa con piedra clara. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign015",
+      "name": "Home office compacto y ergonómico",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de home office compacto y ergonómico. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign016",
+      "name": "Comedor contemporáneo con lámpara escultórica",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de comedor contemporáneo con lámpara escultórica. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign017",
+      "name": "Local comercial de cosmética premium",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de local comercial de cosmética premium. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign018",
+      "name": "Cafetería pequeña con identidad material",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de cafetería pequeña con identidad material. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign019",
+      "name": "Recepción corporativa biofílica",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de recepción corporativa biofílica. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign020",
+      "name": "Hotel boutique con patio interior",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de hotel boutique con patio interior. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign021",
+      "name": "Paisajismo de jardín seco",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de paisajismo de jardín seco. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign022",
+      "name": "Patio urbano con vegetación nativa",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de patio urbano con vegetación nativa. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign023",
+      "name": "Terraza pequeña multifuncional",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de terraza pequeña multifuncional. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign024",
+      "name": "Parque lineal junto a canal",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de parque lineal junto a canal. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign025",
+      "name": "Jardín de lluvia para manejo hídrico",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de jardín de lluvia para manejo hídrico. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign026",
+      "name": "Plaza pública inclusiva",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de plaza pública inclusiva. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign027",
+      "name": "Sendero interpretativo en bosque",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de sendero interpretativo en bosque. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign028",
+      "name": "Azotea verde para edificio urbano",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de azotea verde para edificio urbano. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign029",
+      "name": "Jardín mediterráneo de bajo consumo",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de jardín mediterráneo de bajo consumo. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign030",
+      "name": "Acceso residencial con iluminación paisajística",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de acceso residencial con iluminación paisajística. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign031",
+      "name": "Visualización 3D de fachada al atardecer",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de visualización 3D de fachada al atardecer. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign032",
+      "name": "Axonometría explotada de vivienda",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de axonometría explotada de vivienda. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign033",
+      "name": "Sección perspectivada de espacio público",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de sección perspectivada de espacio público. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign034",
+      "name": "Maqueta arquitectónica blanca",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de maqueta arquitectónica blanca. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign035",
+      "name": "Render interior con luz natural física",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de render interior con luz natural física. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign036",
+      "name": "Detalle constructivo conceptual de fachada",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de detalle constructivo conceptual de fachada. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign037",
+      "name": "Estudio volumétrico de edificio cultural",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de estudio volumétrico de edificio cultural. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign038",
+      "name": "Material board de arquitectura sostenible",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de material board de arquitectura sostenible. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign039",
+      "name": "Diagrama de asoleamiento conceptual",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de diagrama de asoleamiento conceptual. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    },
+    {
+      "id": "architecturedesign040",
+      "name": "Presentación arquitectónica con plantas y renders",
+      "cat": "Arquitectura y diseño",
+      "prompt": "Desarrolla una visualización conceptual de presentación arquitectónica con plantas y renders. Prioriza escala humana, circulación y proporciones espaciales creíbles, materiales identificables, iluminación natural o artificial coherente y encuadre arquitectónico ordenado. Diferencia claramente la intención conceptual de cualquier documentación técnica validada."
+    }
+  ]
+}

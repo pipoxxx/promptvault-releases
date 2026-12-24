@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-professional-photography-es-001",
+  "name": "Nexus Professional Photography Studio · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "professionalphotography001",
+      "name": "Retrato editorial con luz Rembrandt",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato editorial con luz Rembrandt. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography002",
+      "name": "Retrato corporativo contemporáneo",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato corporativo contemporáneo. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography003",
+      "name": "Retrato de belleza con piel natural",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato de belleza con piel natural. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography004",
+      "name": "Editorial de moda monocromática",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de editorial de moda monocromática. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography005",
+      "name": "Editorial de moda en arquitectura brutalista",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de editorial de moda en arquitectura brutalista. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography006",
+      "name": "Fotografía de alta costura en estudio",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía de alta costura en estudio. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography007",
+      "name": "Retrato ambiental de artista",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato ambiental de artista. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography008",
+      "name": "Retrato masculino con luz lateral suave",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato masculino con luz lateral suave. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography009",
+      "name": "Retrato femenino con contraluz",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato femenino con contraluz. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography010",
+      "name": "Fotografía de manos para campaña de joyería",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía de manos para campaña de joyería. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography011",
+      "name": "Bodegón de cosmética premium",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de bodegón de cosmética premium. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography012",
+      "name": "Fotografía de perfume con reflejos controlados",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía de perfume con reflejos controlados. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography013",
+      "name": "Reloj de lujo sobre superficie mineral",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de reloj de lujo sobre superficie mineral. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography014",
+      "name": "Joyería macro con destellos precisos",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de joyería macro con destellos precisos. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography015",
+      "name": "Calzado deportivo en suspensión",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de calzado deportivo en suspensión. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography016",
+      "name": "Bolso de diseñador con textura visible",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de bolso de diseñador con textura visible. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography017",
+      "name": "Prenda textil mostrando trama y caída",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de prenda textil mostrando trama y caída. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography018",
+      "name": "Gafas de sol con reflejos limpios",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de gafas de sol con reflejos limpios. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography019",
+      "name": "Botella de vidrio con iluminación de contorno",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de botella de vidrio con iluminación de contorno. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography020",
+      "name": "Packaging minimalista sobre fondo continuo",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de packaging minimalista sobre fondo continuo. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography021",
+      "name": "Iluminación clamshell para beauty",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de iluminación clamshell para beauty. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography022",
+      "name": "Esquema de tres luces para retrato",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de esquema de tres luces para retrato. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography023",
+      "name": "Luz dura de mediodía recreada en estudio",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de luz dura de mediodía recreada en estudio. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography024",
+      "name": "Luz suave de ventana lateral",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de luz suave de ventana lateral. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography025",
+      "name": "Contraluz dorado con niebla sutil",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de contraluz dorado con niebla sutil. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography026",
+      "name": "Fotografía high-key de producto",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía high-key de producto. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography027",
+      "name": "Fotografía low-key de objeto metálico",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía low-key de objeto metálico. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography028",
+      "name": "Gelatinas de color en retrato editorial",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de gelatinas de color en retrato editorial. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography029",
+      "name": "Sombras geométricas de persiana",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de sombras geométricas de persiana. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography030",
+      "name": "Reflejo especular sobre acrílico",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de reflejo especular sobre acrílico. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography031",
+      "name": "Fotografía gastronómica cenital editorial",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía gastronómica cenital editorial. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography032",
+      "name": "Macro de gotas sobre pétalos",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de macro de gotas sobre pétalos. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography033",
+      "name": "Fotografía arquitectónica con verticales corregidas",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía arquitectónica con verticales corregidas. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography034",
+      "name": "Paisaje de larga exposición al crepúsculo",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de paisaje de larga exposición al crepúsculo. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography035",
+      "name": "Fotografía callejera con capas de profundidad",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía callejera con capas de profundidad. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography036",
+      "name": "Retrato deportivo congelando movimiento",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de retrato deportivo congelando movimiento. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography037",
+      "name": "Fotografía de danza con telas en movimiento",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de fotografía de danza con telas en movimiento. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography038",
+      "name": "Doble exposición de retrato y naturaleza",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de doble exposición de retrato y naturaleza. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography039",
+      "name": "Composición editorial con espacio negativo",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de composición editorial con espacio negativo. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    },
+    {
+      "id": "professionalphotography040",
+      "name": "Portada de revista con retrato y área para titular",
+      "cat": "Fotografía profesional",
+      "prompt": "Produce una fotografía profesional de portada de revista con retrato y área para titular. Define una composición clara, lente y distancia plausibles, control de exposición, dirección de luz y profundidad de campo. Conserva texturas reales, proporciones naturales y detalle fino; evita retoques excesivos, artefactos y elementos distractores."
+    }
+  ]
+}

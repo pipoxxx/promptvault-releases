@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-figures-collectibles-es-001",
+  "name": "Nexus 3D Figures & Collectibles · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "3dfigurescollectibles001",
+      "name": "Figura chibi de personaje original",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura chibi de personaje original. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles002",
+      "name": "Figura de acción articulada de explorador",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura de acción articulada de explorador. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles003",
+      "name": "Muñeco de vinilo con acabado mate",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de muñeco de vinilo con acabado mate. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles004",
+      "name": "Miniatura de chef con accesorios",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de miniatura de chef con accesorios. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles005",
+      "name": "Figura estilo bloque de construcción original",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura estilo bloque de construcción original. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles006",
+      "name": "Coleccionable de criatura fantástica",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de coleccionable de criatura fantástica. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles007",
+      "name": "Mascota corporativa en formato toy",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de mascota corporativa en formato toy. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles008",
+      "name": "Busto estilizado para colección",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de busto estilizado para colección. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles009",
+      "name": "Figura cabezona de deportista ficticio",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura cabezona de deportista ficticio. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles010",
+      "name": "Muñeca fashion con vestuario intercambiable",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de muñeca fashion con vestuario intercambiable. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles011",
+      "name": "Mini diorama de cafetería",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de mini diorama de cafetería. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles012",
+      "name": "Escena de escritorio para figura miniatura",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de escena de escritorio para figura miniatura. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles013",
+      "name": "Habitación gamer en escala reducida",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de habitación gamer en escala reducida. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles014",
+      "name": "Puesto de mercado en miniatura",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de puesto de mercado en miniatura. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles015",
+      "name": "Taller mecánico a escala",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de taller mecánico a escala. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles016",
+      "name": "Casa de muñecas contemporánea",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de casa de muñecas contemporánea. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles017",
+      "name": "Jardín zen miniatura",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de jardín zen miniatura. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles018",
+      "name": "Estación espacial para coleccionable",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de estación espacial para coleccionable. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles019",
+      "name": "Escenario de concierto en escala",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de escenario de concierto en escala. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles020",
+      "name": "Callejón urbano en formato diorama",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de callejón urbano en formato diorama. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles021",
+      "name": "Empaque blister para figura de acción",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de empaque blister para figura de acción. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles022",
+      "name": "Caja ventana para muñeco de vinilo",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de caja ventana para muñeco de vinilo. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles023",
+      "name": "Packaging premium de edición limitada",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de packaging premium de edición limitada. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles024",
+      "name": "Tarjeta coleccionable con figura renderizada",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de tarjeta coleccionable con figura renderizada. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles025",
+      "name": "Base expositora con placa grabada",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de base expositora con placa grabada. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles026",
+      "name": "Soporte invisible para figura dinámica",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de soporte invisible para figura dinámica. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles027",
+      "name": "Set de accesorios intercambiables",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de set de accesorios intercambiables. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles028",
+      "name": "Casco desmontable para personaje",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de casco desmontable para personaje. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles029",
+      "name": "Vehículo miniatura complementario",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de vehículo miniatura complementario. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles030",
+      "name": "Serie de figuras con lenguaje visual común",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de serie de figuras con lenguaje visual común. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles031",
+      "name": "Escultura 3D de criatura low-poly",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de escultura 3D de criatura low-poly. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles032",
+      "name": "Figura de resina con detalles finos",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura de resina con detalles finos. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles033",
+      "name": "Modelo toy con superficies suaves",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de modelo toy con superficies suaves. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles034",
+      "name": "Personaje estilo clay con huellas artesanales",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de personaje estilo clay con huellas artesanales. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles035",
+      "name": "Miniatura de cerámica esmaltada",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de miniatura de cerámica esmaltada. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles036",
+      "name": "Figura translúcida con piezas de color",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura translúcida con piezas de color. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles037",
+      "name": "Modelo articulado con uniones discretas",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de modelo articulado con uniones discretas. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles038",
+      "name": "Coleccionable monocromático para impresión 3D",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de coleccionable monocromático para impresión 3D. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles039",
+      "name": "Busto con textura de piedra tallada",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de busto con textura de piedra tallada. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    },
+    {
+      "id": "3dfigurescollectibles040",
+      "name": "Figura premium con pintura por capas",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Diseña un coleccionable 3D de figura premium con pintura por capas. Presenta una silueta reconocible, proporciones intencionales, superficies y materiales bien definidos, detalles fabricables y una pose estable. Muestra el objeto completo sobre fondo de estudio; evita piezas flotantes, geometría imposible y detalles ilegibles."
+    }
+  ]
+}

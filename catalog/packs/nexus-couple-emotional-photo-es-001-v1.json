@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-couple-emotional-photo-es-001",
+  "name": "Nexus Couple & Emotional Photography · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "coupleemotionalphoto001",
+      "name": "Pareja abrazada bajo luz de atardecer",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja abrazada bajo luz de atardecer. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto002",
+      "name": "Reencuentro emotivo en estación de tren",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de reencuentro emotivo en estación de tren. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto003",
+      "name": "Pareja caminando bajo lluvia suave",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja caminando bajo lluvia suave. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto004",
+      "name": "Retrato íntimo junto a ventana",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato íntimo junto a ventana. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto005",
+      "name": "Abrazo espontáneo en cocina familiar",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de abrazo espontáneo en cocina familiar. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto006",
+      "name": "Pareja contemplando el mar de espaldas",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja contemplando el mar de espaldas. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto007",
+      "name": "Manos entrelazadas en primer plano",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de manos entrelazadas en primer plano. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto008",
+      "name": "Baile lento en salón con luz cálida",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de baile lento en salón con luz cálida. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto009",
+      "name": "Pareja riendo durante picnic",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja riendo durante picnic. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto010",
+      "name": "Retrato editorial de aniversario",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato editorial de aniversario. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto011",
+      "name": "Sesión preboda en paisaje natural",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de sesión preboda en paisaje natural. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto012",
+      "name": "Fotografía de compromiso en ciudad",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de fotografía de compromiso en ciudad. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto013",
+      "name": "Pareja en sesión urbana nocturna",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja en sesión urbana nocturna. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto014",
+      "name": "Retrato romántico en campo de flores",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato romántico en campo de flores. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto015",
+      "name": "Pareja en invierno con vestuario coordinado",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja en invierno con vestuario coordinado. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto016",
+      "name": "Sesión de pareja en estudio minimalista",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de sesión de pareja en estudio minimalista. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto017",
+      "name": "Fotografía documental de boda civil",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de fotografía documental de boda civil. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto018",
+      "name": "Primer baile con movimiento congelado",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de primer baile con movimiento congelado. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto019",
+      "name": "Detalle de anillos sobre manos",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de detalle de anillos sobre manos. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto020",
+      "name": "Retrato de pareja con contraluz dorado",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato de pareja con contraluz dorado. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto021",
+      "name": "Reencuentro entre madre e hija adulta",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de reencuentro entre madre e hija adulta. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto022",
+      "name": "Abrazo entre hermanos después de años",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de abrazo entre hermanos después de años. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto023",
+      "name": "Abuelo compartiendo recuerdo con nieta",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de abuelo compartiendo recuerdo con nieta. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto024",
+      "name": "Familia reunida alrededor de una mesa",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de familia reunida alrededor de una mesa. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto025",
+      "name": "Amistad celebrando un logro",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de amistad celebrando un logro. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto026",
+      "name": "Despedida emotiva en aeropuerto",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de despedida emotiva en aeropuerto. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto027",
+      "name": "Reunión familiar en jardín",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de reunión familiar en jardín. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto028",
+      "name": "Padre sosteniendo a su bebé con ternura",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de padre sosteniendo a su bebé con ternura. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto029",
+      "name": "Madre abrazando a su hijo al volver",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de madre abrazando a su hijo al volver. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto030",
+      "name": "Tres generaciones en retrato natural",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de tres generaciones en retrato natural. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto031",
+      "name": "Recuerdo de pareja recreado con respeto",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de recuerdo de pareja recreado con respeto. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto032",
+      "name": "Fotografía con objeto simbólico compartido",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de fotografía con objeto simbólico compartido. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto033",
+      "name": "Retrato de dos personas con reflejo en agua",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato de dos personas con reflejo en agua. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto034",
+      "name": "Composición de manos y cartas antiguas",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de composición de manos y cartas antiguas. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto035",
+      "name": "Álbum visual de viaje en pareja",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de álbum visual de viaje en pareja. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto036",
+      "name": "Escena romántica en cafetería lluviosa",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de escena romántica en cafetería lluviosa. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto037",
+      "name": "Siluetas unidas frente a un cielo amplio",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de siluetas unidas frente a un cielo amplio. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto038",
+      "name": "Pareja mirando luces de ciudad desde azotea",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de pareja mirando luces de ciudad desde azotea. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto039",
+      "name": "Retrato emocional en blanco y negro",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de retrato emocional en blanco y negro. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    },
+    {
+      "id": "coupleemotionalphoto040",
+      "name": "Portada de álbum de recuerdos familiar",
+      "cat": "Parejas y fotografía emocional",
+      "prompt": "Realiza una fotografía emocional de portada de álbum de recuerdos familiar. Busca gestos naturales, conexión auténtica, lenguaje corporal respetuoso y una iluminación que acompañe el momento. Conserva rasgos e identidad de las personas de referencia, evita poses rígidas y no inventes detalles biográficos."
+    }
+  ]
+}

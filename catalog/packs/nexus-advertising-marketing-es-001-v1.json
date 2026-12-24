@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-advertising-marketing-es-001",
+  "name": "Nexus Advertising & Marketing Studio · Vol. 1",
+  "author": "PIPOX.LAB / IA",
+  "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "advertisingmarketing001",
+      "name": "Campaña premium para botella de agua",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña premium para botella de agua. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing002",
+      "name": "Anuncio de zapatillas con energía urbana",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio de zapatillas con energía urbana. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing003",
+      "name": "Publicidad de reloj con composición minimalista",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de publicidad de reloj con composición minimalista. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing004",
+      "name": "Campaña de cosmética botánica",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de cosmética botánica. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing005",
+      "name": "Anuncio de café de especialidad",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio de café de especialidad. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing006",
+      "name": "Fotografía comercial de chocolate artesanal",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de fotografía comercial de chocolate artesanal. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing007",
+      "name": "Campaña de perfume con atmósfera nocturna",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de perfume con atmósfera nocturna. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing008",
+      "name": "Publicidad de audífonos inalámbricos",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de publicidad de audífonos inalámbricos. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing009",
+      "name": "Anuncio de smartphone con reflejos controlados",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio de smartphone con reflejos controlados. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing010",
+      "name": "Campaña de mobiliario contemporáneo",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de mobiliario contemporáneo. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing011",
+      "name": "Producto sobre pedestal escultórico",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de producto sobre pedestal escultórico. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing012",
+      "name": "Packshot con fondo degradado elegante",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de packshot con fondo degradado elegante. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing013",
+      "name": "Producto suspendido con sombra realista",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de producto suspendido con sombra realista. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing014",
+      "name": "Composición de producto con ingredientes",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de composición de producto con ingredientes. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing015",
+      "name": "Fotografía comercial en ambiente doméstico",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de fotografía comercial en ambiente doméstico. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing016",
+      "name": "Producto en contexto outdoor",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de producto en contexto outdoor. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing017",
+      "name": "Macro publicitario de textura y material",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de macro publicitario de textura y material. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing018",
+      "name": "Anuncio con líquidos en movimiento",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio con líquidos en movimiento. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing019",
+      "name": "Composición con geometría y color de marca",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de composición con geometría y color de marca. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing020",
+      "name": "Producto hero con espacio para copy",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de producto hero con espacio para copy. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing021",
+      "name": "Campaña estacional de verano",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña estacional de verano. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing022",
+      "name": "Campaña de lanzamiento de nueva colección",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de lanzamiento de nueva colección. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing023",
+      "name": "Publicidad de vuelta a clases",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de publicidad de vuelta a clases. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing024",
+      "name": "Campaña navideña de producto",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña navideña de producto. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing025",
+      "name": "Anuncio de descuento con jerarquía visual",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio de descuento con jerarquía visual. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing026",
+      "name": "Campaña de sostenibilidad sin clichés",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de sostenibilidad sin clichés. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing027",
+      "name": "Publicidad de servicio tecnológico",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de publicidad de servicio tecnológico. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing028",
+      "name": "Campaña para emprendimiento local",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña para emprendimiento local. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing029",
+      "name": "Anuncio de restaurante de autor",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio de restaurante de autor. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing030",
+      "name": "Campaña de fidelización de clientes",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de campaña de fidelización de clientes. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing031",
+      "name": "Banner horizontal para ecommerce",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de banner horizontal para ecommerce. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing032",
+      "name": "Creatividad vertical para stories",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de creatividad vertical para stories. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing033",
+      "name": "Anuncio cuadrado para feed",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de anuncio cuadrado para feed. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing034",
+      "name": "Portada visual para landing page",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de portada visual para landing page. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing035",
+      "name": "Mockup de cartel urbano",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de mockup de cartel urbano. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing036",
+      "name": "Valla publicitaria en entorno realista",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de valla publicitaria en entorno realista. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing037",
+      "name": "Catálogo comercial de tres productos",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de catálogo comercial de tres productos. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing038",
+      "name": "Folleto promocional de doble página",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de folleto promocional de doble página. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing039",
+      "name": "Presentación de concepto de campaña",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de presentación de concepto de campaña. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    },
+    {
+      "id": "advertisingmarketing040",
+      "name": "Key visual para campaña multicanal",
+      "cat": "Publicidad y marketing",
+      "prompt": "Desarrolla una creatividad publicitaria de key visual para campaña multicanal. El producto o mensaje principal debe dominar la jerarquía visual, con iluminación comercial, composición limpia, espacio previsto para copy y una propuesta de valor visual comprensible. Evita texto inventado, marcas ajenas y adornos que compitan con el producto."
+    }
+  ]
+}
