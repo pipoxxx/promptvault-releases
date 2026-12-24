@@ -788,10 +788,10 @@
     {
       "id": "mascotas-creativas-es-001",
       "name": "Mascotas Creativas · Fotografía, arte y composición",
-      "version": 1,
-      "count": 31,
-      "size": 14965,
-      "sha256": "010509ee81ca35eddd5cb894d1f0fcc13051ca0201cee50db6d8b054699155c2"
+      "version": 2,
+      "count": 12,
+      "size": 6110,
+      "sha256": "d8d3ab27420f67482664bd5d281e599d6afb777fbfaaf49b9894187adbaa5c48"
     }
   ]
 }
