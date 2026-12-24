@@ -872,6 +872,102 @@
       "count": 40,
       "size": 34180,
       "sha256": "891efe4142dbc0dc6c4632fada6bb1754df09d35001a32e6428c0127ab5c48be"
+    },
+    {
+      "id": "nexus-3d-keychain-lab-es-001",
+      "name": "Nexus 3D Keychain Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 93604,
+      "sha256": "1c5d273b812404083495acaaed3a925121fa4fd8c760fbcbdaa40951ab981bbd"
+    },
+    {
+      "id": "nexus-3d-vinyl-figure-lab-es-001",
+      "name": "Nexus 3D Vinyl Figure Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 95652,
+      "sha256": "d9d9984fb4061ce34b1f019f40da015620a7fd2c873d1194c0989cb53c1c0c03"
+    },
+    {
+      "id": "nexus-3d-bust-portrait-lab-es-001",
+      "name": "Nexus 3D Bust & Portrait Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94736,
+      "sha256": "f876b111c82fd5dad4322a904c6abd655e0f4b6591024d542dd4da82e6133433"
+    },
+    {
+      "id": "nexus-3d-pet-sculpture-lab-es-001",
+      "name": "Nexus 3D Pet Sculpture Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 95974,
+      "sha256": "4f8a21368d067ff1934dc53c30767e4f37a7f39d1cb1aedd69cc8281aad787ec"
+    },
+    {
+      "id": "nexus-3d-statue-sculpture-lab-es-001",
+      "name": "Nexus 3D Statue & Sculpture Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94202,
+      "sha256": "ef07e10bd50e825fde8e64852933ae0c64ced7f441956f9ed372cece4e930421"
+    },
+    {
+      "id": "nexus-3d-functional-accessories-lab-es-001",
+      "name": "Nexus 3D Functional Accessories Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 97552,
+      "sha256": "35722825f62789845b206cfcd002180cee5e4beb2bfdc209dd7cfa3160a16955"
+    },
+    {
+      "id": "nexus-3d-lithophane-photo-lab-es-001",
+      "name": "Nexus 3D Lithophane & Photo Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94842,
+      "sha256": "df35fdf9914610fc738d3df6ce95a5d0c411b65717e91f999c9d0a3c6bfff821"
+    },
+    {
+      "id": "nexus-3d-multicolor-ams-lab-es-001",
+      "name": "Nexus 3D Multicolor & AMS Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94858,
+      "sha256": "209a3da5e9769abd36eb09b0cb453bc7d32c0f6eec0e4f2105e132b340f12324"
+    },
+    {
+      "id": "nexus-3d-stl-3mf-engineering-lab-es-001",
+      "name": "Nexus 3D STL & 3MF Engineering Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 97008,
+      "sha256": "95212bbe3314505411fb50e95943e53b3299c8407f7e995f23e4b963d25c99f9"
+    },
+    {
+      "id": "nexus-3d-bambu-slicer-lab-es-001",
+      "name": "Nexus 3D Bambu Studio Expert Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94359,
+      "sha256": "a4b8740c5d22589c4b7e636a0b6d466a6a8ddcddb5c32229b31bf885038a1832"
+    },
+    {
+      "id": "nexus-3d-mechanical-design-lab-es-001",
+      "name": "Nexus 3D Mechanical Design Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94642,
+      "sha256": "93247e42b6e5c61093b1b933cde5a1ba03015fdc11d8047fcfe0ded2d4b8ff09"
+    },
+    {
+      "id": "nexus-3d-miniatures-diorama-lab-es-001",
+      "name": "Nexus 3D Miniatures & Diorama Lab · 100 comandos",
+      "version": 1,
+      "count": 100,
+      "size": 94506,
+      "sha256": "617f2ec178e91308843577f18e17c39d5683d0b0352d7efabe4e69d4e5ad57ac"
     }
   ]
 }
