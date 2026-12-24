@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-mechanical-design-lab-es-001",
+  "name": "Nexus 3D Mechanical Design Lab · 100 comandos",
+  "author": "PIPOX.LAB",
+  "source": "NEXUS 3D PRINT LAB",
+  "license": "Proprietary",
+  "prompts": [
+    {
+      "id": "nx3d-mechanical-design-lab-001",
+      "name": "Unión a presión · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-002",
+      "name": "Unión a presión · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-003",
+      "name": "Unión a presión · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-004",
+      "name": "Unión a presión · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-005",
+      "name": "Unión a presión · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-006",
+      "name": "Unión a presión · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-007",
+      "name": "Unión a presión · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-008",
+      "name": "Unión a presión · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-009",
+      "name": "Unión a presión · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-010",
+      "name": "Unión a presión · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar unión a presión para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-011",
+      "name": "Rosca métrica · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-012",
+      "name": "Rosca métrica · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-013",
+      "name": "Rosca métrica · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-014",
+      "name": "Rosca métrica · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-015",
+      "name": "Rosca métrica · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-016",
+      "name": "Rosca métrica · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-017",
+      "name": "Rosca métrica · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-018",
+      "name": "Rosca métrica · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-019",
+      "name": "Rosca métrica · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-020",
+      "name": "Rosca métrica · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar rosca métrica para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-021",
+      "name": "Bisagra impresa · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-022",
+      "name": "Bisagra impresa · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-023",
+      "name": "Bisagra impresa · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-024",
+      "name": "Bisagra impresa · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-025",
+      "name": "Bisagra impresa · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-026",
+      "name": "Bisagra impresa · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-027",
+      "name": "Bisagra impresa · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-028",
+      "name": "Bisagra impresa · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-029",
+      "name": "Bisagra impresa · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-030",
+      "name": "Bisagra impresa · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar bisagra impresa para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-031",
+      "name": "Articulación con pasador · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-032",
+      "name": "Articulación con pasador · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-033",
+      "name": "Articulación con pasador · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-034",
+      "name": "Articulación con pasador · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-035",
+      "name": "Articulación con pasador · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-036",
+      "name": "Articulación con pasador · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-037",
+      "name": "Articulación con pasador · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-038",
+      "name": "Articulación con pasador · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-039",
+      "name": "Articulación con pasador · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-040",
+      "name": "Articulación con pasador · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar articulación con pasador para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-041",
+      "name": "Engranaje recto · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-042",
+      "name": "Engranaje recto · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-043",
+      "name": "Engranaje recto · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-044",
+      "name": "Engranaje recto · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-045",
+      "name": "Engranaje recto · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-046",
+      "name": "Engranaje recto · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-047",
+      "name": "Engranaje recto · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-048",
+      "name": "Engranaje recto · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-049",
+      "name": "Engranaje recto · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-050",
+      "name": "Engranaje recto · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar engranaje recto para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-051",
+      "name": "Polea y correa · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-052",
+      "name": "Polea y correa · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-053",
+      "name": "Polea y correa · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-054",
+      "name": "Polea y correa · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-055",
+      "name": "Polea y correa · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-056",
+      "name": "Polea y correa · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-057",
+      "name": "Polea y correa · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-058",
+      "name": "Polea y correa · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-059",
+      "name": "Polea y correa · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-060",
+      "name": "Polea y correa · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar polea y correa para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-061",
+      "name": "Carcasa con tornillos · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-062",
+      "name": "Carcasa con tornillos · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-063",
+      "name": "Carcasa con tornillos · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-064",
+      "name": "Carcasa con tornillos · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-065",
+      "name": "Carcasa con tornillos · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-066",
+      "name": "Carcasa con tornillos · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-067",
+      "name": "Carcasa con tornillos · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-068",
+      "name": "Carcasa con tornillos · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-069",
+      "name": "Carcasa con tornillos · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-070",
+      "name": "Carcasa con tornillos · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar carcasa con tornillos para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-071",
+      "name": "Encaje deslizante · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-072",
+      "name": "Encaje deslizante · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-073",
+      "name": "Encaje deslizante · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-074",
+      "name": "Encaje deslizante · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-075",
+      "name": "Encaje deslizante · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-076",
+      "name": "Encaje deslizante · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-077",
+      "name": "Encaje deslizante · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-078",
+      "name": "Encaje deslizante · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-079",
+      "name": "Encaje deslizante · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-080",
+      "name": "Encaje deslizante · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar encaje deslizante para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-081",
+      "name": "Tolerancias dimensionales · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-082",
+      "name": "Tolerancias dimensionales · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-083",
+      "name": "Tolerancias dimensionales · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-084",
+      "name": "Tolerancias dimensionales · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-085",
+      "name": "Tolerancias dimensionales · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-086",
+      "name": "Tolerancias dimensionales · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-087",
+      "name": "Tolerancias dimensionales · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-088",
+      "name": "Tolerancias dimensionales · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-089",
+      "name": "Tolerancias dimensionales · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-090",
+      "name": "Tolerancias dimensionales · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar tolerancias dimensionales para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-091",
+      "name": "Pieza de calibración · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-092",
+      "name": "Pieza de calibración · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-093",
+      "name": "Pieza de calibración · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-094",
+      "name": "Pieza de calibración · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-095",
+      "name": "Pieza de calibración · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-096",
+      "name": "Pieza de calibración · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-097",
+      "name": "Pieza de calibración · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-098",
+      "name": "Pieza de calibración · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-099",
+      "name": "Pieza de calibración · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-mechanical-design-lab-100",
+      "name": "Pieza de calibración · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pieza de calibración para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define función, cargas, holguras, orientación de capas, material y método de unión. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    }
+  ]
+}

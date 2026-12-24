@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-vinyl-figure-lab-es-001",
+  "name": "Nexus 3D Vinyl Figure Lab · 100 comandos",
+  "author": "PIPOX.LAB",
+  "source": "NEXUS 3D PRINT LAB",
+  "license": "Proprietary",
+  "prompts": [
+    {
+      "id": "nx3d-vinyl-figure-lab-001",
+      "name": "Figura de cuerpo completo · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-002",
+      "name": "Figura de cuerpo completo · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-003",
+      "name": "Figura de cuerpo completo · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-004",
+      "name": "Figura de cuerpo completo · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-005",
+      "name": "Figura de cuerpo completo · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-006",
+      "name": "Figura de cuerpo completo · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-007",
+      "name": "Figura de cuerpo completo · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-008",
+      "name": "Figura de cuerpo completo · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-009",
+      "name": "Figura de cuerpo completo · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-010",
+      "name": "Figura de cuerpo completo · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de cuerpo completo para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-011",
+      "name": "Figura cabezona estilizada · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-012",
+      "name": "Figura cabezona estilizada · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-013",
+      "name": "Figura cabezona estilizada · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-014",
+      "name": "Figura cabezona estilizada · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-015",
+      "name": "Figura cabezona estilizada · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-016",
+      "name": "Figura cabezona estilizada · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-017",
+      "name": "Figura cabezona estilizada · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-018",
+      "name": "Figura cabezona estilizada · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-019",
+      "name": "Figura cabezona estilizada · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-020",
+      "name": "Figura cabezona estilizada · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura cabezona estilizada para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-021",
+      "name": "Figura articulada · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-022",
+      "name": "Figura articulada · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-023",
+      "name": "Figura articulada · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-024",
+      "name": "Figura articulada · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-025",
+      "name": "Figura articulada · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-026",
+      "name": "Figura articulada · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-027",
+      "name": "Figura articulada · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-028",
+      "name": "Figura articulada · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-029",
+      "name": "Figura articulada · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-030",
+      "name": "Figura articulada · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura articulada para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-031",
+      "name": "Figura chibi · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-032",
+      "name": "Figura chibi · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-033",
+      "name": "Figura chibi · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-034",
+      "name": "Figura chibi · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-035",
+      "name": "Figura chibi · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-036",
+      "name": "Figura chibi · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-037",
+      "name": "Figura chibi · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-038",
+      "name": "Figura chibi · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-039",
+      "name": "Figura chibi · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-040",
+      "name": "Figura chibi · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura chibi para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-041",
+      "name": "Personaje original · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-042",
+      "name": "Personaje original · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-043",
+      "name": "Personaje original · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-044",
+      "name": "Personaje original · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-045",
+      "name": "Personaje original · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-046",
+      "name": "Personaje original · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-047",
+      "name": "Personaje original · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-048",
+      "name": "Personaje original · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-049",
+      "name": "Personaje original · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-050",
+      "name": "Personaje original · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar personaje original para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-051",
+      "name": "Figura desde fotografía · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-052",
+      "name": "Figura desde fotografía · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-053",
+      "name": "Figura desde fotografía · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-054",
+      "name": "Figura desde fotografía · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-055",
+      "name": "Figura desde fotografía · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-056",
+      "name": "Figura desde fotografía · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-057",
+      "name": "Figura desde fotografía · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-058",
+      "name": "Figura desde fotografía · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-059",
+      "name": "Figura desde fotografía · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-060",
+      "name": "Figura desde fotografía · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura desde fotografía para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-061",
+      "name": "Figura con accesorios separados · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-062",
+      "name": "Figura con accesorios separados · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-063",
+      "name": "Figura con accesorios separados · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-064",
+      "name": "Figura con accesorios separados · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-065",
+      "name": "Figura con accesorios separados · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-066",
+      "name": "Figura con accesorios separados · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-067",
+      "name": "Figura con accesorios separados · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-068",
+      "name": "Figura con accesorios separados · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-069",
+      "name": "Figura con accesorios separados · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-070",
+      "name": "Figura con accesorios separados · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura con accesorios separados para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-071",
+      "name": "Figura de una sola pieza · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-072",
+      "name": "Figura de una sola pieza · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-073",
+      "name": "Figura de una sola pieza · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-074",
+      "name": "Figura de una sola pieza · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-075",
+      "name": "Figura de una sola pieza · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-076",
+      "name": "Figura de una sola pieza · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-077",
+      "name": "Figura de una sola pieza · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-078",
+      "name": "Figura de una sola pieza · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-079",
+      "name": "Figura de una sola pieza · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-080",
+      "name": "Figura de una sola pieza · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura de una sola pieza para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-081",
+      "name": "Base nominativa · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-082",
+      "name": "Base nominativa · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-083",
+      "name": "Base nominativa · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-084",
+      "name": "Base nominativa · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-085",
+      "name": "Base nominativa · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-086",
+      "name": "Base nominativa · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-087",
+      "name": "Base nominativa · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-088",
+      "name": "Base nominativa · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-089",
+      "name": "Base nominativa · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-090",
+      "name": "Base nominativa · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar base nominativa para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-091",
+      "name": "Figura preparada para pintar · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-092",
+      "name": "Figura preparada para pintar · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-093",
+      "name": "Figura preparada para pintar · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-094",
+      "name": "Figura preparada para pintar · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-095",
+      "name": "Figura preparada para pintar · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-096",
+      "name": "Figura preparada para pintar · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-097",
+      "name": "Figura preparada para pintar · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-098",
+      "name": "Figura preparada para pintar · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-099",
+      "name": "Figura preparada para pintar · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-vinyl-figure-lab-100",
+      "name": "Figura preparada para pintar · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura preparada para pintar para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Planifica pose, centro de gravedad, división de piezas, uniones ocultas y rasgos reconocibles. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    }
+  ]
+}

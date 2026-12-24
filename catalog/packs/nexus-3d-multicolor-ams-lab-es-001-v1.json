@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-multicolor-ams-lab-es-001",
+  "name": "Nexus 3D Multicolor & AMS Lab · 100 comandos",
+  "author": "PIPOX.LAB",
+  "source": "NEXUS 3D PRINT LAB",
+  "license": "Proprietary",
+  "prompts": [
+    {
+      "id": "nx3d-multicolor-ams-lab-001",
+      "name": "Separación por regiones · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-002",
+      "name": "Separación por regiones · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-003",
+      "name": "Separación por regiones · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-004",
+      "name": "Separación por regiones · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-005",
+      "name": "Separación por regiones · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-006",
+      "name": "Separación por regiones · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-007",
+      "name": "Separación por regiones · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-008",
+      "name": "Separación por regiones · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-009",
+      "name": "Separación por regiones · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-010",
+      "name": "Separación por regiones · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar separación por regiones para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-011",
+      "name": "Relieve multicolor · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-012",
+      "name": "Relieve multicolor · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-013",
+      "name": "Relieve multicolor · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-014",
+      "name": "Relieve multicolor · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-015",
+      "name": "Relieve multicolor · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-016",
+      "name": "Relieve multicolor · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-017",
+      "name": "Relieve multicolor · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-018",
+      "name": "Relieve multicolor · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-019",
+      "name": "Relieve multicolor · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-020",
+      "name": "Relieve multicolor · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar relieve multicolor para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-021",
+      "name": "Texto incrustado · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-022",
+      "name": "Texto incrustado · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-023",
+      "name": "Texto incrustado · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-024",
+      "name": "Texto incrustado · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-025",
+      "name": "Texto incrustado · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-026",
+      "name": "Texto incrustado · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-027",
+      "name": "Texto incrustado · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-028",
+      "name": "Texto incrustado · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-029",
+      "name": "Texto incrustado · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-030",
+      "name": "Texto incrustado · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar texto incrustado para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-031",
+      "name": "Logotipo multicolor · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-032",
+      "name": "Logotipo multicolor · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-033",
+      "name": "Logotipo multicolor · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-034",
+      "name": "Logotipo multicolor · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-035",
+      "name": "Logotipo multicolor · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-036",
+      "name": "Logotipo multicolor · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-037",
+      "name": "Logotipo multicolor · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-038",
+      "name": "Logotipo multicolor · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-039",
+      "name": "Logotipo multicolor · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-040",
+      "name": "Logotipo multicolor · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar logotipo multicolor para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-041",
+      "name": "Figura por piezas de color · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-042",
+      "name": "Figura por piezas de color · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-043",
+      "name": "Figura por piezas de color · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-044",
+      "name": "Figura por piezas de color · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-045",
+      "name": "Figura por piezas de color · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-046",
+      "name": "Figura por piezas de color · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-047",
+      "name": "Figura por piezas de color · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-048",
+      "name": "Figura por piezas de color · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-049",
+      "name": "Figura por piezas de color · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-050",
+      "name": "Figura por piezas de color · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar figura por piezas de color para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-051",
+      "name": "Reducción de cambios · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-052",
+      "name": "Reducción de cambios · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-053",
+      "name": "Reducción de cambios · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-054",
+      "name": "Reducción de cambios · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-055",
+      "name": "Reducción de cambios · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-056",
+      "name": "Reducción de cambios · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-057",
+      "name": "Reducción de cambios · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-058",
+      "name": "Reducción de cambios · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-059",
+      "name": "Reducción de cambios · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-060",
+      "name": "Reducción de cambios · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar reducción de cambios para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-061",
+      "name": "Plan de purga · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-062",
+      "name": "Plan de purga · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-063",
+      "name": "Plan de purga · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-064",
+      "name": "Plan de purga · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-065",
+      "name": "Plan de purga · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-066",
+      "name": "Plan de purga · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-067",
+      "name": "Plan de purga · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-068",
+      "name": "Plan de purga · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-069",
+      "name": "Plan de purga · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-070",
+      "name": "Plan de purga · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar plan de purga para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-071",
+      "name": "Torre de purga · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-072",
+      "name": "Torre de purga · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-073",
+      "name": "Torre de purga · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-074",
+      "name": "Torre de purga · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-075",
+      "name": "Torre de purga · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-076",
+      "name": "Torre de purga · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-077",
+      "name": "Torre de purga · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-078",
+      "name": "Torre de purga · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-079",
+      "name": "Torre de purga · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-080",
+      "name": "Torre de purga · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar torre de purga para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-081",
+      "name": "Pintura por altura · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-082",
+      "name": "Pintura por altura · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-083",
+      "name": "Pintura por altura · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-084",
+      "name": "Pintura por altura · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-085",
+      "name": "Pintura por altura · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-086",
+      "name": "Pintura por altura · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-087",
+      "name": "Pintura por altura · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-088",
+      "name": "Pintura por altura · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-089",
+      "name": "Pintura por altura · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-090",
+      "name": "Pintura por altura · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pintura por altura para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-091",
+      "name": "Ensamblaje multicolor · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-092",
+      "name": "Ensamblaje multicolor · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-093",
+      "name": "Ensamblaje multicolor · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-094",
+      "name": "Ensamblaje multicolor · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-095",
+      "name": "Ensamblaje multicolor · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-096",
+      "name": "Ensamblaje multicolor · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-097",
+      "name": "Ensamblaje multicolor · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-098",
+      "name": "Ensamblaje multicolor · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-099",
+      "name": "Ensamblaje multicolor · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-multicolor-ams-lab-100",
+      "name": "Ensamblaje multicolor · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar ensamblaje multicolor para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Define regiones, orden, cambios, purga y compatibilidad con las capacidades reales del AMS. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    }
+  ]
+}

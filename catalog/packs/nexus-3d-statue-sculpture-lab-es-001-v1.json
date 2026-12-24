@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-statue-sculpture-lab-es-001",
+  "name": "Nexus 3D Statue & Sculpture Lab · 100 comandos",
+  "author": "PIPOX.LAB",
+  "source": "NEXUS 3D PRINT LAB",
+  "license": "Proprietary",
+  "prompts": [
+    {
+      "id": "nx3d-statue-sculpture-lab-001",
+      "name": "Estatua humana · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-002",
+      "name": "Estatua humana · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-003",
+      "name": "Estatua humana · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-004",
+      "name": "Estatua humana · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-005",
+      "name": "Estatua humana · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-006",
+      "name": "Estatua humana · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-007",
+      "name": "Estatua humana · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-008",
+      "name": "Estatua humana · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-009",
+      "name": "Estatua humana · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-010",
+      "name": "Estatua humana · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua humana para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-011",
+      "name": "Escultura animal · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-012",
+      "name": "Escultura animal · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-013",
+      "name": "Escultura animal · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-014",
+      "name": "Escultura animal · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-015",
+      "name": "Escultura animal · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-016",
+      "name": "Escultura animal · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-017",
+      "name": "Escultura animal · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-018",
+      "name": "Escultura animal · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-019",
+      "name": "Escultura animal · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-020",
+      "name": "Escultura animal · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura animal para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-021",
+      "name": "Escultura abstracta · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-022",
+      "name": "Escultura abstracta · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-023",
+      "name": "Escultura abstracta · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-024",
+      "name": "Escultura abstracta · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-025",
+      "name": "Escultura abstracta · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-026",
+      "name": "Escultura abstracta · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-027",
+      "name": "Escultura abstracta · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-028",
+      "name": "Escultura abstracta · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-029",
+      "name": "Escultura abstracta · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-030",
+      "name": "Escultura abstracta · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura abstracta para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-031",
+      "name": "Estatua con base · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-032",
+      "name": "Estatua con base · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-033",
+      "name": "Estatua con base · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-034",
+      "name": "Estatua con base · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-035",
+      "name": "Estatua con base · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-036",
+      "name": "Estatua con base · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-037",
+      "name": "Estatua con base · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-038",
+      "name": "Estatua con base · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-039",
+      "name": "Estatua con base · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-040",
+      "name": "Estatua con base · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua con base para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-041",
+      "name": "Estatua hueca con drenaje · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-042",
+      "name": "Estatua hueca con drenaje · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-043",
+      "name": "Estatua hueca con drenaje · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-044",
+      "name": "Estatua hueca con drenaje · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-045",
+      "name": "Estatua hueca con drenaje · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-046",
+      "name": "Estatua hueca con drenaje · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-047",
+      "name": "Estatua hueca con drenaje · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-048",
+      "name": "Estatua hueca con drenaje · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-049",
+      "name": "Estatua hueca con drenaje · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-050",
+      "name": "Estatua hueca con drenaje · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar estatua hueca con drenaje para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-051",
+      "name": "Escultura modular · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-052",
+      "name": "Escultura modular · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-053",
+      "name": "Escultura modular · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-054",
+      "name": "Escultura modular · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-055",
+      "name": "Escultura modular · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-056",
+      "name": "Escultura modular · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-057",
+      "name": "Escultura modular · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-058",
+      "name": "Escultura modular · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-059",
+      "name": "Escultura modular · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-060",
+      "name": "Escultura modular · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura modular para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-061",
+      "name": "Escultura de jardín · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-062",
+      "name": "Escultura de jardín · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-063",
+      "name": "Escultura de jardín · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-064",
+      "name": "Escultura de jardín · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-065",
+      "name": "Escultura de jardín · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-066",
+      "name": "Escultura de jardín · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-067",
+      "name": "Escultura de jardín · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-068",
+      "name": "Escultura de jardín · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-069",
+      "name": "Escultura de jardín · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-070",
+      "name": "Escultura de jardín · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de jardín para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-071",
+      "name": "Escultura interior · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-072",
+      "name": "Escultura interior · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-073",
+      "name": "Escultura interior · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-074",
+      "name": "Escultura interior · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-075",
+      "name": "Escultura interior · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-076",
+      "name": "Escultura interior · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-077",
+      "name": "Escultura interior · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-078",
+      "name": "Escultura interior · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-079",
+      "name": "Escultura interior · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-080",
+      "name": "Escultura interior · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura interior para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-081",
+      "name": "Escultura de edición limitada · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-082",
+      "name": "Escultura de edición limitada · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-083",
+      "name": "Escultura de edición limitada · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-084",
+      "name": "Escultura de edición limitada · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-085",
+      "name": "Escultura de edición limitada · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-086",
+      "name": "Escultura de edición limitada · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-087",
+      "name": "Escultura de edición limitada · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-088",
+      "name": "Escultura de edición limitada · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-089",
+      "name": "Escultura de edición limitada · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-090",
+      "name": "Escultura de edición limitada · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de edición limitada para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-091",
+      "name": "Escultura de pose dinámica · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-092",
+      "name": "Escultura de pose dinámica · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-093",
+      "name": "Escultura de pose dinámica · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-094",
+      "name": "Escultura de pose dinámica · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-095",
+      "name": "Escultura de pose dinámica · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-096",
+      "name": "Escultura de pose dinámica · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-097",
+      "name": "Escultura de pose dinámica · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-098",
+      "name": "Escultura de pose dinámica · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-099",
+      "name": "Escultura de pose dinámica · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-statue-sculpture-lab-100",
+      "name": "Escultura de pose dinámica · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar escultura de pose dinámica para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Evalúa estabilidad, centro de gravedad, base, vaciado, drenaje y segmentación. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    }
+  ]
+}

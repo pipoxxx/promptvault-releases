@@ -1,0 +1,610 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-3d-lithophane-photo-lab-es-001",
+  "name": "Nexus 3D Lithophane & Photo Lab · 100 comandos",
+  "author": "PIPOX.LAB",
+  "source": "NEXUS 3D PRINT LAB",
+  "license": "Proprietary",
+  "prompts": [
+    {
+      "id": "nx3d-lithophane-photo-lab-001",
+      "name": "Litofanía plana · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-002",
+      "name": "Litofanía plana · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-003",
+      "name": "Litofanía plana · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-004",
+      "name": "Litofanía plana · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-005",
+      "name": "Litofanía plana · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-006",
+      "name": "Litofanía plana · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-007",
+      "name": "Litofanía plana · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-008",
+      "name": "Litofanía plana · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-009",
+      "name": "Litofanía plana · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-010",
+      "name": "Litofanía plana · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía plana para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-011",
+      "name": "Litofanía curva · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-012",
+      "name": "Litofanía curva · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-013",
+      "name": "Litofanía curva · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-014",
+      "name": "Litofanía curva · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-015",
+      "name": "Litofanía curva · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-016",
+      "name": "Litofanía curva · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-017",
+      "name": "Litofanía curva · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-018",
+      "name": "Litofanía curva · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-019",
+      "name": "Litofanía curva · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-020",
+      "name": "Litofanía curva · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía curva para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-021",
+      "name": "Panel retroiluminado · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-022",
+      "name": "Panel retroiluminado · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-023",
+      "name": "Panel retroiluminado · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-024",
+      "name": "Panel retroiluminado · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-025",
+      "name": "Panel retroiluminado · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-026",
+      "name": "Panel retroiluminado · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-027",
+      "name": "Panel retroiluminado · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-028",
+      "name": "Panel retroiluminado · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-029",
+      "name": "Panel retroiluminado · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-030",
+      "name": "Panel retroiluminado · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel retroiluminado para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-031",
+      "name": "Marco fotográfico · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-032",
+      "name": "Marco fotográfico · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-033",
+      "name": "Marco fotográfico · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-034",
+      "name": "Marco fotográfico · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-035",
+      "name": "Marco fotográfico · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-036",
+      "name": "Marco fotográfico · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-037",
+      "name": "Marco fotográfico · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-038",
+      "name": "Marco fotográfico · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-039",
+      "name": "Marco fotográfico · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-040",
+      "name": "Marco fotográfico · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar marco fotográfico para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-041",
+      "name": "Lámpara litofánica · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-042",
+      "name": "Lámpara litofánica · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-043",
+      "name": "Lámpara litofánica · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-044",
+      "name": "Lámpara litofánica · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-045",
+      "name": "Lámpara litofánica · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-046",
+      "name": "Lámpara litofánica · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-047",
+      "name": "Lámpara litofánica · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-048",
+      "name": "Lámpara litofánica · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-049",
+      "name": "Lámpara litofánica · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-050",
+      "name": "Lámpara litofánica · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar lámpara litofánica para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-051",
+      "name": "Medallón fotográfico · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-052",
+      "name": "Medallón fotográfico · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-053",
+      "name": "Medallón fotográfico · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-054",
+      "name": "Medallón fotográfico · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-055",
+      "name": "Medallón fotográfico · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-056",
+      "name": "Medallón fotográfico · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-057",
+      "name": "Medallón fotográfico · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-058",
+      "name": "Medallón fotográfico · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-059",
+      "name": "Medallón fotográfico · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-060",
+      "name": "Medallón fotográfico · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar medallón fotográfico para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-061",
+      "name": "Panel multicapa · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-062",
+      "name": "Panel multicapa · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-063",
+      "name": "Panel multicapa · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-064",
+      "name": "Panel multicapa · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-065",
+      "name": "Panel multicapa · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-066",
+      "name": "Panel multicapa · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-067",
+      "name": "Panel multicapa · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-068",
+      "name": "Panel multicapa · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-069",
+      "name": "Panel multicapa · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-070",
+      "name": "Panel multicapa · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar panel multicapa para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-071",
+      "name": "Litofanía circular · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-072",
+      "name": "Litofanía circular · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-073",
+      "name": "Litofanía circular · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-074",
+      "name": "Litofanía circular · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-075",
+      "name": "Litofanía circular · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-076",
+      "name": "Litofanía circular · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-077",
+      "name": "Litofanía circular · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-078",
+      "name": "Litofanía circular · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-079",
+      "name": "Litofanía circular · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-080",
+      "name": "Litofanía circular · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar litofanía circular para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-081",
+      "name": "Pantalla cilíndrica · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-082",
+      "name": "Pantalla cilíndrica · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-083",
+      "name": "Pantalla cilíndrica · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-084",
+      "name": "Pantalla cilíndrica · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-085",
+      "name": "Pantalla cilíndrica · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-086",
+      "name": "Pantalla cilíndrica · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-087",
+      "name": "Pantalla cilíndrica · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-088",
+      "name": "Pantalla cilíndrica · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-089",
+      "name": "Pantalla cilíndrica · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-090",
+      "name": "Pantalla cilíndrica · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar pantalla cilíndrica para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-091",
+      "name": "Composición de varias fotos · Uso doméstico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para uso doméstico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Prioriza geometría imprimible y evita detalles flotantes. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-092",
+      "name": "Composición de varias fotos · Regalo personalizado",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para regalo personalizado. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Define espesores mínimos y radios compatibles con la boquilla indicada. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-093",
+      "name": "Composición de varias fotos · Venta artesanal",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para venta artesanal. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Separa piezas cuando facilite impresión y montaje. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-094",
+      "name": "Composición de varias fotos · Prototipo de validación",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para prototipo de validación. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Usa tolerancias editables y no supongas holguras universales. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-095",
+      "name": "Composición de varias fotos · Pieza decorativa",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para pieza decorativa. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Evita soportes innecesarios y justifica la orientación. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-096",
+      "name": "Composición de varias fotos · Uso educativo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para uso educativo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Señala dimensiones que deben confirmarse antes de fabricar. Entrega brief técnico, vistas frontal/lateral/superior, dimensiones parametrizadas y recomendaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-097",
+      "name": "Composición de varias fotos · Coleccionismo",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para coleccionismo. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Distingue concepto visual de modelo CAD fabricable. Entrega especificación CAD paso a paso, parámetros editables y criterios de aceptación. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-098",
+      "name": "Composición de varias fotos · Repuesto no crítico",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para repuesto no crítico. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. No inventes medidas, materiales ni capacidades de carga. Entrega propuesta geométrica, despiece, tolerancias pendientes y estrategia de impresión. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-099",
+      "name": "Composición de varias fotos · Exhibición en vitrina",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para exhibición en vitrina. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Incluye verificaciones previas al laminado. Entrega instrucciones para modelar en CAD o script reproducible; no afirmes que existe STL/3MF validado si no lo generaste. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    },
+    {
+      "id": "nx3d-lithophane-photo-lab-100",
+      "name": "Composición de varias fotos · Producción por lotes",
+      "cat": "Impresión 3D",
+      "prompt": "Actúa como especialista en diseño y fabricación por impresión 3D. Encargo: desarrollar composición de varias fotos para producción por lotes. Confirma dimensiones finales, impresora, boquilla, material y restricciones antes de fijar parámetros. Solicita imagen original, proporción y luz; trata grosores como parámetros a calibrar. Indica limitaciones que requieren prueba física. Entrega ficha de laminado con orientación, paredes, relleno, soportes y comprobaciones. Separa datos confirmados, supuestos pendientes, decisiones de diseño y pruebas necesarias. No declares un STL o 3MF listo si no se ha generado, abierto y validado en un laminador. Si se requiere un archivo, proporciona un flujo reproducible de modelado/exportación y una lista de validación."
+    }
+  ]
+}
