@@ -704,6 +704,86 @@
       "count": 500,
       "size": 453537,
       "sha256": "4abc5fdbeccbb71ccc55df1f43d558c074d729a63676cceb39d1e6e41b43a2ea"
+    },
+    {
+      "id": "nexus-professional-photography-es-001",
+      "name": "Nexus Professional Photography Studio · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 20430,
+      "sha256": "ae7671074d2bf2eb7a638979aeba37ff05c31dd6d4e200ed1d71f774fc89bb94"
+    },
+    {
+      "id": "nexus-fantasy-cinematic-worlds-es-001",
+      "name": "Nexus Fantasy & Cinematic Worlds · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 20065,
+      "sha256": "74a8aeb3cd3b8cdd054ec3fcec71bbb3bd3bbaafeda7e5c1add06d11fe1d7761"
+    },
+    {
+      "id": "nexus-3d-figures-collectibles-es-001",
+      "name": "Nexus 3D Figures & Collectibles · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 20285,
+      "sha256": "783d4bc9a9740e41293b4f8837b112beee67027b889486e5b8b0e3b973c5e1b7"
+    },
+    {
+      "id": "nexus-advertising-marketing-es-001",
+      "name": "Nexus Advertising & Marketing Studio · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 20736,
+      "sha256": "7350e01f8c1e2279e98466e454e622231e26e8b190fabb29240f051651375567"
+    },
+    {
+      "id": "nexus-anime-art-styles-es-001",
+      "name": "Nexus Anime & Artistic Styles · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 19306,
+      "sha256": "b0e37f4dfa13f28e91d8c16adb9f91f6e9fd5dc621bd5ccd409faced691dcef0"
+    },
+    {
+      "id": "nexus-architecture-design-es-001",
+      "name": "Nexus Architecture & Design Studio · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 21094,
+      "sha256": "71c8e5a3dc716038625e2cbddbbcdde3e7c4ae76bd991e8d23936d50f50a270f"
+    },
+    {
+      "id": "nexus-social-media-studio-es-001",
+      "name": "Nexus Social Media Studio · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 20031,
+      "sha256": "310f515d31959cb0040daf321f312f71ba369d0b3e7cda5fdc917b334204fb66"
+    },
+    {
+      "id": "nexus-couple-emotional-photo-es-001",
+      "name": "Nexus Couple & Emotional Photography · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 19693,
+      "sha256": "efeca5b7164e2b7a2af8b0a1c32e7ef920a936169f316038a22a2a4040e799f0"
+    },
+    {
+      "id": "nexus-scifi-future-tech-es-001",
+      "name": "Nexus Sci-Fi & Future Technology · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 19716,
+      "sha256": "57e83349ea66cf22e5830057fb428802751fdefea41b0a5770ebc4c9cacb4322"
+    },
+    {
+      "id": "nexus-branding-business-es-001",
+      "name": "Nexus Branding & Business Studio · Vol. 1",
+      "version": 1,
+      "count": 40,
+      "size": 19986,
+      "sha256": "f6a6dc440afaf2897fe75a79d8893feade8b1b96d9eee0032a7e32f400d935c3"
     }
   ]
 }
