@@ -1,0 +1,82 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "mascotas-creativas-es-001",
+  "name": "Mascotas Creativas · Fotografía, arte y composición",
+  "author": "PromptVault",
+  "source": "Colección original de prompts en español",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "petcreative_petportrait",
+      "name": "Retrato profesional de mascota",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Crea un retrato fotográfico profesional de la mascota de referencia. Conserva exactamente su identidad: especie, raza o tipo, proporciones, pelaje, colores, manchas, ojos, hocico, orejas y rasgos distintivos. Usa iluminación de estudio suave, fondo limpio y elegante, enfoque nítido en los ojos y textura natural del pelo. No cambies su edad aparente ni inventes marcas o características."
+    },
+    {
+      "id": "petcreative_petroyal",
+      "name": "Retrato elegante estilo editorial",
+      "cat": "Fotografía artística",
+      "prompt": "Crea un retrato editorial elegante de la mascota de referencia, como una sesión fotográfica de revista. Mantén intactos sus rasgos identificatorios. Añade iluminación cinematográfica controlada, fondo sofisticado, composición refinada y detalles de pelaje realistas. Los accesorios, si se incluyen, no deben tapar ni modificar sus características."
+    },
+    {
+      "id": "petcreative_petbirthday",
+      "name": "Celebración de cumpleaños de mascota",
+      "cat": "Fotografía de mascotas",
+      "prompt": "Crea una fotografía de cumpleaños para la mascota de referencia, con decoración de [COLORES/TEMA], pequeños elementos festivos y una composición alegre. Conserva exactamente su identidad y anatomía. La decoración debe rodearla sin tapar su rostro. No añadas otros animales salvo que se solicite."
+    },
+    {
+      "id": "petcreative_petchristmas",
+      "name": "Retrato navideño de mascota",
+      "cat": "Fotografía de temporada",
+      "prompt": "Crea una fotografía navideña fotorrealista de la mascota de referencia. Conserva su identidad y características físicas. Integra luces cálidas, árbol y decoración navideña desenfocados, ambiente acogedor y exposición profesional. Los adornos no deben deformar ni ocultar al animal."
+    },
+    {
+      "id": "petcreative_petwatercolor",
+      "name": "Ilustración en acuarela de mascota",
+      "cat": "Ilustración artística",
+      "prompt": "Transforma la fotografía de referencia en una ilustración de acuarela, preservando la identidad reconocible de la mascota: silueta, colores, manchas, ojos, hocico y orejas. Utiliza pigmentos delicados, textura de papel y bordes pictóricos controlados. No añadas rasgos que no existan."
+    },
+    {
+      "id": "petcreative_petanime",
+      "name": "Mascota estilo anime",
+      "cat": "Anime y estilos artísticos",
+      "prompt": "Reinterpreta a la mascota de referencia en estilo anime, manteniendo sus características distintivas y reconocibles: colores, marcas, forma del rostro, ojos, orejas y silueta. Aplica un diseño limpio y expresivo sin convertirla en otra especie ni mezclar rasgos de otros animales."
+    },
+    {
+      "id": "petcreative_pet3d",
+      "name": "Figura 3D coleccionable de mascota",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Convierte a la mascota de referencia en una figura 3D coleccionable. Conserva su identidad, colores, marcas, forma del hocico, orejas y proporciones esenciales. Presenta una figura completa, material y acabado [MATERIAL/ACABADO], iluminación de producto y fondo neutro. No agregues extremidades ni accesorios no solicitados."
+    },
+    {
+      "id": "petcreative_petlego",
+      "name": "Mascota construida con bloques tipo LEGO",
+      "cat": "Figuras 3D y coleccionables",
+      "prompt": "Recrea a la mascota como una construcción de bloques plásticos tipo LEGO. Traduce sus colores, manchas, orejas y silueta a piezas ensambladas, manteniendo una semejanza clara con el animal original. Muestra el modelo completo, iluminación de fotografía de producto y fondo sencillo."
+    },
+    {
+      "id": "petcreative_petsticker",
+      "name": "Sticker troquelado de mascota",
+      "cat": "Diseño gráfico",
+      "prompt": "Crea una ilustración tipo sticker troquelado de la mascota de referencia. Conserva su identidad y rasgos distintivos. Recorta limpiamente la silueta, añade borde blanco uniforme y sombra sutil, con fondo transparente. No agregues texto ni elementos adicionales salvo que se indiquen."
+    },
+    {
+      "id": "petcreative_petfamily",
+      "name": "Retrato familiar con una mascota",
+      "cat": "Personas y mascotas",
+      "prompt": "Crea una fotografía familiar natural usando las personas y la mascota de las referencias. Conserva por separado la identidad de cada persona y del animal. Respeta rostros, edades aparentes, tonos de piel, cabello, pelaje, marcas, tamaños y proporciones. Colócalos juntos en una misma escena con perspectiva, iluminación y sombras coherentes. No omitas ni dupliques sujetos."
+    },
+    {
+      "id": "petcreative_petgroup",
+      "name": "Retrato grupal de varias mascotas",
+      "cat": "Composición grupal",
+      "prompt": "Reúne todas las mascotas de las fotografías de referencia en una sola fotografía grupal. Conserva individualmente especie, raza o tipo, tamaño, pelaje, colores, manchas, ojos, hocico y orejas. Cada animal debe aparecer una sola vez y todos deben ser visibles. Respeta las diferencias de tamaño y evita intercambiar características. Unifica iluminación, perspectiva y sombras como si estuvieran juntos en el mismo lugar."
+    },
+    {
+      "id": "petcreative_petduo",
+      "name": "Retrato de dos mascotas juntas",
+      "cat": "Composición grupal",
+      "prompt": "Crea una fotografía realista con las dos mascotas de las imágenes de referencia. Mantén intacta la identidad de cada una y sus diferencias físicas. Ubícalas juntas en una pose natural, ambas completamente visibles, con tamaños relativos correctos y luz coherente. No combines sus rasgos ni generes un tercer animal."
+    }
+  ]
+}
