@@ -1,0 +1,190 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-commercial-product-photo-es-001",
+  "name": "Nexus Commercial Product Photo · Catálogo y fotografía comercial",
+  "author": "PIPOX.LAB / IA",
+  "source": "Colección original especializada para PromptVault Nexus.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nexus-commercial-product-photo_001",
+      "name": "Fotografía de producto para catálogo con fondo blanco limpio",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto para catálogo con fondo blanco limpio.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_002",
+      "name": "Fotografía premium de producto sobre fondo oscuro",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía premium de producto sobre fondo oscuro.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_003",
+      "name": "Fotografía gastronómica de plato con textura natural",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía gastronómica de plato con textura natural.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_004",
+      "name": "Fotografía de botella con reflejos controlados",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de botella con reflejos controlados.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_005",
+      "name": "Fotografía de joyería con detalle macro y brillo realista",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de joyería con detalle macro y brillo realista.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_006",
+      "name": "Fotografía de ropa en maniquí invisible",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de ropa en maniquí invisible.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_007",
+      "name": "Fotografía de calzado en estudio con sombras suaves",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de calzado en estudio con sombras suaves.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_008",
+      "name": "Fotografía de producto artesanal sobre madera natural",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto artesanal sobre madera natural.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_009",
+      "name": "Fotografía de cosmético con ingredientes en contexto",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de cosmético con ingredientes en contexto.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_010",
+      "name": "Fotografía de electrónica con iluminación de bordes",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de electrónica con iluminación de bordes.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_011",
+      "name": "Fotografía de producto para marketplace en formato cuadrado",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto para marketplace en formato cuadrado.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_012",
+      "name": "Imagen principal de catálogo con producto centrado",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: imagen principal de catálogo con producto centrado.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_013",
+      "name": "Composición de producto con escala y dimensiones visuales",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: composición de producto con escala y dimensiones visuales.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_014",
+      "name": "Fotografía de empaque con vista frontal y lateral",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de empaque con vista frontal y lateral.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_015",
+      "name": "Mockup de etiqueta aplicada a envase realista",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: mockup de etiqueta aplicada a envase realista.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_016",
+      "name": "Fotografía de producto en ambiente de uso cotidiano",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto en ambiente de uso cotidiano.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_017",
+      "name": "Fotografía publicitaria con espacio para titular",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía publicitaria con espacio para titular.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_018",
+      "name": "Fotografía comparativa de variantes de color",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía comparativa de variantes de color.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_019",
+      "name": "Fotografía de producto con accesorios incluidos",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto con accesorios incluidos.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_020",
+      "name": "Composición de kit o bundle de productos",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: composición de kit o bundle de productos.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_021",
+      "name": "Fotografía de comida para menú digital",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de comida para menú digital.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_022",
+      "name": "Fotografía de bebida fría con condensación natural",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de bebida fría con condensación natural.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_023",
+      "name": "Fotografía de panadería con luz lateral cálida",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de panadería con luz lateral cálida.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_024",
+      "name": "Fotografía de muebles en interior minimalista",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de muebles en interior minimalista.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_025",
+      "name": "Fotografía de herramienta en contexto de trabajo",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de herramienta en contexto de trabajo.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_026",
+      "name": "Fotografía de producto pequeño con escala de referencia",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: fotografía de producto pequeño con escala de referencia.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_027",
+      "name": "Retoque comercial conservando forma y color reales",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: retoque comercial conservando forma y color reales.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_028",
+      "name": "Elimina polvo y pequeñas distracciones del producto",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: elimina polvo y pequeñas distracciones del producto.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_029",
+      "name": "Crea serie coherente de cinco imágenes de un mismo producto",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: crea serie coherente de cinco imágenes de un mismo producto.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-commercial-product-photo_030",
+      "name": "Prepara imágenes de catálogo con márgenes y proporciones consistentes",
+      "cat": "Fotografía comercial",
+      "prompt": "Objetivo: prepara imágenes de catálogo con márgenes y proporciones consistentes.\n\nÁREA: Fotografía comercial.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    }
+  ]
+}

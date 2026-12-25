@@ -1,0 +1,316 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-pet-identity-studio-es-001",
+  "name": "Nexus Pet Identity Studio · Identidad, retratos y composición animal",
+  "author": "PIPOX.LAB / IA",
+  "source": "Colección original especializada para PromptVault Nexus.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nexus-pet-identity-studio_001",
+      "name": "Retrato fotográfico fiel de una mascota conservando su identidad",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato fotográfico fiel de una mascota conservando su identidad.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_002",
+      "name": "Retrato de perro con luz de estudio y textura real del pelaje",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de perro con luz de estudio y textura real del pelaje.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_003",
+      "name": "Retrato de gato con detalle natural de ojos y bigotes",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de gato con detalle natural de ojos y bigotes.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_004",
+      "name": "Retrato conjunto de dos perros manteniendo rasgos individuales",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato conjunto de dos perros manteniendo rasgos individuales.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_005",
+      "name": "Composición de varios gatos en una sola fotografía",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: composición de varios gatos en una sola fotografía.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_006",
+      "name": "Une perros de fotografías diferentes en una escena coherente",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: une perros de fotografías diferentes en una escena coherente.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_007",
+      "name": "Une gatos de fotografías diferentes en una escena coherente",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: une gatos de fotografías diferentes en una escena coherente.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_008",
+      "name": "Combina perros y gatos de referencias distintas en una imagen",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: combina perros y gatos de referencias distintas en una imagen.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_009",
+      "name": "Añade una mascota ausente a una fotografía familiar",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: añade una mascota ausente a una fotografía familiar.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_010",
+      "name": "Retrato conmemorativo respetuoso de una mascota fallecida",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato conmemorativo respetuoso de una mascota fallecida.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_011",
+      "name": "Retrato de cachorro conservando proporciones propias de su edad",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de cachorro conservando proporciones propias de su edad.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_012",
+      "name": "Retrato de mascota adulta sin rejuvenecer ni cambiar rasgos",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de mascota adulta sin rejuvenecer ni cambiar rasgos.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_013",
+      "name": "Fotografía de mascota con fondo navideño realista",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: fotografía de mascota con fondo navideño realista.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_014",
+      "name": "Mascota en retrato de cumpleaños con decoración discreta",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: mascota en retrato de cumpleaños con decoración discreta.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_015",
+      "name": "Mascota en sesión otoñal con hojas y luz natural",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: mascota en sesión otoñal con hojas y luz natural.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_016",
+      "name": "Mascota en playa con escala y sombras coherentes",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: mascota en playa con escala y sombras coherentes.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_017",
+      "name": "Mascota en jardín con profundidad de campo natural",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: mascota en jardín con profundidad de campo natural.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_018",
+      "name": "Retrato de mascota estilo editorial de revista",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de mascota estilo editorial de revista.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_019",
+      "name": "Retrato de mascota en blanco y negro documental",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de mascota en blanco y negro documental.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_020",
+      "name": "Fotografía macro de ojos y nariz de mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: fotografía macro de ojos y nariz de mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_021",
+      "name": "Retrato de mascota con accesorios sin ocultar su identidad",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de mascota con accesorios sin ocultar su identidad.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_022",
+      "name": "Crea una tarjeta de identificación visual para mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una tarjeta de identificación visual para mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_023",
+      "name": "Diseña póster personalizado con nombre y retrato de mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña póster personalizado con nombre y retrato de mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_024",
+      "name": "Crea una ilustración 3D de mascota manteniendo sus marcas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una ilustración 3d de mascota manteniendo sus marcas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_025",
+      "name": "Convierte una mascota en figura coleccionable de vinilo",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: convierte una mascota en figura coleccionable de vinilo.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_026",
+      "name": "Diseña una figura tipo Funko de perro desde su foto",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña una figura tipo funko de perro desde su foto.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_027",
+      "name": "Diseña una figura tipo Funko de gato desde su foto",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña una figura tipo funko de gato desde su foto.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_028",
+      "name": "Crea una miniatura 3D de mascota con postura reconocible",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una miniatura 3d de mascota con postura reconocible.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_029",
+      "name": "Diseña un busto 3D de mascota desde varias referencias",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña un busto 3d de mascota desde varias referencias.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_030",
+      "name": "Prepara una mascota para escultura 3D con rasgos anatómicos fieles",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: prepara una mascota para escultura 3d con rasgos anatómicos fieles.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_031",
+      "name": "Crea una composición de mascota con su juguete favorito",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una composición de mascota con su juguete favorito.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_032",
+      "name": "Retrato de dos mascotas mirando a cámara sin duplicarlas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: retrato de dos mascotas mirando a cámara sin duplicarlas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_033",
+      "name": "Reúne mascotas de distintas edades en una foto grupal",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: reúne mascotas de distintas edades en una foto grupal.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_034",
+      "name": "Crea una escena de mascotas jugando con anatomía correcta",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una escena de mascotas jugando con anatomía correcta.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_035",
+      "name": "Crea una fotografía de mascotas descansando juntas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una fotografía de mascotas descansando juntas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_036",
+      "name": "Añade una mascota a una escena interior respetando iluminación",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: añade una mascota a una escena interior respetando iluminación.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_037",
+      "name": "Integra una mascota en una fotografía exterior con sombras correctas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: integra una mascota en una fotografía exterior con sombras correctas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_038",
+      "name": "Cambia únicamente el fondo y conserva íntegra la mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: cambia únicamente el fondo y conserva íntegra la mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_039",
+      "name": "Mejora nitidez y exposición sin alterar rasgos del animal",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: mejora nitidez y exposición sin alterar rasgos del animal.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_040",
+      "name": "Elimina objetos del fondo sin modificar el pelaje",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: elimina objetos del fondo sin modificar el pelaje.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_041",
+      "name": "Corrige ojos rojos o reflejos manteniendo el color real de ojos",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: corrige ojos rojos o reflejos manteniendo el color real de ojos.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_042",
+      "name": "Repara una foto antigua de mascota sin inventar marcas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: repara una foto antigua de mascota sin inventar marcas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_043",
+      "name": "Crea una secuencia de retratos de la misma mascota en distintos fondos",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una secuencia de retratos de la misma mascota en distintos fondos.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_044",
+      "name": "Diseña calendario anual con retratos de una mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña calendario anual con retratos de una mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_045",
+      "name": "Crea una invitación de cumpleaños protagonizada por la mascota",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una invitación de cumpleaños protagonizada por la mascota.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_046",
+      "name": "Diseña una etiqueta para alimento o accesorios de mascotas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña una etiqueta para alimento o accesorios de mascotas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_047",
+      "name": "Crea una ficha de adopción con foto y campos editables",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una ficha de adopción con foto y campos editables.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_048",
+      "name": "Diseña un anuncio de mascota perdida con datos verificables",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: diseña un anuncio de mascota perdida con datos verificables.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_049",
+      "name": "Crea una composición de varias mascotas con nombres identificados",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: crea una composición de varias mascotas con nombres identificados.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_050",
+      "name": "Genera una guía visual de poses para fotografiar mascotas",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: genera una guía visual de poses para fotografiar mascotas.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-pet-identity-studio_051",
+      "name": "Prepara referencias ortogonales de mascota para modelado 3D",
+      "cat": "Mascotas",
+      "prompt": "Objetivo: prepara referencias ortogonales de mascota para modelado 3d.\n\nÁREA: Mascotas.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    }
+  ]
+}

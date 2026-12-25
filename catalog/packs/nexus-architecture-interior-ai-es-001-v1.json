@@ -1,0 +1,190 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-architecture-interior-ai-es-001",
+  "name": "Nexus Architecture & Interior AI · Arquitectura e interiores",
+  "author": "PIPOX.LAB / IA",
+  "source": "Colección original especializada para PromptVault Nexus.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nexus-architecture-interior-ai_001",
+      "name": "Visualiza una fachada residencial desde un croquis",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza una fachada residencial desde un croquis.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_002",
+      "name": "Convierte un plano 2D en una propuesta de distribución 3D",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: convierte un plano 2d en una propuesta de distribución 3d.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_003",
+      "name": "Diseña una cocina americana en espacio compacto",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña una cocina americana en espacio compacto.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_004",
+      "name": "Propón una ampliación de vivienda con integración estructural visual",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: propón una ampliación de vivienda con integración estructural visual.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_005",
+      "name": "Diseña una sala de estar Japandi con materiales naturales",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña una sala de estar japandi con materiales naturales.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_006",
+      "name": "Diseña dormitorio pequeño con almacenamiento eficiente",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña dormitorio pequeño con almacenamiento eficiente.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_007",
+      "name": "Visualiza baño moderno con revestimientos especificados",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza baño moderno con revestimientos especificados.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_008",
+      "name": "Crea propuesta de iluminación interior por capas",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: crea propuesta de iluminación interior por capas.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_009",
+      "name": "Amuebla una habitación vacía respetando puertas y ventanas",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: amuebla una habitación vacía respetando puertas y ventanas.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_010",
+      "name": "Cambia materiales sin alterar geometría arquitectónica",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: cambia materiales sin alterar geometría arquitectónica.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_011",
+      "name": "Propón tres distribuciones para un espacio rectangular",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: propón tres distribuciones para un espacio rectangular.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_012",
+      "name": "Diseña quincho techado con zona de comedor",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña quincho techado con zona de comedor.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_013",
+      "name": "Visualiza terraza rural con materiales de bajo mantenimiento",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza terraza rural con materiales de bajo mantenimiento.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_014",
+      "name": "Crea fachada contemporánea para vivienda de un piso",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: crea fachada contemporánea para vivienda de un piso.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_015",
+      "name": "Diseña oficina doméstica ergonómica en espacio reducido",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña oficina doméstica ergonómica en espacio reducido.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_016",
+      "name": "Visualiza local comercial con circulación clara",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza local comercial con circulación clara.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_017",
+      "name": "Diseña recepción profesional con identidad de marca",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña recepción profesional con identidad de marca.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_018",
+      "name": "Crea moodboard de materiales y paleta arquitectónica",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: crea moodboard de materiales y paleta arquitectónica.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_019",
+      "name": "Propón iluminación natural para una vivienda",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: propón iluminación natural para una vivienda.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_020",
+      "name": "Visualiza jardín de bajo consumo hídrico",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza jardín de bajo consumo hídrico.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_021",
+      "name": "Diseña mobiliario modular para almacenamiento",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña mobiliario modular para almacenamiento.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_022",
+      "name": "Crea plano amoblado con cotas editables indicadas",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: crea plano amoblado con cotas editables indicadas.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_023",
+      "name": "Genera vistas frontal, lateral y superior de un mueble",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: genera vistas frontal, lateral y superior de un mueble.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_024",
+      "name": "Diseña repisa flotante con soportes ocultos conceptuales",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña repisa flotante con soportes ocultos conceptuales.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_025",
+      "name": "Visualiza una mesa de centro de madera artesanal",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza una mesa de centro de madera artesanal.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_026",
+      "name": "Crea propuesta de espejo decorativo con marco de madera",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: crea propuesta de espejo decorativo con marco de madera.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_027",
+      "name": "Diseña distribución de departamento pequeño",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: diseña distribución de departamento pequeño.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_028",
+      "name": "Visualiza una vivienda rural integrada al paisaje",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: visualiza una vivienda rural integrada al paisaje.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_029",
+      "name": "Compara acabados de piso y muro en la misma escena",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: compara acabados de piso y muro en la misma escena.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-architecture-interior-ai_030",
+      "name": "Prepara presentación de concepto arquitectónico con vistas y materiales",
+      "cat": "Arquitectura e interiores",
+      "prompt": "Objetivo: prepara presentación de concepto arquitectónico con vistas y materiales.\n\nÁREA: Arquitectura e interiores.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    }
+  ]
+}

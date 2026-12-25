@@ -1,0 +1,250 @@
+{
+  "schema": "promptvault-pack-v1",
+  "id": "nexus-human-identity-studio-es-001",
+  "name": "Nexus Human Identity Studio · Identidad facial y composición grupal",
+  "author": "PIPOX.LAB / IA",
+  "source": "Colección original especializada para PromptVault Nexus.",
+  "license": "Uso en PromptVault",
+  "prompts": [
+    {
+      "id": "nexus-human-identity-studio_001",
+      "name": "Combina dos fotografías para añadir una persona a una foto grupal",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: combina dos fotografías para añadir una persona a una foto grupal.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_002",
+      "name": "Añade una persona ausente a una fotografía familiar",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: añade una persona ausente a una fotografía familiar.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_003",
+      "name": "Reúne personas de distintas fotografías en una sola escena",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: reúne personas de distintas fotografías en una sola escena.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_004",
+      "name": "Integra una persona fallecida en una fotografía familiar con respeto",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: integra una persona fallecida en una fotografía familiar con respeto.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_005",
+      "name": "Añade una persona al extremo izquierdo conservando composición",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: añade una persona al extremo izquierdo conservando composición.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_006",
+      "name": "Añade una persona al fondo sin ocultar a los sujetos principales",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: añade una persona al fondo sin ocultar a los sujetos principales.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_007",
+      "name": "Integra una persona sentada en una fotografía de grupo",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: integra una persona sentada en una fotografía de grupo.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_008",
+      "name": "Crea retrato de pareja a partir de dos fotografías separadas",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea retrato de pareja a partir de dos fotografías separadas.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_009",
+      "name": "Crea fotografía de hermanos desde referencias individuales",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea fotografía de hermanos desde referencias individuales.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_010",
+      "name": "Reúne tres generaciones familiares en una imagen natural",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: reúne tres generaciones familiares en una imagen natural.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_011",
+      "name": "Combina retratos individuales en una foto de graduación grupal",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: combina retratos individuales en una foto de graduación grupal.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_012",
+      "name": "Preserva identidad facial al cambiar vestuario",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: preserva identidad facial al cambiar vestuario.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_013",
+      "name": "Preserva identidad facial al cambiar escenario",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: preserva identidad facial al cambiar escenario.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_014",
+      "name": "Corrige iluminación facial sin modificar rasgos",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: corrige iluminación facial sin modificar rasgos.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_015",
+      "name": "Restaura fotografía antigua conservando identidad",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: restaura fotografía antigua conservando identidad.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_016",
+      "name": "Mejora nitidez de rostro sin suavizado artificial",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: mejora nitidez de rostro sin suavizado artificial.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_017",
+      "name": "Ajusta expresión de forma sutil sin cambiar identidad",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: ajusta expresión de forma sutil sin cambiar identidad.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_018",
+      "name": "Cambia solo el fondo de un retrato",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: cambia solo el fondo de un retrato.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_019",
+      "name": "Corrige perspectiva y escala de una persona añadida",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: corrige perspectiva y escala de una persona añadida.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_020",
+      "name": "Integra sombras de contacto para composición realista",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: integra sombras de contacto para composición realista.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_021",
+      "name": "Ajusta altura relativa de personas según referencias",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: ajusta altura relativa de personas según referencias.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_022",
+      "name": "Conserva diferencias naturales de edad entre familiares",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: conserva diferencias naturales de edad entre familiares.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_023",
+      "name": "Crea retrato profesional a partir de una selfie",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea retrato profesional a partir de una selfie.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_024",
+      "name": "Crea fotografía de perfil laboral sin cambiar facciones",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea fotografía de perfil laboral sin cambiar facciones.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_025",
+      "name": "Crea retrato editorial con identidad bloqueada",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea retrato editorial con identidad bloqueada.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_026",
+      "name": "Crea retrato de pareja en estilo analógico",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea retrato de pareja en estilo analógico.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_027",
+      "name": "Reúne amigos de varias fotografías en una escena",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: reúne amigos de varias fotografías en una escena.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_028",
+      "name": "Añade una persona a una fotografía de evento",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: añade una persona a una fotografía de evento.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_029",
+      "name": "Crea composición familiar horizontal para impresión",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea composición familiar horizontal para impresión.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_030",
+      "name": "Crea composición vertical para historia de redes",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea composición vertical para historia de redes.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_031",
+      "name": "Mantén exactamente el número de personas indicado",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: mantén exactamente el número de personas indicado.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_032",
+      "name": "Evita duplicar rostros al fusionar referencias",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: evita duplicar rostros al fusionar referencias.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_033",
+      "name": "Respeta peinados, gafas y rasgos distintivos",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: respeta peinados, gafas y rasgos distintivos.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_034",
+      "name": "Conserva tono y textura de piel realistas",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: conserva tono y textura de piel realistas.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_035",
+      "name": "Ajusta ropa y postura sin alterar el rostro",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: ajusta ropa y postura sin alterar el rostro.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_036",
+      "name": "Crea una foto de recuerdo con varias generaciones",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: crea una foto de recuerdo con varias generaciones.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_037",
+      "name": "Reubica a una persona dentro del encuadre sin cambiar su rostro",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: reubica a una persona dentro del encuadre sin cambiar su rostro.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_038",
+      "name": "Integra una persona en interior con luz cálida coherente",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: integra una persona en interior con luz cálida coherente.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_039",
+      "name": "Integra una persona en exterior con luz solar coherente",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: integra una persona en exterior con luz solar coherente.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    },
+    {
+      "id": "nexus-human-identity-studio_040",
+      "name": "Audita una composición y señala diferencias de identidad",
+      "cat": "Personas e identidad",
+      "prompt": "Objetivo: audita una composición y señala diferencias de identidad.\n\nÁREA: Personas e identidad.\nINSTRUCCIONES:\n- Analiza primero todas las referencias, medidas, requisitos y restricciones proporcionados.\n- No inventes datos ausentes. Marca la información faltante como [POR DEFINIR].\n- Conserva identidad, proporciones, geometría y características que el usuario solicite mantener.\n- Explica las decisiones técnicas y creativas de forma ordenada, indicando supuestos y límites.\n- Si se trata de un archivo técnico, distingue entre lo que puede verificarse y lo que requiere prueba en el software o equipo real.\n- Prioriza seguridad, funcionalidad, legibilidad, mantenibilidad y resultado reproducible.\n\nENTREGA:\nPresenta una solución paso a paso, parámetros o especificaciones cuando correspondan, comprobaciones finales y posibles ajustes. Si el usuario aporta un archivo o imagen, trabaja únicamente con la información visible o verificable y no afirmes haber generado un STL, 3MF, render o archivo editable si no se ha creado realmente."
+    }
+  ]
+}
