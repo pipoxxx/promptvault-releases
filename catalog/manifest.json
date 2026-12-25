@@ -1080,6 +1080,14 @@
       "count": 73,
       "size": 131104,
       "sha256": "efcb100ee12bd2fdea9317b8034d57aacc2e5edb51c37f78af6f2e6471a76f69"
+    },
+    {
+      "id": "nexus-human-identity-studio-v2-es-001",
+      "name": "Nexus Human Identity Studio V2 · Retrato, identidad y composición",
+      "version": 2,
+      "count": 64,
+      "size": 106045,
+      "sha256": "945b4f9f9a1e2c1104d7605cb3a8684d6d5bb009e3893a233fccb4ae17b2d4c3"
     }
   ]
 }
