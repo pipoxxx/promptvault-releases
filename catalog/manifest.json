@@ -1088,6 +1088,14 @@
       "count": 64,
       "size": 106045,
       "sha256": "945b4f9f9a1e2c1104d7605cb3a8684d6d5bb009e3893a233fccb4ae17b2d4c3"
+    },
+    {
+      "id": "nexus-viral-trends-studio-v2-es-001",
+      "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
+      "version": 2,
+      "count": 60,
+      "size": 124895,
+      "sha256": "fb29c1f8dc12033ea11f00534ce0c68474e27310bd4be3f614bcc4c6fd02bbb8"
     }
   ]
 }
