@@ -1096,6 +1096,14 @@
       "count": 60,
       "size": 124895,
       "sha256": "fb29c1f8dc12033ea11f00534ce0c68474e27310bd4be3f614bcc4c6fd02bbb8"
+    },
+    {
+      "id": "nexus-3d-production-engineering-lab-v3-es-001",
+      "name": "Nexus 3D Production Engineering Lab V3 · Acabado, control y fabricación",
+      "version": 3,
+      "count": 64,
+      "size": 99465,
+      "sha256": "3f7d75c3d247ef65b8057c2f40be91d071fd658fec455d861b1a4869fd820c2b"
     }
   ]
 }
