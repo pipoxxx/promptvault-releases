@@ -976,6 +976,14 @@
       "count": 50,
       "size": 113959,
       "sha256": "945d5542d3d8b774fb30354a9a3b8b79e20662e4e5a21d72bf858ab9c173078b"
+    },
+    {
+      "id": "nexus-viral-trends-studio-es-001",
+      "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
+      "version": 1,
+      "count": 194,
+      "size": 276470,
+      "sha256": "e398193352c659d0a57d33a4463399eb6ea7a86bbd242bc4a8a64596d583f8e3"
     }
   ]
 }
