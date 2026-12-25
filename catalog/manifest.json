@@ -984,6 +984,46 @@
       "count": 194,
       "size": 276470,
       "sha256": "e398193352c659d0a57d33a4463399eb6ea7a86bbd242bc4a8a64596d583f8e3"
+    },
+    {
+      "id": "nexus-authentic-editorial-lab-es-001",
+      "name": "Nexus Authentic Editorial Lab · Retrato y fotografía humana",
+      "version": 1,
+      "count": 30,
+      "size": 47371,
+      "sha256": "3a4d4cab3f8e018ad6485aaa6e5112be69a6e6f7f6626ef5df6f23d92448d15b"
+    },
+    {
+      "id": "nexus-social-storytelling-lab-es-001",
+      "name": "Nexus Social Storytelling Lab · Contenido para redes",
+      "version": 1,
+      "count": 30,
+      "size": 47583,
+      "sha256": "beb0d95e04588388a007f05f9ded13f1ebe7e93ba282913765ca1fefcbcf17e7"
+    },
+    {
+      "id": "nexus-brand-design-lab-es-001",
+      "name": "Nexus Brand & Design Lab · Identidad y publicidad",
+      "version": 1,
+      "count": 30,
+      "size": 46979,
+      "sha256": "8c167076843c66985adca53c51613a5c24e435c18e9860391aa177399fbaf7ec"
+    },
+    {
+      "id": "nexus-ai-workflow-studio-es-001",
+      "name": "Nexus AI Workflow Studio · Productividad y asistentes",
+      "version": 1,
+      "count": 30,
+      "size": 47791,
+      "sha256": "a79a03041a71373b6cb24b9fa4adf98eac5f87e1d468c11669a35d1cd8f3dd3c"
+    },
+    {
+      "id": "nexus-cinema-motion-lab-es-001",
+      "name": "Nexus Cinema & Motion Lab · Cine, VFX y video",
+      "version": 1,
+      "count": 30,
+      "size": 47250,
+      "sha256": "c38073b7b511390901140c7dc760ae72fcc2d23e275cc8b2cce98ee71a1e4648"
     }
   ]
 }
