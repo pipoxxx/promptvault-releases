@@ -1064,6 +1064,14 @@
       "count": 30,
       "size": 38136,
       "sha256": "d5ea9b24651383dab134fa232e9f9529d585a0171de288a843ab2e1cd456b815"
+    },
+    {
+      "id": "nexus-3d-professional-lab-v2-es-001",
+      "name": "Nexus 3D Professional Lab V2 · Ingeniería, modelado y fabricación",
+      "version": 2,
+      "count": 63,
+      "size": 92266,
+      "sha256": "124ef829e9ed4fcf16b8abbfd78666b47267114b2fc9e0d143f235529a759763"
     }
   ]
 }
