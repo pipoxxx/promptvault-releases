@@ -1072,6 +1072,14 @@
       "count": 63,
       "size": 92266,
       "sha256": "124ef829e9ed4fcf16b8abbfd78666b47267114b2fc9e0d143f235529a759763"
+    },
+    {
+      "id": "nexus-pet-identity-studio-v2-es-001",
+      "name": "Nexus Pet Identity Studio V2 · Identidad y composición avanzada",
+      "version": 2,
+      "count": 73,
+      "size": 131104,
+      "sha256": "efcb100ee12bd2fdea9317b8034d57aacc2e5edb51c37f78af6f2e6471a76f69"
     }
   ]
 }
