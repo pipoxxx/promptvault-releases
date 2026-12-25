@@ -1024,6 +1024,46 @@
       "count": 30,
       "size": 47250,
       "sha256": "c38073b7b511390901140c7dc760ae72fcc2d23e275cc8b2cce98ee71a1e4648"
+    },
+    {
+      "id": "nexus-3d-professional-lab-es-001",
+      "name": "Nexus 3D Professional Lab · Modelado, STL, 3MF y laminado",
+      "version": 1,
+      "count": 60,
+      "size": 74728,
+      "sha256": "955fd37276d4beb82694aeae4d4e240c26d34e12b264496fb689a96dfc3784c2"
+    },
+    {
+      "id": "nexus-pet-identity-studio-es-001",
+      "name": "Nexus Pet Identity Studio · Identidad, retratos y composición animal",
+      "version": 1,
+      "count": 51,
+      "size": 62995,
+      "sha256": "26b69b27bdc2d2a593d02866d56c7b66615eaddfa484fb97a09ea98b54377b07"
+    },
+    {
+      "id": "nexus-human-identity-studio-es-001",
+      "name": "Nexus Human Identity Studio · Identidad facial y composición grupal",
+      "version": 1,
+      "count": 40,
+      "size": 50185,
+      "sha256": "b6cb7fa1f7d718c9b3cf7b4ed2e4272dfa0517664bdae60c577135c42f950eaa"
+    },
+    {
+      "id": "nexus-commercial-product-photo-es-001",
+      "name": "Nexus Commercial Product Photo · Catálogo y fotografía comercial",
+      "version": 1,
+      "count": 30,
+      "size": 37812,
+      "sha256": "3f4f1c5225ab690c85f59c69064c7377c8472985354ba51dfd180e3fc52b0224"
+    },
+    {
+      "id": "nexus-architecture-interior-ai-es-001",
+      "name": "Nexus Architecture & Interior AI · Arquitectura e interiores",
+      "version": 1,
+      "count": 30,
+      "size": 38136,
+      "sha256": "d5ea9b24651383dab134fa232e9f9529d585a0171de288a843ab2e1cd456b815"
     }
   ]
 }
