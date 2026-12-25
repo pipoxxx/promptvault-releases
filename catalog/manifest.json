@@ -968,6 +968,14 @@
       "count": 100,
       "size": 94506,
       "sha256": "617f2ec178e91308843577f18e17c39d5683d0b0352d7efabe4e69d4e5ad57ac"
+    },
+    {
+      "id": "nexus-group-composition-studio-es-001",
+      "name": "Nexus Group Composition Studio · 50 en español",
+      "version": 1,
+      "count": 50,
+      "size": 113959,
+      "sha256": "945d5542d3d8b774fb30354a9a3b8b79e20662e4e5a21d72bf858ab9c173078b"
     }
   ]
 }
