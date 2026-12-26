@@ -1112,14 +1112,14 @@
       "count": 10,
       "size": 9308,
       "sha256": "555dbae3b5415f9d2ae75eb4246018e4956bf29a5c2b0b452d8b75438021e967"
+    },
+    {
+      "id": "nexus-pet-story-studio-es-001",
+      "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
+      "version": 1,
+      "count": 30,
+      "size": 54944,
+      "sha256": "9e455eb3cbad1ba49bb1770fb1e50623c0de3ef8d358f7064a0fa3e954219610"
     }
   ]
-}
-{
-  "id": "nexus-pet-story-studio-es-001",
-  "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
-  "version": 1,
-  "count": 30,
-  "size": 54944,
-  "sha256": "9e455eb3cbad1ba49bb1770fb1e50623c0de3ef8d358f7064a0fa3e954219610"
 }
