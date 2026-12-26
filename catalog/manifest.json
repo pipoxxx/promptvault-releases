@@ -1104,6 +1104,14 @@
       "count": 64,
       "size": 99465,
       "sha256": "3f7d75c3d247ef65b8057c2f40be91d071fd658fec455d861b1a4869fd820c2b"
+    },
+    {
+      "id": "nexus-3d-reverse-engineering-lab-es-001",
+      "name": "Nexus 3D Scan-to-CAD & Reverse Engineering Lab · Escaneo, CAD y reconstrucción",
+      "version": 1,
+      "count": 10,
+      "size": 9308,
+      "sha256": "555dbae3b5415f9d2ae75eb4246018e4956bf29a5c2b0b452d8b75438021e967"
     }
   ]
 }
