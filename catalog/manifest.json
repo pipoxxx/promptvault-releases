@@ -1115,3 +1115,11 @@
     }
   ]
 }
+{
+  "id": "nexus-pet-story-studio-es-001",
+  "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
+  "version": 1,
+  "count": 30,
+  "size": 54944,
+  "sha256": "9e455eb3cbad1ba49bb1770fb1e50623c0de3ef8d358f7064a0fa3e954219610"
+}
