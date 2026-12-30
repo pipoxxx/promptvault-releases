@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-categories-v1",
-  "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-30T16:26:48.612Z",
+  "catalogVersion": "1.0.3",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
   "totalOriginalCategories": 144,
   "themes": [
     "animals",
@@ -46,7 +46,8 @@
         "nexus-mega3-print-es-001",
         "nexus-mega4-collectibles-es-001",
         "nexus-mega5-3d-es-001"
-      ]
+      ],
+      "prompts": 4121
     },
     {
       "name": "Perspectivas imposibles y efectos ópticos",
@@ -62,7 +63,8 @@
         "nexus-mega5-illusion-es-001",
         "nexus-mega5-perspective-es-001",
         "nexus-optical-perspectives-es-001"
-      ]
+      ],
+      "prompts": 3157
     },
     {
       "name": "Pet Studio · Mascotas",
@@ -79,7 +81,8 @@
         "nexus-pet-ultimate-es-001",
         "nexus-photography-pro-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 2648
     },
     {
       "name": "Escenas de cine",
@@ -95,7 +98,8 @@
         "nexus-expansion2-vfx-es-001",
         "nexus-mega3-cinematic-es-001",
         "nexus-mega5-cinematic-es-001"
-      ]
+      ],
+      "prompts": 2254
     },
     {
       "name": "Video y animación",
@@ -110,7 +114,8 @@
         "nexus-mega4-video-es-001",
         "nexus-starter-es-001",
         "nexus-video-studio-es-001"
-      ]
+      ],
+      "prompts": 2243
     },
     {
       "name": "Transferencias",
@@ -123,7 +128,8 @@
         "nexus-identity-transfer-es-001",
         "nexus-mega4-transformation-es-001",
         "nexus-mega5-transfer-es-001"
-      ]
+      ],
+      "prompts": 1796
     },
     {
       "name": "Redes sociales y negocios",
@@ -138,7 +144,8 @@
         "nexus-mega5-viral-es-001",
         "nexus-productivity-business-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 1734
     },
     {
       "name": "3D, CGI y surrealismo",
@@ -155,7 +162,8 @@
         "nexus-fantasy-world-es-001",
         "nexus-mega3-fusion-es-001",
         "nexus-mega5-miniature-es-001"
-      ]
+      ],
+      "prompts": 1729
     },
     {
       "name": "Continuidad e identidad",
@@ -167,7 +175,8 @@
         "nexus-mega3-character-es-001",
         "nexus-mega4-identity-es-001",
         "nexus-mega5-reference-es-001"
-      ]
+      ],
+      "prompts": 1706
     },
     {
       "name": "Fotografía",
@@ -183,7 +192,8 @@
         "nexus-expansion2-photo-es-001",
         "nexus-mega4-hyperrealism-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 1697
     },
     {
       "name": "Edición de precisión",
@@ -197,7 +207,8 @@
         "nexus-mega3-edit-es-001",
         "nexus-precision-edit-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 1466
     },
     {
       "name": "Fotografía de producto",
@@ -212,7 +223,8 @@
         "nexus-mega4-advertising-es-001",
         "nexus-photography-pro-es-001",
         "nexus-precision-edit-es-001"
-      ]
+      ],
+      "prompts": 1222
     },
     {
       "name": "Iluminación y efectos",
@@ -225,7 +237,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-images-es-001",
         "nexus-mega4-experiments-es-001"
-      ]
+      ],
+      "prompts": 702
     },
     {
       "name": "Fantasía e historia",
@@ -237,7 +250,8 @@
         "nexus-creative-images-es-001",
         "nexus-expansion-fantasy-es-001",
         "nexus-fantasy-world-es-001"
-      ]
+      ],
+      "prompts": 686
     },
     {
       "name": "Retratos y selfis",
@@ -250,7 +264,8 @@
         "nexus-creative-photo-v2-es-001",
         "nexus-expansion-portrait-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 670
     },
     {
       "name": "Ciencia ficción y tecnología",
@@ -262,7 +277,8 @@
         "nexus-expansion-future-es-001",
         "nexus-fantasy-world-es-001",
         "nexus-scifi-future-tech-es-001"
-      ]
+      ],
+      "prompts": 662
     },
     {
       "name": "Materiales y texturas",
@@ -276,7 +292,8 @@
         "nexus-creative-photo-v2-es-001",
         "nexus-mega7-materials-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 656
     },
     {
       "name": "Edición y restauración",
@@ -287,7 +304,8 @@
         "nexus-core-base-es-002",
         "nexus-expansion2-restore-es-001",
         "nexus-precision-edit-es-001"
-      ]
+      ],
+      "prompts": 650
     },
     {
       "name": "Ilustración y arte digital",
@@ -299,7 +317,8 @@
         "nexus-creative-experimental-es-001",
         "nexus-creative-images-es-001",
         "nexus-mega3-experimental-es-001"
-      ]
+      ],
+      "prompts": 637
     },
     {
       "name": "Pintura y estilos artísticos",
@@ -310,7 +329,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-experimental-es-001",
         "nexus-mega5-art-es-001"
-      ]
+      ],
+      "prompts": 593
     },
     {
       "name": "Familia y recuerdos",
@@ -321,7 +341,8 @@
         "nexus-creative-photo-v2-es-001",
         "nexus-expansion-couple-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 581
     },
     {
       "name": "Publicidad",
@@ -332,7 +353,8 @@
         "nexus-core-base-es-004",
         "nexus-mega3-pro-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 570
     },
     {
       "name": "Prompt Engineering",
@@ -343,7 +365,8 @@
         "nexus-core-base-es-004",
         "nexus-productivity-business-es-001",
         "nexus-prompt-engineering-pro-es-001"
-      ]
+      ],
+      "prompts": 558
     },
     {
       "name": "Arquitectura e ingeniería",
@@ -351,7 +374,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-arch-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Diseño automotriz",
@@ -359,7 +383,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-auto-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Eventos y escenografía",
@@ -367,7 +392,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-events-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Moda y diseño textil",
@@ -375,7 +401,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-fashion-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Tecnología futura",
@@ -383,7 +410,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-future-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Cartografía y geografía",
@@ -391,7 +419,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-maps-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Naturaleza y ecosistemas",
@@ -399,7 +428,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-nature-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Visualización científica",
@@ -407,7 +437,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-science-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Deporte y biomecánica",
@@ -415,7 +446,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-sports-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Diseño UX/UI",
@@ -423,7 +455,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega6-ui-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Realismo comercial",
@@ -431,7 +464,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-commercial-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Escenarios realistas",
@@ -439,7 +473,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-environments-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Anatomía y detalle humano",
@@ -447,7 +482,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-human-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Hiperrealismo",
@@ -455,7 +491,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-hyperrealism-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Iluminación física",
@@ -463,7 +500,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-lighting-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Fotografía macro",
@@ -471,7 +509,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-macro-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Microdetalles y superficies",
@@ -479,7 +518,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-microdetail-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Óptica y lentes",
@@ -487,7 +527,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-optics-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Renderizado fotorrealista",
@@ -495,7 +536,8 @@
       "promptCount": 500,
       "collections": [
         "nexus-mega7-rendering-es-001"
-      ]
+      ],
+      "prompts": 500
     },
     {
       "name": "Hogar, interiores y viajes",
@@ -510,7 +552,8 @@
         "nexus-design-3d-es-001",
         "nexus-photography-pro-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 277
     },
     {
       "name": "Arte y personajes",
@@ -523,7 +566,8 @@
         "nexus-creative-experimental-es-001",
         "nexus-creative-images-es-001",
         "nexus-fantasy-world-es-001"
-      ]
+      ],
+      "prompts": 253
     },
     {
       "name": "Naturaleza y espacio",
@@ -536,7 +580,8 @@
         "nexus-creative-photo-v2-es-001",
         "nexus-fantasy-world-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 231
     },
     {
       "name": "Manualidades y técnicas",
@@ -549,7 +594,8 @@
         "nexus-creative-experimental-es-001",
         "nexus-design-3d-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 217
     },
     {
       "name": "Análisis de datos",
@@ -559,7 +605,8 @@
         "nexus-ai-productivity-es-001",
         "nexus-productivity-business-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 210
     },
     {
       "name": "Diseño e identidad visual",
@@ -573,7 +620,8 @@
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 206
     },
     {
       "name": "Carteles y diseño impreso",
@@ -586,7 +634,8 @@
         "nexus-creative-experimental-es-001",
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 205
     },
     {
       "name": "Juguetes y coleccionables",
@@ -599,7 +648,8 @@
         "nexus-core-base-es-003",
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 195
     },
     {
       "name": "Tipografía y efectos de texto",
@@ -610,7 +660,8 @@
         "nexus-creative-experimental-es-001",
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 178
     },
     {
       "name": "Sports & Fitness Studio",
@@ -619,7 +670,8 @@
       "collections": [
         "nexus-core-base-es-003",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 175
     },
     {
       "name": "Educación visual",
@@ -631,7 +683,8 @@
         "nexus-productivity-business-es-001",
         "nexus-professional-design-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 166
     },
     {
       "name": "Productividad personal",
@@ -641,7 +694,8 @@
         "nexus-ai-productivity-es-001",
         "nexus-productivity-business-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 160
     },
     {
       "name": "Envases y maquetas",
@@ -652,7 +706,8 @@
         "nexus-core-base-es-004",
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 151
     },
     {
       "name": "Comida y bebidas",
@@ -663,7 +718,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-photo-v2-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 150
     },
     {
       "name": "Moda y estilo editorial",
@@ -676,7 +732,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-photo-v2-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 122
     },
     {
       "name": "Interfaces y tecnología",
@@ -687,7 +744,8 @@
         "nexus-core-base-es-004",
         "nexus-design-3d-es-001",
         "nexus-professional-design-es-001"
-      ]
+      ],
+      "prompts": 122
     },
     {
       "name": "Visualización técnica",
@@ -697,7 +755,8 @@
         "nexus-3d-maker-es-001",
         "nexus-core-base-es-003",
         "nexus-design-3d-es-001"
-      ]
+      ],
+      "prompts": 120
     },
     {
       "name": "Marketing estratégico",
@@ -707,7 +766,8 @@
         "nexus-ai-productivity-es-001",
         "nexus-productivity-business-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 110
     },
     {
       "name": "Comercio exterior y logística",
@@ -717,7 +777,8 @@
         "nexus-ai-productivity-es-001",
         "nexus-productivity-business-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 110
     },
     {
       "name": "Desarrollo y programación",
@@ -727,7 +788,8 @@
         "nexus-ai-productivity-es-001",
         "nexus-productivity-business-es-001",
         "nexus-starter-es-001"
-      ]
+      ],
+      "prompts": 110
     },
     {
       "name": "Mapas y cartografía creativa",
@@ -737,7 +799,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-images-es-001",
         "nexus-fantasy-world-es-001"
-      ]
+      ],
+      "prompts": 106
     },
     {
       "name": "Planos y gráficos de juego",
@@ -747,7 +810,8 @@
         "nexus-core-base-es-001",
         "nexus-core-base-es-004",
         "nexus-fantasy-world-es-001"
-      ]
+      ],
+      "prompts": 96
     },
     {
       "name": "Vehículos y personalización",
@@ -757,7 +821,8 @@
         "nexus-core-base-es-004",
         "nexus-creative-photo-v2-es-001",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 81
     },
     {
       "name": "Mascotas · Identidad y composición",
@@ -765,7 +830,8 @@
       "promptCount": 73,
       "collections": [
         "nexus-pet-identity-studio-v2-es-001"
-      ]
+      ],
+      "prompts": 73
     },
     {
       "name": "Fotografía profesional",
@@ -774,7 +840,8 @@
       "collections": [
         "nexus-authentic-editorial-lab-es-001",
         "nexus-professional-photography-es-001"
-      ]
+      ],
+      "prompts": 70
     },
     {
       "name": "Impresión 3D · Producción y control de calidad",
@@ -782,7 +849,8 @@
       "promptCount": 64,
       "collections": [
         "nexus-3d-production-engineering-lab-v3-es-001"
-      ]
+      ],
+      "prompts": 64
     },
     {
       "name": "Identidad humana · Retrato y composición",
@@ -790,7 +858,8 @@
       "promptCount": 64,
       "collections": [
         "nexus-human-identity-studio-v2-es-001"
-      ]
+      ],
+      "prompts": 64
     },
     {
       "name": "Impresión 3D profesional",
@@ -798,7 +867,8 @@
       "promptCount": 63,
       "collections": [
         "nexus-3d-professional-lab-v2-es-001"
-      ]
+      ],
+      "prompts": 63
     },
     {
       "name": "Tendencias virales V2",
@@ -806,7 +876,8 @@
       "promptCount": 60,
       "collections": [
         "nexus-viral-trends-studio-v2-es-001"
-      ]
+      ],
+      "prompts": 60
     },
     {
       "name": "Reverse Prompt",
@@ -815,7 +886,8 @@
       "collections": [
         "nexus-core-base-es-004",
         "nexus-prompt-engineering-pro-es-001"
-      ]
+      ],
+      "prompts": 56
     },
     {
       "name": "Libros y storytelling",
@@ -824,7 +896,8 @@
       "collections": [
         "nexus-core-base-es-004",
         "nexus-fantasy-world-es-001"
-      ]
+      ],
+      "prompts": 56
     },
     {
       "name": "Mascotas",
@@ -832,7 +905,8 @@
       "promptCount": 51,
       "collections": [
         "nexus-pet-identity-studio-es-001"
-      ]
+      ],
+      "prompts": 51
     },
     {
       "name": "Composición grupal · Personas y mascotas",
@@ -840,7 +914,8 @@
       "promptCount": 50,
       "collections": [
         "nexus-group-composition-studio-es-001"
-      ]
+      ],
+      "prompts": 50
     },
     {
       "name": "Tatuajes y arte corporal",
@@ -849,7 +924,8 @@
       "collections": [
         "nexus-core-base-es-004",
         "nexus-tattoo-es-001"
-      ]
+      ],
+      "prompts": 46
     },
     {
       "name": "Figuras 3D y coleccionables",
@@ -858,7 +934,8 @@
       "collections": [
         "mascotas-creativas-es-001",
         "nexus-3d-figures-collectibles-es-001"
-      ]
+      ],
+      "prompts": 44
     },
     {
       "name": "Anime y estilos artísticos",
@@ -867,7 +944,8 @@
       "collections": [
         "mascotas-creativas-es-001",
         "nexus-anime-art-styles-es-001"
-      ]
+      ],
+      "prompts": 41
     },
     {
       "name": "Ingeniería de impresión 3D",
@@ -875,7 +953,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-3d-fabrication-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Publicidad y marketing",
@@ -883,7 +962,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-advertising-marketing-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Arquitectura y diseño",
@@ -891,7 +971,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-architecture-design-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Branding y creatividad empresarial",
@@ -899,7 +980,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-branding-business-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Parejas y fotografía emocional",
@@ -907,7 +989,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-couple-emotional-photo-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Fantasía y mundos cinematográficos",
@@ -915,7 +998,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-fantasy-cinematic-worlds-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Gastronomía y fotografía culinaria",
@@ -923,7 +1007,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-gastronomy-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Personas e identidad",
@@ -931,7 +1016,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-human-identity-studio-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Joyería y objetos de lujo",
@@ -939,7 +1025,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-jewelry-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Música y arte discográfico",
@@ -947,7 +1034,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-music-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Packaging y diseño de envases",
@@ -955,7 +1043,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-packaging-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Mascotas: identidad y composición avanzada",
@@ -963,7 +1052,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-pet-composition-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Inmobiliaria y visualización de propiedades",
@@ -971,7 +1061,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-realestate-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Redes sociales",
@@ -979,7 +1070,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-social-media-studio-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Fotografía submarina y océanos",
@@ -987,7 +1079,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-underwater-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Bodas y celebraciones",
@@ -995,7 +1088,8 @@
       "promptCount": 40,
       "collections": [
         "nexus-weddings-es-001"
-      ]
+      ],
+      "prompts": 40
     },
     {
       "name": "Lugares y aventuras",
@@ -1004,7 +1098,8 @@
       "collections": [
         "nexus-core-base-es-002",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 38
     },
     {
       "name": "Ángulos de cámara",
@@ -1015,7 +1110,8 @@
         "nexus-core-base-es-002",
         "nexus-core-base-es-003",
         "nexus-core-base-es-004"
-      ]
+      ],
+      "prompts": 34
     },
     {
       "name": "Música y conciertos",
@@ -1024,7 +1120,8 @@
       "collections": [
         "nexus-core-base-es-004",
         "nexus-photography-pro-es-001"
-      ]
+      ],
+      "prompts": 32
     },
     {
       "name": "IA y productividad",
@@ -1032,7 +1129,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-ai-workflow-studio-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Arquitectura e interiores",
@@ -1040,7 +1138,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-architecture-interior-ai-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Diseño y marca",
@@ -1048,7 +1147,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-brand-design-lab-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Cine y audiovisual",
@@ -1056,7 +1156,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-cinema-motion-lab-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Fotografía comercial",
@@ -1064,7 +1165,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-commercial-product-photo-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Redes sociales y contenido",
@@ -1072,7 +1174,8 @@
       "promptCount": 30,
       "collections": [
         "nexus-social-storytelling-lab-es-001"
-      ]
+      ],
+      "prompts": 30
     },
     {
       "name": "Cinematografía social",
@@ -1080,7 +1183,8 @@
       "promptCount": 27,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 27
     },
     {
       "name": "Mascotas virales",
@@ -1088,7 +1192,8 @@
       "promptCount": 27,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 27
     },
     {
       "name": "Anuncios y campañas",
@@ -1096,7 +1201,8 @@
       "promptCount": 26,
       "collections": [
         "nexus-core-base-es-002"
-      ]
+      ],
+      "prompts": 26
     },
     {
       "name": "Retratos virales",
@@ -1104,7 +1210,8 @@
       "promptCount": 25,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 25
     },
     {
       "name": "Estética retro",
@@ -1112,7 +1219,8 @@
       "promptCount": 24,
       "collections": [
         "nexus-core-base-es-004"
-      ]
+      ],
+      "prompts": 24
     },
     {
       "name": "Producto y comercio",
@@ -1120,7 +1228,8 @@
       "promptCount": 22,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 22
     },
     {
       "name": "Tarjetas y portadas",
@@ -1128,7 +1237,8 @@
       "promptCount": 20,
       "collections": [
         "nexus-core-base-es-001"
-      ]
+      ],
+      "prompts": 20
     },
     {
       "name": "Familia y emociones",
@@ -1136,7 +1246,8 @@
       "promptCount": 19,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 19
     },
     {
       "name": "Viajes y escenas",
@@ -1144,7 +1255,8 @@
       "promptCount": 14,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 14
     },
     {
       "name": "Música y arte gráfico",
@@ -1152,7 +1264,8 @@
       "promptCount": 14,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 14
     },
     {
       "name": "Retro y nostalgia",
@@ -1160,7 +1273,8 @@
       "promptCount": 13,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 13
     },
     {
       "name": "Mundos miniatura",
@@ -1168,7 +1282,8 @@
       "promptCount": 11,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 11
     },
     {
       "name": "Impresión 3D · Escaneo e ingeniería inversa",
@@ -1176,7 +1291,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-3d-reverse-engineering-lab-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Nexus Adventure Story Universe · Adventure Design",
@@ -1184,7 +1300,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-adventure-story-universe-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Nexus Adventure Story Universe · Identity and Cast",
@@ -1192,7 +1309,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-adventure-story-universe-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Nexus Adventure Story Universe · Story and Chapters",
@@ -1200,7 +1318,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-adventure-story-universe-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Nexus Adventure Story Universe · Comic and Image Creation",
@@ -1208,7 +1327,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-adventure-story-universe-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Nexus Adventure Story Universe · Production and Continuity",
@@ -1216,7 +1336,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-adventure-story-universe-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Pet Story Studio · Historias reales",
@@ -1224,7 +1345,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-pet-story-studio-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Pet Story Studio · Continuidad visual",
@@ -1232,7 +1354,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-pet-story-studio-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Pet Story Studio · Video y publicación",
@@ -1240,7 +1363,8 @@
       "promptCount": 10,
       "collections": [
         "nexus-pet-story-studio-es-001"
-      ]
+      ],
+      "prompts": 10
     },
     {
       "name": "Figuras y coleccionables",
@@ -1248,7 +1372,8 @@
       "promptCount": 9,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 9
     },
     {
       "name": "Parejas y vínculos",
@@ -1256,7 +1381,8 @@
       "promptCount": 9,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 9
     },
     {
       "name": "Ciencia y visualización",
@@ -1264,7 +1390,8 @@
       "promptCount": 6,
       "collections": [
         "nexus-core-base-es-004"
-      ]
+      ],
+      "prompts": 6
     },
     {
       "name": "Fotografía de mascotas",
@@ -1272,7 +1399,8 @@
       "promptCount": 5,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 5
     },
     {
       "name": "Composición grupal",
@@ -1280,7 +1408,8 @@
       "promptCount": 4,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 4
     },
     {
       "name": "Fotografía documental",
@@ -1288,7 +1417,8 @@
       "promptCount": 4,
       "collections": [
         "nexus-viral-trends-studio-es-001"
-      ]
+      ],
+      "prompts": 4
     },
     {
       "name": "Fotografía de temporada",
@@ -1296,7 +1426,8 @@
       "promptCount": 2,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 2
     },
     {
       "name": "Fotografía emocional",
@@ -1304,7 +1435,8 @@
       "promptCount": 2,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 2
     },
     {
       "name": "Publicidad y mascotas",
@@ -1312,7 +1444,8 @@
       "promptCount": 2,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 2
     },
     {
       "name": "Fotografía artística",
@@ -1320,7 +1453,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Ilustración artística",
@@ -1328,7 +1462,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Diseño gráfico",
@@ -1336,7 +1471,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Personas y mascotas",
@@ -1344,7 +1480,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Fotografía de acción",
@@ -1352,7 +1489,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Creatividad con mascotas",
@@ -1360,7 +1498,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Fotografía exterior",
@@ -1368,7 +1507,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Branding y creatividad",
@@ -1376,7 +1516,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Fotografía editorial",
@@ -1384,7 +1525,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Identidad y referencia",
@@ -1392,7 +1534,8 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     },
     {
       "name": "Edición fotográfica",
@@ -1400,7 +1543,9 @@
       "promptCount": 1,
       "collections": [
         "mascotas-creativas-es-001"
-      ]
+      ],
+      "prompts": 1
     }
-  ]
+  ],
+  "totalPrompts": 48037
 }

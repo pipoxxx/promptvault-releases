@@ -1,0 +1,55 @@
+{
+  "catalogVersion": "1.0.3",
+  "previousVersion": "1.0.2",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
+  "summary": "Consolidación de 80 grupos de duplicados exactos (95 registros redundantes eliminados con retiredIds).",
+  "totalPrompts": 48037,
+  "totalCollections": 145,
+  "totalCategories": 144,
+  "retiredCount": 95,
+  "packsUpdated": [
+    {
+      "id": "nexus-expansion-pets-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 450,
+      "retiredCount": 50,
+      "newSize": 252599,
+      "newSha": "5c08b9d584381065baaa751b9faf16358f09d2ed4f1b6f2194b43887bb4bc7d6"
+    },
+    {
+      "id": "nexus-mega3-pet-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 475,
+      "retiredCount": 25,
+      "newSize": 310616,
+      "newSha": "17045e072c5a5913e7601800cfd5970546b51a6aee01aeb06ea8cdf536e9fbb5"
+    },
+    {
+      "id": "nexus-pet-ultimate-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 480,
+      "retiredCount": 20,
+      "newSize": 273029,
+      "newSha": "599344e12db0ca2e4f20f803ebd25a824013edb7138910b48c8f1fc5ca2d4d0a"
+    }
+  ],
+  "promptTypeSummary": {
+    "image": 28000,
+    "3d": 6862,
+    "graphic_design": 2162,
+    "image_edit": 4080,
+    "text": 4265,
+    "multimodal": 94,
+    "pending_review": 400,
+    "code": 111,
+    "presentation": 3,
+    "video": 2051,
+    "audio": 9
+  }
+}

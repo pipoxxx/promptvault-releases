@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-prompt-types-v1",
-  "catalogVersion": "1.0.2",
-  "updatedAt": "2026-12-30T18:17:08.925Z",
+  "catalogVersion": "1.0.3",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
   "modalities": [
     "image",
     "image_edit",
@@ -16,8 +16,8 @@
     "multimodal"
   ],
   "reviewMarker": "pending_review",
-  "totalPrompts": 48132,
-  "classifiedCount": 47732,
+  "totalPrompts": 48037,
+  "classifiedCount": 47637,
   "reviewNeededCount": 400,
   "distribution": {
     "image": 28090,

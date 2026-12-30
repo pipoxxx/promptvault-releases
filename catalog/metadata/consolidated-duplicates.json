@@ -1,0 +1,897 @@
+{
+  "catalogVersion": "1.0.3",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
+  "totalGroupsConsolidated": 80,
+  "totalPromptsBefore": 48132,
+  "totalRetired": 95,
+  "totalPromptsAfter": 48037,
+  "packsUpdated": [
+    {
+      "id": "nexus-expansion-pets-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 450,
+      "retiredCount": 50,
+      "newSize": 252599,
+      "newSha": "5c08b9d584381065baaa751b9faf16358f09d2ed4f1b6f2194b43887bb4bc7d6"
+    },
+    {
+      "id": "nexus-mega3-pet-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 475,
+      "retiredCount": 25,
+      "newSize": 310616,
+      "newSha": "17045e072c5a5913e7601800cfd5970546b51a6aee01aeb06ea8cdf536e9fbb5"
+    },
+    {
+      "id": "nexus-pet-ultimate-es-001",
+      "oldVersion": 2,
+      "newVersion": 3,
+      "oldCount": 500,
+      "newCount": 480,
+      "retiredCount": 20,
+      "newSize": 273029,
+      "newSha": "599344e12db0ca2e4f20f803ebd25a824013edb7138910b48c8f1fc5ca2d4d0a"
+    }
+  ],
+  "retiredRecords": [
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-01-01",
+      "retiredId": "nxu-expansion-pets-07-01-01",
+      "name": "Mascota de referencia · jardín de lavanda · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-01-02",
+      "retiredId": "nxu-expansion-pets-07-01-02",
+      "name": "Mascota de referencia · jardín de lavanda · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-01-03",
+      "retiredId": "nxu-expansion-pets-07-01-03",
+      "name": "Mascota de referencia · jardín de lavanda · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-01-04",
+      "retiredId": "nxu-expansion-pets-07-01-04",
+      "name": "Mascota de referencia · jardín de lavanda · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-01-05",
+      "retiredId": "nxu-expansion-pets-07-01-05",
+      "name": "Mascota de referencia · jardín de lavanda · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-02-01",
+      "retiredId": "nxu-expansion-pets-07-02-01",
+      "name": "Mascota de referencia · estudio pastel · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-02-02",
+      "retiredId": "nxu-expansion-pets-07-02-02",
+      "name": "Mascota de referencia · estudio pastel · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-02-03",
+      "retiredId": "nxu-expansion-pets-07-02-03",
+      "name": "Mascota de referencia · estudio pastel · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-02-04",
+      "retiredId": "nxu-expansion-pets-07-02-04",
+      "name": "Mascota de referencia · estudio pastel · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-02-05",
+      "retiredId": "nxu-expansion-pets-07-02-05",
+      "name": "Mascota de referencia · estudio pastel · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-03-01",
+      "retiredId": "nxu-expansion-pets-07-03-01",
+      "name": "Mascota de referencia · sofá de lino · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-03-02",
+      "retiredId": "nxu-expansion-pets-07-03-02",
+      "name": "Mascota de referencia · sofá de lino · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-03-03",
+      "retiredId": "nxu-expansion-pets-07-03-03",
+      "name": "Mascota de referencia · sofá de lino · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-03-04",
+      "retiredId": "nxu-expansion-pets-07-03-04",
+      "name": "Mascota de referencia · sofá de lino · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-03-05",
+      "retiredId": "nxu-expansion-pets-07-03-05",
+      "name": "Mascota de referencia · sofá de lino · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-04-01",
+      "retiredId": "nxu-expansion-pets-07-04-01",
+      "name": "Mascota de referencia · playa tranquila · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-04-02",
+      "retiredId": "nxu-expansion-pets-07-04-02",
+      "name": "Mascota de referencia · playa tranquila · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-04-03",
+      "retiredId": "nxu-expansion-pets-07-04-03",
+      "name": "Mascota de referencia · playa tranquila · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-04-04",
+      "retiredId": "nxu-expansion-pets-07-04-04",
+      "name": "Mascota de referencia · playa tranquila · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-04-05",
+      "retiredId": "nxu-expansion-pets-07-04-05",
+      "name": "Mascota de referencia · playa tranquila · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-05-01",
+      "retiredId": "nxu-expansion-pets-07-05-01",
+      "name": "Mascota de referencia · parque otoñal · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-05-02",
+      "retiredId": "nxu-expansion-pets-07-05-02",
+      "name": "Mascota de referencia · parque otoñal · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-05-03",
+      "retiredId": "nxu-expansion-pets-07-05-03",
+      "name": "Mascota de referencia · parque otoñal · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-05-04",
+      "retiredId": "nxu-expansion-pets-07-05-04",
+      "name": "Mascota de referencia · parque otoñal · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-05-05",
+      "retiredId": "nxu-expansion-pets-07-05-05",
+      "name": "Mascota de referencia · parque otoñal · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-06-01",
+      "retiredId": "nxu-expansion-pets-07-06-01",
+      "name": "Mascota de referencia · terraza soleada · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-06-02",
+      "retiredId": "nxu-expansion-pets-07-06-02",
+      "name": "Mascota de referencia · terraza soleada · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-06-03",
+      "retiredId": "nxu-expansion-pets-07-06-03",
+      "name": "Mascota de referencia · terraza soleada · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-06-04",
+      "retiredId": "nxu-expansion-pets-07-06-04",
+      "name": "Mascota de referencia · terraza soleada · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-06-05",
+      "retiredId": "nxu-expansion-pets-07-06-05",
+      "name": "Mascota de referencia · terraza soleada · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-07-01",
+      "retiredId": "nxu-expansion-pets-07-07-01",
+      "name": "Mascota de referencia · cesta de mantas · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-07-02",
+      "retiredId": "nxu-expansion-pets-07-07-02",
+      "name": "Mascota de referencia · cesta de mantas · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-07-03",
+      "retiredId": "nxu-expansion-pets-07-07-03",
+      "name": "Mascota de referencia · cesta de mantas · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-07-04",
+      "retiredId": "nxu-expansion-pets-07-07-04",
+      "name": "Mascota de referencia · cesta de mantas · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-07-05",
+      "retiredId": "nxu-expansion-pets-07-07-05",
+      "name": "Mascota de referencia · cesta de mantas · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-08-01",
+      "retiredId": "nxu-expansion-pets-07-08-01",
+      "name": "Mascota de referencia · patio con flores · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-08-02",
+      "retiredId": "nxu-expansion-pets-07-08-02",
+      "name": "Mascota de referencia · patio con flores · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-08-03",
+      "retiredId": "nxu-expansion-pets-07-08-03",
+      "name": "Mascota de referencia · patio con flores · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-08-04",
+      "retiredId": "nxu-expansion-pets-07-08-04",
+      "name": "Mascota de referencia · patio con flores · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-08-05",
+      "retiredId": "nxu-expansion-pets-07-08-05",
+      "name": "Mascota de referencia · patio con flores · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-09-01",
+      "retiredId": "nxu-expansion-pets-07-09-01",
+      "name": "Mascota de referencia · sendero arbolado · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-09-02",
+      "retiredId": "nxu-expansion-pets-07-09-02",
+      "name": "Mascota de referencia · sendero arbolado · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-09-03",
+      "retiredId": "nxu-expansion-pets-07-09-03",
+      "name": "Mascota de referencia · sendero arbolado · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-09-04",
+      "retiredId": "nxu-expansion-pets-07-09-04",
+      "name": "Mascota de referencia · sendero arbolado · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-09-05",
+      "retiredId": "nxu-expansion-pets-07-09-05",
+      "name": "Mascota de referencia · sendero arbolado · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-10-01",
+      "retiredId": "nxu-expansion-pets-07-10-01",
+      "name": "Mascota de referencia · rincón de lectura · retrato a nivel de ojos",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-10-02",
+      "retiredId": "nxu-expansion-pets-07-10-02",
+      "name": "Mascota de referencia · rincón de lectura · detalle de pelaje y mirada",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-10-03",
+      "retiredId": "nxu-expansion-pets-07-10-03",
+      "name": "Mascota de referencia · rincón de lectura · escena espontánea de descanso",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-10-04",
+      "retiredId": "nxu-expansion-pets-07-10-04",
+      "name": "Mascota de referencia · rincón de lectura · composición editorial con espacio negativo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-expansion-pets-es-001",
+      "canonicalId": "nxu-expansion-pets-01-10-05",
+      "retiredId": "nxu-expansion-pets-07-10-05",
+      "name": "Mascota de referencia · rincón de lectura · retrato de cuerpo entero con luz suave",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "movieposterpoodleminimalvertical",
+      "retiredId": "movieposterchihuahuaminimalvertical",
+      "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · minimal / vertical",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "graphic_design",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "movieposterpoodledramaticwide",
+      "retiredId": "movieposterchihuahuadramaticwide",
+      "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · dramatic / wide",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "graphic_design",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "movieposterpoodlesoftclose",
+      "retiredId": "movieposterchihuahuasoftclose",
+      "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / close",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "graphic_design",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "movieposterpoodlegraphicseries",
+      "retiredId": "movieposterchihuahuagraphicseries",
+      "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · graphic / series",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "graphic_design",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "movieposterpoodledetailsquare",
+      "retiredId": "movieposterchihuahuadetailsquare",
+      "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · detail / square",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "graphic_design",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "royalportraitpoodleminimalvertical",
+      "retiredId": "royalportraitchihuahuaminimalvertical",
+      "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · minimal / vertical",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "royalportraitpoodledramaticwide",
+      "retiredId": "royalportraitchihuahuadramaticwide",
+      "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · dramatic / wide",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "royalportraitpoodlesoftclose",
+      "retiredId": "royalportraitchihuahuasoftclose",
+      "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / close",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "royalportraitpoodlegraphicseries",
+      "retiredId": "royalportraitchihuahuagraphicseries",
+      "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · graphic / series",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "royalportraitpoodledetailsquare",
+      "retiredId": "royalportraitchihuahuadetailsquare",
+      "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · detail / square",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "tinyworldpoodleminimalvertical",
+      "retiredId": "tinyworldchihuahuaminimalvertical",
+      "name": "Mascota de referencia · escenario miniatura a escala del animal · minimal / vertical",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "tinyworldpoodledramaticwide",
+      "retiredId": "tinyworldchihuahuadramaticwide",
+      "name": "Mascota de referencia · escenario miniatura a escala del animal · dramatic / wide",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "tinyworldpoodlesoftclose",
+      "retiredId": "tinyworldchihuahuasoftclose",
+      "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / close",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "tinyworldpoodlegraphicseries",
+      "retiredId": "tinyworldchihuahuagraphicseries",
+      "name": "Mascota de referencia · escenario miniatura a escala del animal · graphic / series",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "tinyworldpoodledetailsquare",
+      "retiredId": "tinyworldchihuahuadetailsquare",
+      "name": "Mascota de referencia · escenario miniatura a escala del animal · detail / square",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "storybookpoodleminimalvertical",
+      "retiredId": "storybookchihuahuaminimalvertical",
+      "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · minimal / vertical",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "storybookpoodledramaticwide",
+      "retiredId": "storybookchihuahuadramaticwide",
+      "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · dramatic / wide",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "storybookpoodlesoftclose",
+      "retiredId": "storybookchihuahuasoftclose",
+      "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / close",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "storybookpoodlegraphicseries",
+      "retiredId": "storybookchihuahuagraphicseries",
+      "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · graphic / series",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "storybookpoodledetailsquare",
+      "retiredId": "storybookchihuahuadetailsquare",
+      "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · detail / square",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "spaceexplorerpoodleminimalvertical",
+      "retiredId": "spaceexplorerchihuahuaminimalvertical",
+      "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · minimal / vertica",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "spaceexplorerpoodledramaticwide",
+      "retiredId": "spaceexplorerchihuahuadramaticwide",
+      "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · dramatic / wide",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "spaceexplorerpoodlesoftclose",
+      "retiredId": "spaceexplorerchihuahuasoftclose",
+      "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / close",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "spaceexplorerpoodlegraphicseries",
+      "retiredId": "spaceexplorerchihuahuagraphicseries",
+      "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · graphic / series",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-mega3-pet-es-001",
+      "canonicalId": "spaceexplorerpoodledetailsquare",
+      "retiredId": "spaceexplorerchihuahuadetailsquare",
+      "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · detail / square",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-retrato",
+      "retiredId": "nxu-pet-ultimate-salchichadepelolargo-retrato",
+      "name": "Mascota de referencia · Retrato",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-aventura",
+      "retiredId": "nxu-pet-ultimate-salchichadepelolargo-aventura",
+      "name": "Mascota de referencia · Aventura",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-coleccionable",
+      "retiredId": "nxu-pet-ultimate-salchichadepelolargo-coleccionable",
+      "name": "Mascota de referencia · Coleccionable",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-historia",
+      "retiredId": "nxu-pet-ultimate-salchichadepelolargo-historia",
+      "name": "Mascota de referencia · Historia",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-recuerdo",
+      "retiredId": "nxu-pet-ultimate-salchichadepelolargo-recuerdo",
+      "name": "Mascota de referencia · Recuerdo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-retrato",
+      "retiredId": "nxu-pet-ultimate-salchichadepeloduro-retrato",
+      "name": "Mascota de referencia · Retrato",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-aventura",
+      "retiredId": "nxu-pet-ultimate-salchichadepeloduro-aventura",
+      "name": "Mascota de referencia · Aventura",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-coleccionable",
+      "retiredId": "nxu-pet-ultimate-salchichadepeloduro-coleccionable",
+      "name": "Mascota de referencia · Coleccionable",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-historia",
+      "retiredId": "nxu-pet-ultimate-salchichadepeloduro-historia",
+      "name": "Mascota de referencia · Historia",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-recuerdo",
+      "retiredId": "nxu-pet-ultimate-salchichadepeloduro-recuerdo",
+      "name": "Mascota de referencia · Recuerdo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-retrato",
+      "retiredId": "nxu-pet-ultimate-beagle-retrato",
+      "name": "Mascota de referencia · Retrato",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-aventura",
+      "retiredId": "nxu-pet-ultimate-beagle-aventura",
+      "name": "Mascota de referencia · Aventura",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-coleccionable",
+      "retiredId": "nxu-pet-ultimate-beagle-coleccionable",
+      "name": "Mascota de referencia · Coleccionable",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-historia",
+      "retiredId": "nxu-pet-ultimate-beagle-historia",
+      "name": "Mascota de referencia · Historia",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-recuerdo",
+      "retiredId": "nxu-pet-ultimate-beagle-recuerdo",
+      "name": "Mascota de referencia · Recuerdo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-retrato",
+      "retiredId": "nxu-pet-ultimate-caniche-retrato",
+      "name": "Mascota de referencia · Retrato",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-aventura",
+      "retiredId": "nxu-pet-ultimate-caniche-aventura",
+      "name": "Mascota de referencia · Aventura",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-coleccionable",
+      "retiredId": "nxu-pet-ultimate-caniche-coleccionable",
+      "name": "Mascota de referencia · Coleccionable",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-historia",
+      "retiredId": "nxu-pet-ultimate-caniche-historia",
+      "name": "Mascota de referencia · Historia",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    },
+    {
+      "pack": "nexus-pet-ultimate-es-001",
+      "canonicalId": "nxu-pet-ultimate-salchichadepelocorto-recuerdo",
+      "retiredId": "nxu-pet-ultimate-caniche-recuerdo",
+      "name": "Mascota de referencia · Recuerdo",
+      "cat": "Pet Studio · Mascotas",
+      "promptType": "image",
+      "reason": "exact_duplicate_after_breed_universalization"
+    }
+  ]
+}

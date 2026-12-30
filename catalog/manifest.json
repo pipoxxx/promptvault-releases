@@ -1,10 +1,10 @@
 {
   "schema": "promptvault-catalog-v1",
-  "catalogVersion": "1.0.2",
-  "updatedAt": "2026-12-30T18:17:08.925Z",
+  "catalogVersion": "1.0.3",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
   "downloadBaseUrl": "https://raw.githubusercontent.com/pipoxxx/promptvault-releases/main/catalog/",
   "totalCollections": 145,
-  "totalPrompts": 48132,
+  "totalPrompts": 48037,
   "templates": {
     "file": "templates/base-templates-v1.json",
     "count": 8,
@@ -1053,11 +1053,11 @@
     },
     {
       "id": "nexus-expansion-pets-es-001",
-      "name": "Nexus Expansion · Pet Studio · Mascotas · 500 en español",
-      "version": 2,
-      "count": 500,
-      "size": 287217,
-      "sha256": "86a147c7632af3dd0063a315372756dd75c006f6c65cd971b19500065df87be5",
+      "name": "Nexus Expansion · Pet Studio · Mascotas · 450 en español",
+      "version": 3,
+      "count": 450,
+      "size": 252599,
+      "sha256": "5c08b9d584381065baaa751b9faf16358f09d2ed4f1b6f2194b43887bb4bc7d6",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
@@ -1516,10 +1516,10 @@
     {
       "id": "nexus-mega3-pet-es-001",
       "name": "Nexus Pet Universe · Vol. 3",
-      "version": 2,
-      "count": 500,
-      "size": 329641,
-      "sha256": "110bee7ffb4f7561ce8b9681f4139b6d22ef929e3dccad2fda04b46a3f0f0eb9",
+      "version": 3,
+      "count": 475,
+      "size": 310616,
+      "sha256": "17045e072c5a5913e7601800cfd5970546b51a6aee01aeb06ea8cdf536e9fbb5",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
@@ -2371,11 +2371,11 @@
     },
     {
       "id": "nexus-pet-ultimate-es-001",
-      "name": "Nexus Pet Studio Ultimate · 500 en español",
-      "version": 2,
-      "count": 500,
-      "size": 287995,
-      "sha256": "6031d70f02c464109f2a404a904619fb09f23e362776d1c823e188bbc5b44a81",
+      "name": "Nexus Pet Studio Ultimate · 480 en español",
+      "version": 3,
+      "count": 480,
+      "size": 273029,
+      "sha256": "599344e12db0ca2e4f20f803ebd25a824013edb7138910b48c8f1fc5ca2d4d0a",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
@@ -2734,7 +2734,7 @@
     {
       "id": "image",
       "label": "Imagen",
-      "prompts": 28090
+      "prompts": 28000
     },
     {
       "id": "image_edit",
@@ -2779,7 +2779,7 @@
     {
       "id": "graphic_design",
       "label": "Diseño gráfico",
-      "prompts": 2167
+      "prompts": 2162
     },
     {
       "id": "multimodal",

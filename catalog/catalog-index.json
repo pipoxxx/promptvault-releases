@@ -1,9 +1,9 @@
 {
   "schema": "promptvault-catalog-index-v1",
-  "catalogVersion": "1.0.2",
-  "updatedAt": "2026-12-30T18:17:08.925Z",
+  "catalogVersion": "1.0.3",
+  "updatedAt": "2026-12-30T20:35:26.671Z",
   "totalCollections": 145,
-  "totalPrompts": 48132,
+  "totalPrompts": 48037,
   "themes": {
     "animals": {
       "theme": "animals",
@@ -2822,5 +2822,6 @@
         }
       ]
     }
-  }
+  },
+  "totalCategories": 144
 }
