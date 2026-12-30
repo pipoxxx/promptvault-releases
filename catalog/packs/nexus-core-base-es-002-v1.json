@@ -1816,7 +1816,7 @@
       "id": "gradientmesh",
       "name": "Malla de degradado",
       "cat": "Manualidades y técnicas",
-      "prompt": "Crea o transforma la imagen utilizando la referencia o descripción proporcionada. Objetivo: Malla de degradado. Tratamiento visual: Transiciones suaves de color en ilustración digital. Conserva los elementos esenciales de la referencia salvo cambios explícitos. Cuida la composición, la coherencia de la perspectiva y los detalles del efecto. Evita texto, marcas o elementos no solicitados. Entrega una imagen de referencia, no un archivo técnico editable.",
+      "prompt": "Genera una imagen estática: Crea o transforma la imagen utilizando la referencia o descripción proporcionada. Objetivo: Malla de degradado. Tratamiento visual: degradados suaves de color en ilustración digital. Conserva los elementos esenciales de la referencia salvo cambios explícitos. Cuida la composición, la coherencia de la perspectiva y los detalles del efecto. Evita texto, marcas o elementos no solicitados. Entrega una imagen de referencia, no un archivo técnico editable.",
       "promptType": "image"
     },
     {
@@ -2166,7 +2166,7 @@
       "id": "raytracing",
       "name": "Apariencia de render ray tracing",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Utiliza la imagen de referencia o la descripción del usuario. Genera una representación con aspecto de trazado de rayos: reflejos coherentes, sombras de contacto, iluminación indirecta y refracciones plausibles según los materiales. Es una referencia visual, no afirmes haber ejecutado un motor de trazado de rayos. Conserva la identidad y los rasgos de las personas de referencia, si aparecen, salvo cambios expresamente solicitados. Cuida la coherencia visual.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Utiliza la imagen de referencia o la descripción del usuario. Genera una representación con aspecto de trazado de rayos: reflejos coherentes, sombras de contacto, iluminación indirecta y refracciones plausibles según los materiales. Es una referencia visual, no afirmes haber ejecutado un motor de trazado de rayos. Conserva la identidad y los rasgos de las personas de referencia, si aparecen, salvo cambios expresamente solicitados. Cuida la coherencia visual.",
       "promptType": "3d"
     },
     {

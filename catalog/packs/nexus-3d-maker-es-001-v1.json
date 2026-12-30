@@ -80,7 +80,7 @@
       "id": "nxu-3d-maker-llaverodemascota-concepto",
       "name": "Llavero de mascota · Concepto",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: llavero de mascota. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. Prioriza superficies amplias y evita puntas frágiles. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas.",
+      "prompt": "Encargo: llavero de mascota. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. Prioriza superficies amplias y evita puntas frágiles. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -1060,7 +1060,7 @@
       "id": "nxu-3d-maker-figuradeperro-concepto",
       "name": "Figura de perro · Concepto",
       "cat": "Juguetes y coleccionables",
-      "prompt": "Encargo: figura de perro. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. No declares aptitud infantil; considera piezas pequeñas. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas.",
+      "prompt": "Encargo: figura de perro. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. No declares aptitud infantil; considera piezas pequeñas. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -1095,7 +1095,7 @@
       "id": "nxu-3d-maker-figuradegato-concepto",
       "name": "Figura de gato · Concepto",
       "cat": "Juguetes y coleccionables",
-      "prompt": "Encargo: figura de gato. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. No declares aptitud infantil; considera piezas pequeñas. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas.",
+      "prompt": "Encargo: figura de gato. Diseña una referencia conceptual frontal y lateral con geometría clara, volúmenes simples y dimensiones anotadas solo si se suministran. No declares aptitud infantil; considera piezas pequeñas. Salida conceptual, no STL, SVG ni 3MF validados. Para fabricación real revisa malla, tolerancias, materiales y seguridad con un programa CAD y pruebas físicas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {

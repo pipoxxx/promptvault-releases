@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-catalog-index-v1",
-  "catalogVersion": "1.0.1",
-  "updatedAt": "2026-12-30T17:18:12.466Z",
+  "catalogVersion": "1.0.2",
+  "updatedAt": "2026-12-30T18:17:08.925Z",
   "totalCollections": 145,
   "totalPrompts": 48132,
   "themes": {
@@ -1898,7 +1898,7 @@
     "video": {
       "promptType": "video",
       "label": "Video",
-      "promptCount": 2055,
+      "promptCount": 2051,
       "collections": [
         {
           "id": "nexus-cinema-motion-lab-es-001",
@@ -1958,7 +1958,7 @@
           "id": "nexus-viral-trends-studio-v2-es-001",
           "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
           "version": 2,
-          "count": 49
+          "count": 45
         }
       ]
     },
@@ -2498,7 +2498,7 @@
     "graphic_design": {
       "promptType": "graphic_design",
       "label": "Diseño gráfico",
-      "promptCount": 2163,
+      "promptCount": 2167,
       "collections": [
         {
           "id": "mascotas-creativas-es-001",
@@ -2727,6 +2727,12 @@
           "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
           "version": 1,
           "count": 15
+        },
+        {
+          "id": "nexus-viral-trends-studio-v2-es-001",
+          "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
+          "version": 2,
+          "count": 4
         }
       ]
     },

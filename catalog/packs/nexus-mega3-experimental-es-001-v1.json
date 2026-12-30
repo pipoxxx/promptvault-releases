@@ -24,7 +24,7 @@
       "id": "livingpaintingrainsoftwide",
       "name": "Lluvia · pintura que parece emerger del soporte · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de lluvia mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lluvia mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "realityglitchrainsoftwide",
       "name": "Lluvia · fragmentación digital deliberada · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de lluvia mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lluvia mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "soundshaperainsoftwide",
       "name": "Lluvia · traducción visual abstracta de ritmo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de lluvia mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lluvia mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "negativeworldrainsoftwide",
       "name": "Lluvia · formas construidas por espacio negativo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de lluvia mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lluvia mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "materialswaprainsoftwide",
       "name": "Lluvia · intercambio imposible de propiedades materiales · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de lluvia mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lluvia mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "livingpaintingwindsoftclose",
       "name": "Viento · pintura que parece emerger del soporte · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de viento mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viento mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "realityglitchwindsoftclose",
       "name": "Viento · fragmentación digital deliberada · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de viento mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viento mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "soundshapewindsoftclose",
       "name": "Viento · traducción visual abstracta de ritmo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de viento mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viento mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "negativeworldwindsoftclose",
       "name": "Viento · formas construidas por espacio negativo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de viento mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viento mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "materialswapwindsoftclose",
       "name": "Viento · intercambio imposible de propiedades materiales · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de viento mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viento mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "livingpaintingmemorysoftseries",
       "name": "Recuerdo · pintura que parece emerger del soporte · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de recuerdo mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de recuerdo mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "realityglitchmemorysoftseries",
       "name": "Recuerdo · fragmentación digital deliberada · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de recuerdo mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de recuerdo mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "soundshapememorysoftseries",
       "name": "Recuerdo · traducción visual abstracta de ritmo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de recuerdo mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de recuerdo mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "negativeworldmemorysoftseries",
       "name": "Recuerdo · formas construidas por espacio negativo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de recuerdo mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de recuerdo mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "materialswapmemorysoftseries",
       "name": "Recuerdo · intercambio imposible de propiedades materiales · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de recuerdo mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de recuerdo mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "livingpaintingsilencesoftsquare",
       "name": "Silencio · pintura que parece emerger del soporte · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de silencio mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silencio mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "realityglitchsilencesoftsquare",
       "name": "Silencio · fragmentación digital deliberada · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de silencio mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silencio mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "soundshapesilencesoftsquare",
       "name": "Silencio · traducción visual abstracta de ritmo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de silencio mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silencio mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "negativeworldsilencesoftsquare",
       "name": "Silencio · formas construidas por espacio negativo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de silencio mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silencio mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "materialswapsilencesoftsquare",
       "name": "Silencio · intercambio imposible de propiedades materiales · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de silencio mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silencio mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "livingpaintingmusicsoftvertical",
       "name": "Música · pintura que parece emerger del soporte · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de música mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "realityglitchmusicsoftvertical",
       "name": "Música · fragmentación digital deliberada · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de música mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "soundshapemusicsoftvertical",
       "name": "Música · traducción visual abstracta de ritmo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de música mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "negativeworldmusicsoftvertical",
       "name": "Música · formas construidas por espacio negativo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de música mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "materialswapmusicsoftvertical",
       "name": "Música · intercambio imposible de propiedades materiales · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de música mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "livingpaintingdreamsoftwide",
       "name": "Sueño · pintura que parece emerger del soporte · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sueño mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sueño mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "realityglitchdreamsoftwide",
       "name": "Sueño · fragmentación digital deliberada · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sueño mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sueño mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "soundshapedreamsoftwide",
       "name": "Sueño · traducción visual abstracta de ritmo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sueño mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sueño mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "negativeworlddreamsoftwide",
       "name": "Sueño · formas construidas por espacio negativo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sueño mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sueño mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "materialswapdreamsoftwide",
       "name": "Sueño · intercambio imposible de propiedades materiales · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sueño mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sueño mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "livingpaintinglightsoftclose",
       "name": "Luz · pintura que parece emerger del soporte · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de luz mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de luz mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "realityglitchlightsoftclose",
       "name": "Luz · fragmentación digital deliberada · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de luz mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de luz mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "soundshapelightsoftclose",
       "name": "Luz · traducción visual abstracta de ritmo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de luz mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de luz mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "negativeworldlightsoftclose",
       "name": "Luz · formas construidas por espacio negativo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de luz mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de luz mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "materialswaplightsoftclose",
       "name": "Luz · intercambio imposible de propiedades materiales · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de luz mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de luz mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "livingpaintingshadowsoftseries",
       "name": "Sombra · pintura que parece emerger del soporte · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sombra mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sombra mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "realityglitchshadowsoftseries",
       "name": "Sombra · fragmentación digital deliberada · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sombra mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sombra mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "soundshapeshadowsoftseries",
       "name": "Sombra · traducción visual abstracta de ritmo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sombra mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sombra mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "negativeworldshadowsoftseries",
       "name": "Sombra · formas construidas por espacio negativo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sombra mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sombra mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "materialswapshadowsoftseries",
       "name": "Sombra · intercambio imposible de propiedades materiales · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de sombra mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sombra mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "livingpaintingtimesoftsquare",
       "name": "Tiempo · pintura que parece emerger del soporte · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de tiempo mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tiempo mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "realityglitchtimesoftsquare",
       "name": "Tiempo · fragmentación digital deliberada · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de tiempo mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tiempo mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "soundshapetimesoftsquare",
       "name": "Tiempo · traducción visual abstracta de ritmo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de tiempo mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tiempo mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "negativeworldtimesoftsquare",
       "name": "Tiempo · formas construidas por espacio negativo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de tiempo mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tiempo mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "materialswaptimesoftsquare",
       "name": "Tiempo · intercambio imposible de propiedades materiales · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de tiempo mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tiempo mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "livingpaintingspacesoftvertical",
       "name": "Espacio · pintura que parece emerger del soporte · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de espacio mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espacio mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "realityglitchspacesoftvertical",
       "name": "Espacio · fragmentación digital deliberada · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de espacio mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espacio mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "soundshapespacesoftvertical",
       "name": "Espacio · traducción visual abstracta de ritmo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de espacio mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espacio mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "negativeworldspacesoftvertical",
       "name": "Espacio · formas construidas por espacio negativo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de espacio mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espacio mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "materialswapspacesoftvertical",
       "name": "Espacio · intercambio imposible de propiedades materiales · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de espacio mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espacio mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "livingpaintingoceansoftwide",
       "name": "Océano · pintura que parece emerger del soporte · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de océano mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "realityglitchoceansoftwide",
       "name": "Océano · fragmentación digital deliberada · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de océano mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "soundshapeoceansoftwide",
       "name": "Océano · traducción visual abstracta de ritmo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de océano mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "negativeworldoceansoftwide",
       "name": "Océano · formas construidas por espacio negativo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de océano mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "materialswapoceansoftwide",
       "name": "Océano · intercambio imposible de propiedades materiales · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de océano mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "livingpaintingforestsoftclose",
       "name": "Bosque · pintura que parece emerger del soporte · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de bosque mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "realityglitchforestsoftclose",
       "name": "Bosque · fragmentación digital deliberada · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de bosque mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "soundshapeforestsoftclose",
       "name": "Bosque · traducción visual abstracta de ritmo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de bosque mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "negativeworldforestsoftclose",
       "name": "Bosque · formas construidas por espacio negativo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de bosque mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "materialswapforestsoftclose",
       "name": "Bosque · intercambio imposible de propiedades materiales · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de bosque mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "livingpaintingcitysoftseries",
       "name": "Ciudad · pintura que parece emerger del soporte · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de ciudad mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "realityglitchcitysoftseries",
       "name": "Ciudad · fragmentación digital deliberada · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de ciudad mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "soundshapecitysoftseries",
       "name": "Ciudad · traducción visual abstracta de ritmo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de ciudad mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "negativeworldcitysoftseries",
       "name": "Ciudad · formas construidas por espacio negativo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de ciudad mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "materialswapcitysoftseries",
       "name": "Ciudad · intercambio imposible de propiedades materiales · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de ciudad mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "livingpaintingflowersoftsquare",
       "name": "Flor · pintura que parece emerger del soporte · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de flor mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de flor mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "realityglitchflowersoftsquare",
       "name": "Flor · fragmentación digital deliberada · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de flor mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de flor mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "soundshapeflowersoftsquare",
       "name": "Flor · traducción visual abstracta de ritmo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de flor mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de flor mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "negativeworldflowersoftsquare",
       "name": "Flor · formas construidas por espacio negativo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de flor mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de flor mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "materialswapflowersoftsquare",
       "name": "Flor · intercambio imposible de propiedades materiales · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de flor mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de flor mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "livingpaintingstonesoftvertical",
       "name": "Piedra · pintura que parece emerger del soporte · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de piedra mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piedra mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "realityglitchstonesoftvertical",
       "name": "Piedra · fragmentación digital deliberada · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de piedra mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piedra mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "soundshapestonesoftvertical",
       "name": "Piedra · traducción visual abstracta de ritmo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de piedra mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piedra mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "negativeworldstonesoftvertical",
       "name": "Piedra · formas construidas por espacio negativo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de piedra mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piedra mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "materialswapstonesoftvertical",
       "name": "Piedra · intercambio imposible de propiedades materiales · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de piedra mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piedra mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "livingpaintingcloudsoftwide",
       "name": "Nube · pintura que parece emerger del soporte · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de nube mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de nube mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "realityglitchcloudsoftwide",
       "name": "Nube · fragmentación digital deliberada · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de nube mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de nube mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "soundshapecloudsoftwide",
       "name": "Nube · traducción visual abstracta de ritmo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de nube mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de nube mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "negativeworldcloudsoftwide",
       "name": "Nube · formas construidas por espacio negativo · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de nube mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de nube mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "materialswapcloudsoftwide",
       "name": "Nube · intercambio imposible de propiedades materiales · soft / wide",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de nube mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de nube mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "livingpaintingfiresoftclose",
       "name": "Fuego · pintura que parece emerger del soporte · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de fuego mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fuego mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "realityglitchfiresoftclose",
       "name": "Fuego · fragmentación digital deliberada · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de fuego mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fuego mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "soundshapefiresoftclose",
       "name": "Fuego · traducción visual abstracta de ritmo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de fuego mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fuego mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "negativeworldfiresoftclose",
       "name": "Fuego · formas construidas por espacio negativo · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de fuego mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fuego mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "materialswapfiresoftclose",
       "name": "Fuego · intercambio imposible de propiedades materiales · soft / close",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de fuego mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fuego mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "livingpaintingicesoftseries",
       "name": "Hielo · pintura que parece emerger del soporte · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de hielo mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hielo mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "realityglitchicesoftseries",
       "name": "Hielo · fragmentación digital deliberada · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de hielo mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hielo mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "soundshapeicesoftseries",
       "name": "Hielo · traducción visual abstracta de ritmo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de hielo mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hielo mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "negativeworldicesoftseries",
       "name": "Hielo · formas construidas por espacio negativo · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de hielo mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hielo mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "materialswapicesoftseries",
       "name": "Hielo · intercambio imposible de propiedades materiales · soft / series",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de hielo mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hielo mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "livingpaintingsandsoftsquare",
       "name": "Arena · pintura que parece emerger del soporte · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de arena mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arena mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "realityglitchsandsoftsquare",
       "name": "Arena · fragmentación digital deliberada · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de arena mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arena mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "soundshapesandsoftsquare",
       "name": "Arena · traducción visual abstracta de ritmo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de arena mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arena mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "negativeworldsandsoftsquare",
       "name": "Arena · formas construidas por espacio negativo · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de arena mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arena mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "materialswapsandsoftsquare",
       "name": "Arena · intercambio imposible de propiedades materiales · soft / square",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de arena mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arena mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "livingpaintingwatersoftvertical",
       "name": "Agua · pintura que parece emerger del soporte · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de agua mediante pintura que parece emerger del soporte. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de agua mediante pintura que parece emerger del soporte. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "realityglitchwatersoftvertical",
       "name": "Agua · fragmentación digital deliberada · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de agua mediante fragmentación digital deliberada. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de agua mediante fragmentación digital deliberada. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "soundshapewatersoftvertical",
       "name": "Agua · traducción visual abstracta de ritmo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de agua mediante traducción visual abstracta de ritmo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de agua mediante traducción visual abstracta de ritmo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "negativeworldwatersoftvertical",
       "name": "Agua · formas construidas por espacio negativo · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de agua mediante formas construidas por espacio negativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de agua mediante formas construidas por espacio negativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "materialswapwatersoftvertical",
       "name": "Agua · intercambio imposible de propiedades materiales · soft / vertical",
       "cat": "Ilustración y arte digital",
-      "prompt": "Crea una propuesta visual de agua mediante intercambio imposible de propiedades materiales. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de agua mediante intercambio imposible de propiedades materiales. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

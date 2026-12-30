@@ -59,7 +59,7 @@
       "id": "petcreative_petlego",
       "name": "Mascota construida con bloques tipo LEGO",
       "cat": "Figuras 3D y coleccionables",
-      "prompt": "Recrea a la mascota como una construcción de bloques plásticos tipo LEGO. Traduce sus colores, manchas, orejas y silueta a piezas ensambladas, manteniendo una semejanza clara con el animal original. Muestra el modelo completo, iluminación de fotografía de producto y fondo sencillo.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Recrea a la mascota como una construcción de bloques plásticos tipo LEGO. Traduce sus colores, manchas, orejas y silueta a piezas ensambladas, manteniendo una semejanza clara con el animal original. Muestra el modelo completo, iluminación de fotografía de producto y fondo sencillo.",
       "promptType": "3d"
     },
     {
@@ -143,14 +143,14 @@
       "id": "petfunko",
       "name": "Mascota estilo figura vinilo cabezona",
       "cat": "Figuras 3D y coleccionables",
-      "prompt": "Transforma a la mascota de referencia en una figura de vinilo coleccionable de cabeza grande y cuerpo pequeño. Mantén los rasgos que permiten reconocer a ese animal: patrón del pelaje, colores, orejas, hocico y marcas. Estética de figura fabricada, acabado limpio, cuerpo completo y fondo de producto. No la conviertas en humano.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Transforma a la mascota de referencia en una figura de vinilo coleccionable de cabeza grande y cuerpo pequeño. Mantén los rasgos que permiten reconocer a ese animal: patrón del pelaje, colores, orejas, hocico y marcas. Estética de figura fabricada, acabado limpio, cuerpo completo y fondo de producto. No la conviertas en humano.",
       "promptType": "3d"
     },
     {
       "id": "petclay",
       "name": "Mascota estilo arcilla artesanal",
       "cat": "Figuras 3D y coleccionables",
-      "prompt": "Representa a la mascota como una figura artesanal de arcilla modelada a mano. Conserva su identidad mediante colores, manchas, silueta y rasgos faciales. Muestra textura mate de arcilla, pequeñas huellas de modelado y acabado cuidado. Anatomía estilizada pero reconocible.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa a la mascota como una figura artesanal de arcilla modelada a mano. Conserva su identidad mediante colores, manchas, silueta y rasgos faciales. Muestra textura mate de arcilla, pequeñas huellas de modelado y acabado cuidado. Anatomía estilizada pero reconocible.",
       "promptType": "3d"
     },
     {
@@ -220,7 +220,7 @@
       "id": "petbackground",
       "name": "Cambiar fondo sin alterar mascota",
       "cat": "Edición fotográfica",
-      "prompt": "Sustituye únicamente el fondo de la fotografía por [FONDO]. Mantén a la mascota exactamente como aparece en la referencia: identidad, postura, anatomía, pelaje, colores, marcas, ojos y accesorios existentes. Integra bordes, iluminación y sombras de forma realista. No retoques ni rediseñes al animal.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Sustituye únicamente el fondo de la fotografía por [FONDO]. Mantén a la mascota exactamente como aparece en la referencia: identidad, postura, anatomía, pelaje, colores, marcas, ojos y accesorios existentes. Integra bordes, iluminación y sombras de forma realista. No retoques ni rediseñes al animal.",
       "promptType": "image_edit"
     }
   ],

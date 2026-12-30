@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-catalog-v1",
-  "catalogVersion": "1.0.1",
-  "updatedAt": "2026-12-30T17:18:12.466Z",
+  "catalogVersion": "1.0.2",
+  "updatedAt": "2026-12-30T18:17:08.925Z",
   "downloadBaseUrl": "https://raw.githubusercontent.com/pipoxxx/promptvault-releases/main/catalog/",
   "totalCollections": 145,
   "totalPrompts": 48132,
@@ -78,8 +78,8 @@
       "name": "Mascotas creativas · 31 en español",
       "version": 3,
       "count": 31,
-      "size": 16075,
-      "sha256": "b91a8cac2df7fe696a21f06a6f07ecbf9496af577135a070d12f1511c932fb67",
+      "size": 16490,
+      "sha256": "9c6f08cac3f7c5a7ca391b0a793512ac8a7b11c8d6ba02a591e06839a9c58fd3",
       "theme": "animals",
       "categories": [
         "Anime y estilos artísticos",
@@ -162,8 +162,8 @@
       "name": "Nexus 3D Figures & Collectibles · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 21325,
-      "sha256": "018acec12747d700d45d4a59f6d07ef2bd5336930020d4ae3c494f81ce3fd74b",
+      "size": 24479,
+      "sha256": "65249620562e4bb20bf6fdef99964be43dc381bdd8cee40ef486cfca4bc7a2e7",
       "theme": "3d",
       "categories": [
         "Figuras 3D y coleccionables"
@@ -226,8 +226,8 @@
       "name": "Nexus 3D Maker Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 296790,
-      "sha256": "342e648330da611626e011c2b09a21c1892d9c68d78311548d668e6f49467794",
+      "size": 297303,
+      "sha256": "ef93baab0bafb1d91bccf5f8b28247fe6cc4fd4bc6aa691e664b21f89d455565",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo",
@@ -361,8 +361,8 @@
       "name": "Nexus 3D Scan-to-CAD & Reverse Engineering Lab · Escaneo, CAD y reconstrucción",
       "version": 1,
       "count": 10,
-      "size": 9569,
-      "sha256": "4f2f839ebbbd15b9339c90682dcf85e07a09321684f0b59ad93bc57d5c8e9f8e",
+      "size": 9941,
+      "sha256": "6e117c79850f19fe4cfb4dff535b734f3d2ca31a5649e96933af507f8a4f0ccc",
       "theme": "3d",
       "categories": [
         "Impresión 3D · Escaneo e ingeniería inversa"
@@ -603,8 +603,8 @@
       "name": "Nexus Cinema & Motion Lab · Cine, VFX y video",
       "version": 1,
       "count": 30,
-      "size": 48129,
-      "sha256": "7cf4c7304d02f5d9017d4750aa26d4380542b0236c2e7fac75ff58a1f268412b",
+      "size": 48173,
+      "sha256": "294a11106d7d01d10f7e2801bf4af352636ed3c7d1986e9703bb2e8e94473de5",
       "theme": "cinematic",
       "categories": [
         "Cine y audiovisual"
@@ -622,8 +622,8 @@
       "name": "Nexus Cinema & Visual Effects · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 295782,
-      "sha256": "593ab44e02701d0c0b3e86da98b679c7bd67a3eaa99a24cd3fd80c90291b68a5",
+      "size": 296214,
+      "sha256": "8a5591bdec85ce6b7851137582e626146c5711dd5f85e7dede15fc99c00255cc",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine",
@@ -659,8 +659,8 @@
       "name": "Nexus Core Base 1/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 211693,
-      "sha256": "d1186958362cd3f40b550859c36b3911e60585cfe6e9b16cbc8797d59da4284a",
+      "size": 218534,
+      "sha256": "3596207092e8eae8a7607472f82d51587acf8dc4ed90bccf1014746a92243098",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -698,8 +698,8 @@
       "name": "Nexus Core Base 2/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 305058,
-      "sha256": "d3cfbd7e5f1212dd59f3933232ffc2280931c9d4e758002f83fc426b95e03120",
+      "size": 305178,
+      "sha256": "9677686f2b1b068102bfc0453bb7d011b205d95ed7af773ad75eec6c2b71a374",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -742,8 +742,8 @@
       "name": "Nexus Core Base 3/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 432039,
-      "sha256": "0c009c746298d8cf84262220a3fc44c3e993595af9a468010ed3486aa9ace7ae",
+      "size": 432514,
+      "sha256": "9f4a4a95822aaeb65fa1d4953645a11185a1c7f90aef3b5ce8619f151191d93a",
       "theme": "humans",
       "categories": [
         "Carteles y diseño impreso",
@@ -775,8 +775,8 @@
       "name": "Nexus Core Base 4/4 · 425 en español",
       "version": 1,
       "count": 425,
-      "size": 201945,
-      "sha256": "f9f34358a805ee9c95baadc12d306a8f4f9987551c7fe66133130ac599674e33",
+      "size": 203023,
+      "sha256": "c19c1a331844d2af9cac63e731f066592fc5717bb8fdbb07e0217e0ed658b2bd",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -851,8 +851,8 @@
       "name": "Nexus Creative Experimental · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 292309,
-      "sha256": "8b0356c53d3d0d1aa9c0805f06fbd787ac504ce1014b333b5e8e9ffc2b5059cb",
+      "size": 297739,
+      "sha256": "234d8ae5c179f3a9b5bf8b8059367e59f9080cf217e85daed807ed6938065354",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -879,8 +879,8 @@
       "name": "Nexus Creative Images · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 213816,
-      "sha256": "5941bbd3aef07fb65afdfa75163cd8429cbe562a236551e0c45499f3d726ba15",
+      "size": 218466,
+      "sha256": "c9d5813b030092b9cf8ff2ffaecb1cba02f333540d2ea583e3d0382330b8b0fa",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -935,8 +935,8 @@
       "name": "Nexus Design & 3D · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 205780,
-      "sha256": "7ad1b178e91f0be888aaa5848be07ee9eace8958517c4a75e670a147ef6c21b3",
+      "size": 253990,
+      "sha256": "9476232705777490c147b009892fc7beea956c5daff9db5bc13c7a388754db13",
       "theme": "3d",
       "categories": [
         "Carteles y diseño impreso",
@@ -992,8 +992,8 @@
       "name": "Nexus Expansion · Impresión 3D · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 301622,
-      "sha256": "ab54d40552043cdf0fd7bb4e647fbd80fc2362d7cece55ed740c8b261d532dcc",
+      "size": 310172,
+      "sha256": "51e93e750700db245982d3b9dd6a9f7fea5a3a84eddb0d535032b3abe5c59c97",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
@@ -1120,8 +1120,8 @@
       "name": "Nexus Expansion II · Movimiento de cámara · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 260383,
-      "sha256": "abe2faee4151fe57bfefdd4d87698ece2fd1550855d96ff0dbc87fdb92be3591",
+      "size": 290883,
+      "sha256": "29430e8e59ce641e44d7e8c126c65c3e24dfbbce4df484b555ff6c8873ec947f",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
@@ -1136,8 +1136,8 @@
       "name": "Nexus Expansion II · Diseño para fabricación · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 254686,
-      "sha256": "9e52aa91ba61590501739a2f0828b2129cf7cae49f63f3209f6b437a021bc16a",
+      "size": 263236,
+      "sha256": "114e6ec479ab931a07fc468a88ec2a424de92db4d375c062b2aedcf45962061d",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
@@ -1184,8 +1184,8 @@
       "name": "Nexus Expansion II · Referencias múltiples · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 281888,
-      "sha256": "f2a34a868cb95ee31906becc679d95744f5c55c0c86abafa2138990186d408ac",
+      "size": 349888,
+      "sha256": "353ceddbc0e1988c10066eccd1d13a711575d9fc069de463437b5d862d789a46",
       "theme": "photography",
       "categories": [
         "Edición de precisión"
@@ -1200,8 +1200,8 @@
       "name": "Nexus Expansion II · Restauración · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 270626,
-      "sha256": "fb02772beb61574008e3104d430ef6c26a255c54c0ce1702e24b551c2b63e4d3",
+      "size": 304626,
+      "sha256": "ae583b8c160b3c32d2fd43f75e00d78b83f960b85a0e6fe13c07aee54c8dec08",
       "theme": "photography",
       "categories": [
         "Edición y restauración"
@@ -1216,8 +1216,8 @@
       "name": "Nexus Expansion II · Composición surrealista · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 237437,
-      "sha256": "10f4072aba6e0d3ed94f1f4448ab3b234895d96342ce4748767d289a22507423",
+      "size": 283937,
+      "sha256": "591f65f85c01fea1cd10d11b3730458af45d041f50e5c924cb0eb2419c5cb7e4",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
@@ -1232,8 +1232,8 @@
       "name": "Nexus Expansion II · Transferencia visual · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 278984,
-      "sha256": "870c77656d718b158398d08e2115d6395069b9dd39487a8e445d0af1ba5b6499",
+      "size": 306184,
+      "sha256": "15ceffa0ca2becaaeb601239d9e35e8fe8e6dbe0dc8674383b8fc23a954b6631",
       "theme": "photography",
       "categories": [
         "Transferencias"
@@ -1264,8 +1264,8 @@
       "name": "Nexus Expansion II · Video narrativo · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 254626,
-      "sha256": "0f52f4076f6e900a7582a1071e19592dab5daeefd1b8a6b92bdab44616c07051",
+      "size": 285126,
+      "sha256": "118403d0bb43ffb9ded34b8a261423a08ffc0a8efc7d4a8390327952bda9dc86",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
@@ -1296,8 +1296,8 @@
       "name": "Nexus Fantasy & World Builder · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 278603,
-      "sha256": "c5075a97208f5cc491e26bde17c748a0453e2fae0431a70557a41c78d6079628",
+      "size": 283253,
+      "sha256": "6dfec3e50db9eaefbd22b5482ff892cdf10e1cb8307c214c41890b0aa943c737",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -1388,8 +1388,8 @@
       "name": "Nexus Identity & Transfer Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 327595,
-      "sha256": "9790dae6abceb04f4134a5f7ea6a925ea9c8c8e0a087155a7f89f408d0364946",
+      "size": 371115,
+      "sha256": "157cde62ad7905a4c788de59f0ffed55a3e872d3ef7813cd57c676c2e9030664",
       "theme": "photography",
       "categories": [
         "Continuidad e identidad",
@@ -1422,8 +1422,8 @@
       "name": "Nexus Character · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 293326,
-      "sha256": "6bf25f3acfbae4162a9c53b85d9f4797dc6250febb14027fa17f21957e1a33ab",
+      "size": 299226,
+      "sha256": "7eb831fb1dee2d6fae0b4afe40c416c51ea5b405f933bac59b44956abd38a084",
       "theme": "humans",
       "categories": [
         "Continuidad e identidad"
@@ -1438,8 +1438,8 @@
       "name": "Nexus Cinematic · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 286395,
-      "sha256": "6e66c8094c45c58de0c1f3234bdd52ea1a2deb0b285d0017601a6a3a87004b2f",
+      "size": 292295,
+      "sha256": "50bb01d33a02ee78c66019e9a4945db90770057d55c305923685beb13ef2504a",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine"
@@ -1470,8 +1470,8 @@
       "name": "Nexus Experimental · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 284182,
-      "sha256": "8443321afb3b8a45feb1672796a3de296eefa72cbf7a87ca7f50bcf59e7591bb",
+      "size": 290082,
+      "sha256": "49ef3e85b3392f355ddb9bb537b1c17408b2d48409080847a4c84413c327b5ab",
       "theme": "illustration",
       "categories": [
         "Ilustración y arte digital"
@@ -1486,8 +1486,8 @@
       "name": "Nexus Fusion · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 284945,
-      "sha256": "fbef8f11d94f61ed1cca269d5109c33a4e4e07de664bbb09e0bd90b3771808ff",
+      "size": 331445,
+      "sha256": "378dc4410e26511cdface34fb45789358de0f82368574166a7739f35d997b1ea",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
@@ -1502,8 +1502,8 @@
       "name": "Nexus Impossible · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 295178,
-      "sha256": "7dc6d1088e8313006a2dba3c5b25269fb7c3d716e78aa6c509aaf037a1863c07",
+      "size": 301078,
+      "sha256": "f76bb58dc3c0087e203bdd320fa2395957d9fa2176f815bb7a3b61bd851af7e7",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
@@ -1518,8 +1518,8 @@
       "name": "Nexus Pet Universe · Vol. 3",
       "version": 2,
       "count": 500,
-      "size": 323981,
-      "sha256": "5ea925ba065f0b53165763ad84c2f8d26b955ada6336b584ad8ffa85a5e72cfb",
+      "size": 329641,
+      "sha256": "110bee7ffb4f7561ce8b9681f4139b6d22ef929e3dccad2fda04b46a3f0f0eb9",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
@@ -1551,8 +1551,8 @@
       "name": "Nexus Professional · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 289698,
-      "sha256": "6cf617585155e9db19d92d8585fbafc1d58ae58814eab146ad8137f75e1cbd5b",
+      "size": 295598,
+      "sha256": "876ea437af7eb96f4f443efe5f12b4cf11c2ad0a7c37abc2412a7cfede815b77",
       "theme": "marketing",
       "categories": [
         "Publicidad"
@@ -1567,8 +1567,8 @@
       "name": "Nexus Viral · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 284543,
-      "sha256": "d370ec6469a2ca0667dcc11b4ad30dbb5cba47cf783a12d727f028652b9a3239",
+      "size": 290443,
+      "sha256": "d66e64481df0d868babdd5a64eef3966cf2278bd5ccce5eac0cd88be73f64436",
       "theme": "social-media",
       "categories": [
         "Redes sociales y negocios"
@@ -1711,8 +1711,8 @@
       "name": "Nexus Cinematic Video · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 258726,
-      "sha256": "ad26d09fe59bc574f2bc23a3128ea1d254f50e760fe1f644e93ce18db9b4a304",
+      "size": 289226,
+      "sha256": "3029c492874e7bdf0ef18e1a9d2f6faf68a6167869097a24a6847516017f06c0",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
@@ -1807,8 +1807,8 @@
       "name": "Nexus Miniature Worlds · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 246732,
-      "sha256": "0c3a4b0eeb389f289b81e0db502b33d8964255df093c24248f2064de6b382c34",
+      "size": 293232,
+      "sha256": "af7a9c0c3ecfd3059d37e24b2504d10874f71b072eb5df62a8433b6997a0aa51",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
@@ -1872,8 +1872,8 @@
       "name": "Nexus Pose & Outfit Transfer · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 268887,
-      "sha256": "afb82723435346a760b899da97df5b1f32926065edb03fd6f18ceeda75522cb4",
+      "size": 302887,
+      "sha256": "50b70722bad6026766d5f6815f5233129071c94b0b2715955d5060bdd6be0bda",
       "theme": "photography",
       "categories": [
         "Transferencias"
@@ -2219,8 +2219,8 @@
       "name": "Nexus Optical Science · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 486711,
-      "sha256": "a10d523e2cf924b290176f74d6b7eee4ba01785e0ea8bd644ef6c5f6c10e78a3",
+      "size": 487809,
+      "sha256": "77b999471e387708890ae3fa1174838418d64d97fdbdb776d11aeadcbb151acb",
       "theme": "other",
       "categories": [
         "Óptica y lentes"
@@ -2353,8 +2353,8 @@
       "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
       "version": 1,
       "count": 30,
-      "size": 55887,
-      "sha256": "cfd5cd5ee57bbaf999e801d4e249359be29fa0f66e69008dcb69b12f3ad66a42",
+      "size": 55961,
+      "sha256": "14316bccfe3682273801cc1119c80a9d79392dfdf182d4baf62a6cda7635023c",
       "theme": "animals",
       "categories": [
         "Pet Story Studio · Continuidad visual",
@@ -2420,8 +2420,8 @@
       "name": "Nexus Precision Editing · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 306763,
-      "sha256": "e61d7f542d4b82c7bb873ca61ea8e0e1c6ed598a7820eda903691c5887f007ce",
+      "size": 347563,
+      "sha256": "d7c0c075f6acc843898f295c3bd5557967e191828f9ad384a655a0eef2480823",
       "theme": "photography",
       "categories": [
         "Edición de precisión",
@@ -2506,8 +2506,8 @@
       "name": "Nexus Prompt Engineering PRO · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 313911,
-      "sha256": "3e8cde8b028ae796653d1d9f26894dff91715afd01d9704aab7ea612f70f0521",
+      "size": 314766,
+      "sha256": "04e25b03dfad1287f745dd50e5056ce60a9b91d0547f3e338cba1ae16d83ae1e",
       "theme": "other",
       "categories": [
         "Prompt Engineering",
@@ -2589,8 +2589,8 @@
       "name": "Nexus Starter · 100 en español",
       "version": 1,
       "count": 100,
-      "size": 36331,
-      "sha256": "25e56b7b1068a256b50db7173fdf6dd16b16f6419891e2939f13d92f6b3198f0",
+      "size": 37560,
+      "sha256": "8c64c0dd1ff08dbab63fa34590b80420ab5d03467c05c84dff6c03b411c2d51d",
       "theme": "other",
       "categories": [
         "Análisis de datos",
@@ -2653,8 +2653,8 @@
       "name": "Nexus Video Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 212570,
-      "sha256": "9cab350efad37df4c4f1e9018bf3b9a3636845b04e0c20022549476c349d22ce",
+      "size": 240339,
+      "sha256": "a510656158e1ffb8e21cffe6d2797bbaf0050c1e33ad986a26b0d73457ae2160",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
@@ -2700,14 +2700,15 @@
       "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
       "version": 2,
       "count": 60,
-      "size": 126636,
-      "sha256": "86cea2f56bb350372763c7e6dda8c9bab50a7f1cb9ba7555def5271b2a7deeff",
+      "size": 129877,
+      "sha256": "6317030a68989fadc9fa10d19b03c1364574e145cab5defb59407f1b9d02f9de",
       "theme": "social-media",
       "categories": [
         "Tendencias virales V2"
       ],
       "source": "Colección original V2 basada en tendencias visuales y formatos sociales observados en diciembre de 2026; ampliación sin reemplazar la colección V1.",
       "promptTypes": [
+        "graphic_design",
         "image",
         "video"
       ]
@@ -2743,7 +2744,7 @@
     {
       "id": "video",
       "label": "Video",
-      "prompts": 2055
+      "prompts": 2051
     },
     {
       "id": "video_edit",
@@ -2778,7 +2779,7 @@
     {
       "id": "graphic_design",
       "label": "Diseño gráfico",
-      "prompts": 2163
+      "prompts": 2167
     },
     {
       "id": "multimodal",

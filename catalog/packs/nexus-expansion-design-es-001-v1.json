@@ -360,350 +360,350 @@
       "id": "nxu-expansion-design-02-01-01",
       "name": "Placa de mascota · motivo botánico · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo botánico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo botánico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-01-02",
       "name": "Placa de mascota · motivo botánico · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo botánico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo botánico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-01-03",
       "name": "Placa de mascota · motivo botánico · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo botánico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo botánico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-01-04",
       "name": "Placa de mascota · motivo botánico · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo botánico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo botánico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-01-05",
       "name": "Placa de mascota · motivo botánico · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo botánico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo botánico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-02-01",
       "name": "Placa de mascota · motivo marítimo · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo marítimo, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo marítimo, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-02-02",
       "name": "Placa de mascota · motivo marítimo · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo marítimo, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo marítimo, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-02-03",
       "name": "Placa de mascota · motivo marítimo · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo marítimo, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo marítimo, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-02-04",
       "name": "Placa de mascota · motivo marítimo · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo marítimo, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo marítimo, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-02-05",
       "name": "Placa de mascota · motivo marítimo · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo marítimo, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo marítimo, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-03-01",
       "name": "Placa de mascota · motivo astronómico · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo astronómico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo astronómico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-03-02",
       "name": "Placa de mascota · motivo astronómico · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo astronómico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo astronómico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-03-03",
       "name": "Placa de mascota · motivo astronómico · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo astronómico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo astronómico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-03-04",
       "name": "Placa de mascota · motivo astronómico · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo astronómico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo astronómico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-03-05",
       "name": "Placa de mascota · motivo astronómico · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo astronómico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo astronómico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-04-01",
       "name": "Placa de mascota · motivo geométrico · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo geométrico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo geométrico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-04-02",
       "name": "Placa de mascota · motivo geométrico · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo geométrico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo geométrico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-04-03",
       "name": "Placa de mascota · motivo geométrico · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo geométrico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo geométrico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-04-04",
       "name": "Placa de mascota · motivo geométrico · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo geométrico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo geométrico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-04-05",
       "name": "Placa de mascota · motivo geométrico · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo geométrico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo geométrico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-05-01",
       "name": "Placa de mascota · motivo retro · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo retro, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo retro, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-05-02",
       "name": "Placa de mascota · motivo retro · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo retro, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo retro, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-05-03",
       "name": "Placa de mascota · motivo retro · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo retro, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo retro, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-05-04",
       "name": "Placa de mascota · motivo retro · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo retro, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo retro, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-05-05",
       "name": "Placa de mascota · motivo retro · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo retro, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo retro, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-06-01",
       "name": "Placa de mascota · motivo minimalista · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo minimalista, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo minimalista, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-06-02",
       "name": "Placa de mascota · motivo minimalista · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo minimalista, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo minimalista, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-06-03",
       "name": "Placa de mascota · motivo minimalista · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo minimalista, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo minimalista, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-06-04",
       "name": "Placa de mascota · motivo minimalista · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo minimalista, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo minimalista, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-06-05",
       "name": "Placa de mascota · motivo minimalista · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo minimalista, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo minimalista, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-07-01",
       "name": "Placa de mascota · motivo art déco · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo art déco, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo art déco, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-07-02",
       "name": "Placa de mascota · motivo art déco · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo art déco, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo art déco, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-07-03",
       "name": "Placa de mascota · motivo art déco · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo art déco, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo art déco, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-07-04",
       "name": "Placa de mascota · motivo art déco · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo art déco, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo art déco, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-07-05",
       "name": "Placa de mascota · motivo art déco · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo art déco, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo art déco, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-08-01",
       "name": "Placa de mascota · motivo animal · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo animal, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo animal, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-08-02",
       "name": "Placa de mascota · motivo animal · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo animal, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo animal, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-08-03",
       "name": "Placa de mascota · motivo animal · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo animal, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo animal, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-08-04",
       "name": "Placa de mascota · motivo animal · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo animal, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo animal, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-08-05",
       "name": "Placa de mascota · motivo animal · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo animal, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo animal, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-09-01",
       "name": "Placa de mascota · motivo topográfico · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo topográfico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo topográfico, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-09-02",
       "name": "Placa de mascota · motivo topográfico · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo topográfico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo topográfico, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-09-03",
       "name": "Placa de mascota · motivo topográfico · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo topográfico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo topográfico, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-09-04",
       "name": "Placa de mascota · motivo topográfico · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo topográfico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo topográfico, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-09-05",
       "name": "Placa de mascota · motivo topográfico · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo topográfico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo topográfico, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-10-01",
       "name": "Placa de mascota · motivo floral · dos colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo floral, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo floral, usando dos colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-10-02",
       "name": "Placa de mascota · motivo floral · tres colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo floral, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo floral, usando tres colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-10-03",
       "name": "Placa de mascota · motivo floral · cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo floral, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo floral, usando cuatro colores sólidos. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-10-04",
       "name": "Placa de mascota · motivo floral · relieve conceptual de dos niveles",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo floral, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo floral, usando relieve conceptual de dos niveles. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxu-expansion-design-02-10-05",
       "name": "Placa de mascota · motivo floral · silueta monocromática cerrada",
       "cat": "Impresión 3D",
-      "prompt": "Diseña un placa de mascota con motivo floral, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD.",
+      "prompt": "Diseña un placa de mascota con motivo floral, usando silueta monocromática cerrada. Organiza el motivo en zonas amplias y separadas, evita islas diminutas y conserva un contorno continuo. Entrega referencia gráfica frontal plana, zonas cerradas, sin sombras ni degradados, fondo transparente si es compatible. No afirmes que es SVG, STL o 3MF validado; revisa fabricación en CAD. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {

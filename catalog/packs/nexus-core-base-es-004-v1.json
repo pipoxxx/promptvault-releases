@@ -1202,7 +1202,7 @@
       "id": "twistball",
       "name": "Forma de globo retorcido",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Recrea la forma como globo retorcido con segmentos inflados, brillos y uniones de látex. Usa la imagen de referencia o la descripción del usuario. Mantén reconocible el motivo principal, adaptando solo lo necesario al estilo solicitado; evita artefactos y elementos no pedidos.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Recrea la forma como globo retorcido con segmentos inflados, brillos y uniones de látex. Usa la imagen de referencia o la descripción del usuario. Mantén reconocible el motivo principal, adaptando solo lo necesario al estilo solicitado; evita artefactos y elementos no pedidos.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -1210,7 +1210,7 @@
       "id": "skyisland",
       "name": "Isla flotando en el cielo",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Representa una isla suspendida en el cielo con terreno, vegetación y base rocosa visibles, en una escena fantástica. Usa la imagen de referencia o la descripción del usuario. Mantén reconocible el motivo principal, adaptando solo lo necesario al estilo solicitado; evita artefactos y elementos no pedidos.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa una isla suspendida en el cielo con terreno, vegetación y base rocosa visibles, en una escena fantástica. Usa la imagen de referencia o la descripción del usuario. Mantén reconocible el motivo principal, adaptando solo lo necesario al estilo solicitado; evita artefactos y elementos no pedidos.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3082,7 +3082,7 @@
       "id": "modularpart",
       "name": "Pieza modular conceptual",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza el objeto dividido en módulos con uniones y orientación relativa claras. Conserva su silueta y evita prometer ensamblaje real; no inventes medidas.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza el objeto dividido en módulos con uniones y orientación relativa claras. Conserva su silueta y evita prometer ensamblaje real; no inventes medidas.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3090,7 +3090,7 @@
       "id": "stencilbridge",
       "name": "Plantilla con puentes",
       "cat": "Impresión 3D",
-      "prompt": "Genera un motivo plano monocromo con puentes visuales en islas internas para mantenerlas conectadas. Prioriza formas cerradas y contraste. La resistencia y corte requieren revisión técnica.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Genera un motivo plano monocromo con puentes visuales en islas internas para mantenerlas conectadas. Prioriza formas cerradas y contraste. La resistencia y corte requieren revisión técnica.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3098,7 +3098,7 @@
       "id": "cookiecutter",
       "name": "Concepto de cortador de galletas",
       "cat": "Impresión 3D",
-      "prompt": "Representa el motivo como contorno cerrado de cortador con vista frontal y perspectiva. Evita detalles demasiado finos; no afirmes seguridad alimentaria ni entregues un modelo fabricable.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa el motivo como contorno cerrado de cortador con vista frontal y perspectiva. Evita detalles demasiado finos; no afirmes seguridad alimentaria ni entregues un modelo fabricable.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3106,7 +3106,7 @@
       "id": "reliefdepthmap",
       "name": "Mapa conceptual de relieve",
       "cat": "Impresión 3D",
-      "prompt": "Crea una referencia en escala de grises con zonas claras elevadas y oscuras hundidas, conservando bordes y formas. No es un mapa de profundidad métrico ni un archivo 3D validado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea una referencia en escala de grises con zonas claras elevadas y oscuras hundidas, conservando bordes y formas. No es un mapa de profundidad métrico ni un archivo 3D validado.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3114,7 +3114,7 @@
       "id": "printorientation",
       "name": "Orientación visual de impresión",
       "cat": "Impresión 3D",
-      "prompt": "Muestra alternativas conceptuales de orientación del objeto respecto a una cama de impresión, destacando voladizos visibles. No inventes soportes, parámetros ni estimaciones de resistencia o tiempo.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Muestra alternativas conceptuales de orientación del objeto respecto a una cama de impresión, destacando voladizos visibles. No inventes soportes, parámetros ni estimaciones de resistencia o tiempo.",
       "engine": "Imagen",
       "promptType": "3d"
     },
@@ -3122,7 +3122,7 @@
       "id": "firstlastframe",
       "name": "Transición entre fotogramas",
       "cat": "Video y animación",
-      "prompt": "Usa la primera y última imagen como límites visuales de un clip. Describe una transición continua, preserva identidad y geometría cuando corresponda y evita objetos que aparezcan sin motivo. Si el motor no admite ambos fotogramas, crea storyboard.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Usa la primera y última imagen como límites visuales de un clip. Describe una transición continua, preserva identidad y geometría cuando corresponda y evita objetos que aparezcan sin motivo. Si el motor no admite ambos fotogramas, crea storyboard.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3130,7 +3130,7 @@
       "id": "seamlessorbit",
       "name": "Órbita continua",
       "cat": "Video y animación",
-      "prompt": "Describe un movimiento circular de cámara alrededor del sujeto estático con velocidad uniforme y cierre coincidente. Conserva formas y luz; evita deformaciones. Solicita bucle si el motor lo permite.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Describe un movimiento circular de cámara alrededor del sujeto estático con velocidad uniforme y cierre coincidente. Conserva formas y luz; evita deformaciones. Solicita bucle si el motor lo permite.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3138,7 +3138,7 @@
       "id": "matchcuttransition",
       "name": "Transición match cut",
       "cat": "Video y animación",
-      "prompt": "Conecta dos escenas mediante una forma, gesto o encuadre coincidente. Define el punto de corte y dirección de movimiento; conserva continuidad visual sin fundir elementos no indicados.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Conecta dos escenas mediante una forma, gesto o encuadre coincidente. Define el punto de corte y dirección de movimiento; conserva continuidad visual sin fundir elementos no indicados.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3146,7 +3146,7 @@
       "id": "phototolife",
       "name": "Fotografía en movimiento",
       "cat": "Video y animación",
-      "prompt": "Anima sutilmente la foto mediante respiración, parpadeo o movimiento ambiental pertinente. Mantén identidad, anatomía, cámara y composición sin deformar el rostro. No añadas acciones o diálogo no solicitados.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Anima sutilmente la foto mediante respiración, parpadeo o movimiento ambiental pertinente. Mantén identidad, anatomía, cámara y composición sin deformar el rostro. No añadas acciones o diálogo no solicitados.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3154,7 +3154,7 @@
       "id": "parallaxdepth",
       "name": "Paralaje de profundidad",
       "cat": "Video y animación",
-      "prompt": "Separa visualmente primer plano, sujeto y fondo para un movimiento de cámara leve con velocidades relativas coherentes. Evita bordes duplicados o huecos; conserva la composición original.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Separa visualmente primer plano, sujeto y fondo para un movimiento de cámara leve con velocidades relativas coherentes. Evita bordes duplicados o huecos; conserva la composición original.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3162,7 +3162,7 @@
       "id": "materialmorph",
       "name": "Transformación de material",
       "cat": "Video y animación",
-      "prompt": "Describe una transición progresiva del material inicial al final sobre la misma geometría. Mantén silueta, cámara y continuidad de reflejos sin añadir piezas o cambiar identidad.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Describe una transición progresiva del material inicial al final sobre la misma geometría. Mantén silueta, cámara y continuidad de reflejos sin añadir piezas o cambiar identidad.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -3170,7 +3170,7 @@
       "id": "stopmotionclip",
       "name": "Clip estilo stop motion",
       "cat": "Video y animación",
-      "prompt": "Genera una secuencia de movimientos discretos y consistentes con textura artesanal, cámara fija y luz estable. Define inicio, acción y cierre; conserva proporciones entre fotogramas.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Genera una secuencia de movimientos discretos y consistentes con textura artesanal, cámara fija y luz estable. Define inicio, acción y cierre; conserva proporciones entre fotogramas.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },

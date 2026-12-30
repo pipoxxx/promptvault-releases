@@ -24,7 +24,7 @@
       "id": "infinitezoomstairssoftwide",
       "name": "Escalera · escala recursiva con transición coherente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de escalera mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escalera mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "gravityfoldstairssoftwide",
       "name": "Escalera · planos gravitatorios incompatibles deliberadamente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de escalera mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escalera mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "impossiblemirrorstairssoftwide",
       "name": "Escalera · reflejo de un espacio alternativo · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de escalera mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escalera mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "mobiusstairssoftwide",
       "name": "Escalera · recorrido continuo de topología imposible · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de escalera mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escalera mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "shadowclonestairssoftwide",
       "name": "Escalera · sombras que forman siluetas independientes · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de escalera mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escalera mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "infinitezoommirrorsoftclose",
       "name": "Espejo · escala recursiva con transición coherente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de espejo mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espejo mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "gravityfoldmirrorsoftclose",
       "name": "Espejo · planos gravitatorios incompatibles deliberadamente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de espejo mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espejo mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "impossiblemirrormirrorsoftclose",
       "name": "Espejo · reflejo de un espacio alternativo · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de espejo mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espejo mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "mobiusmirrorsoftclose",
       "name": "Espejo · recorrido continuo de topología imposible · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de espejo mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espejo mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "shadowclonemirrorsoftclose",
       "name": "Espejo · sombras que forman siluetas independientes · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de espejo mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de espejo mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "infinitezoombridgesoftseries",
       "name": "Puente · escala recursiva con transición coherente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puente mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puente mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "gravityfoldbridgesoftseries",
       "name": "Puente · planos gravitatorios incompatibles deliberadamente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puente mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puente mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "impossiblemirrorbridgesoftseries",
       "name": "Puente · reflejo de un espacio alternativo · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puente mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puente mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "mobiusbridgesoftseries",
       "name": "Puente · recorrido continuo de topología imposible · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puente mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puente mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "shadowclonebridgesoftseries",
       "name": "Puente · sombras que forman siluetas independientes · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puente mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puente mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "infinitezoomlibrarysoftsquare",
       "name": "Biblioteca · escala recursiva con transición coherente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de biblioteca mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de biblioteca mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "gravityfoldlibrarysoftsquare",
       "name": "Biblioteca · planos gravitatorios incompatibles deliberadamente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de biblioteca mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de biblioteca mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "impossiblemirrorlibrarysoftsquare",
       "name": "Biblioteca · reflejo de un espacio alternativo · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de biblioteca mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de biblioteca mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "mobiuslibrarysoftsquare",
       "name": "Biblioteca · recorrido continuo de topología imposible · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de biblioteca mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de biblioteca mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "shadowclonelibrarysoftsquare",
       "name": "Biblioteca · sombras que forman siluetas independientes · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de biblioteca mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de biblioteca mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "infinitezoomstreetsoftvertical",
       "name": "Calle · escala recursiva con transición coherente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de calle mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calle mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "gravityfoldstreetsoftvertical",
       "name": "Calle · planos gravitatorios incompatibles deliberadamente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de calle mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calle mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "impossiblemirrorstreetsoftvertical",
       "name": "Calle · reflejo de un espacio alternativo · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de calle mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calle mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "mobiusstreetsoftvertical",
       "name": "Calle · recorrido continuo de topología imposible · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de calle mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calle mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "shadowclonestreetsoftvertical",
       "name": "Calle · sombras que forman siluetas independientes · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de calle mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calle mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "infinitezoomwindowsoftwide",
       "name": "Ventana · escala recursiva con transición coherente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ventana mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ventana mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "gravityfoldwindowsoftwide",
       "name": "Ventana · planos gravitatorios incompatibles deliberadamente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ventana mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ventana mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "impossiblemirrorwindowsoftwide",
       "name": "Ventana · reflejo de un espacio alternativo · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ventana mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ventana mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "mobiuswindowsoftwide",
       "name": "Ventana · recorrido continuo de topología imposible · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ventana mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ventana mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "shadowclonewindowsoftwide",
       "name": "Ventana · sombras que forman siluetas independientes · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ventana mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ventana mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "infinitezoomtowersoftclose",
       "name": "Torre · escala recursiva con transición coherente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de torre mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de torre mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "gravityfoldtowersoftclose",
       "name": "Torre · planos gravitatorios incompatibles deliberadamente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de torre mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de torre mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "impossiblemirrortowersoftclose",
       "name": "Torre · reflejo de un espacio alternativo · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de torre mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de torre mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "mobiustowersoftclose",
       "name": "Torre · recorrido continuo de topología imposible · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de torre mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de torre mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "shadowclonetowersoftclose",
       "name": "Torre · sombras que forman siluetas independientes · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de torre mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de torre mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "infinitezoomtrainsoftseries",
       "name": "Tren · escala recursiva con transición coherente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de tren mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tren mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "gravityfoldtrainsoftseries",
       "name": "Tren · planos gravitatorios incompatibles deliberadamente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de tren mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tren mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "impossiblemirrortrainsoftseries",
       "name": "Tren · reflejo de un espacio alternativo · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de tren mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tren mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "mobiustrainsoftseries",
       "name": "Tren · recorrido continuo de topología imposible · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de tren mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tren mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "shadowclonetrainsoftseries",
       "name": "Tren · sombras que forman siluetas independientes · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de tren mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tren mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "infinitezoomforestsoftsquare",
       "name": "Bosque · escala recursiva con transición coherente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de bosque mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "gravityfoldforestsoftsquare",
       "name": "Bosque · planos gravitatorios incompatibles deliberadamente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de bosque mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "impossiblemirrorforestsoftsquare",
       "name": "Bosque · reflejo de un espacio alternativo · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de bosque mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "mobiusforestsoftsquare",
       "name": "Bosque · recorrido continuo de topología imposible · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de bosque mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "shadowcloneforestsoftsquare",
       "name": "Bosque · sombras que forman siluetas independientes · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de bosque mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "infinitezoomoceansoftvertical",
       "name": "Océano · escala recursiva con transición coherente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de océano mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "gravityfoldoceansoftvertical",
       "name": "Océano · planos gravitatorios incompatibles deliberadamente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de océano mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "impossiblemirroroceansoftvertical",
       "name": "Océano · reflejo de un espacio alternativo · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de océano mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "mobiusoceansoftvertical",
       "name": "Océano · recorrido continuo de topología imposible · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de océano mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "shadowcloneoceansoftvertical",
       "name": "Océano · sombras que forman siluetas independientes · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de océano mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de océano mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "infinitezoomdesertsoftwide",
       "name": "Desierto · escala recursiva con transición coherente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de desierto mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "gravityfolddesertsoftwide",
       "name": "Desierto · planos gravitatorios incompatibles deliberadamente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de desierto mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "impossiblemirrordesertsoftwide",
       "name": "Desierto · reflejo de un espacio alternativo · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de desierto mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "mobiusdesertsoftwide",
       "name": "Desierto · recorrido continuo de topología imposible · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de desierto mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "shadowclonedesertsoftwide",
       "name": "Desierto · sombras que forman siluetas independientes · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de desierto mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "infinitezoomroomsoftclose",
       "name": "Habitación · escala recursiva con transición coherente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de habitación mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "gravityfoldroomsoftclose",
       "name": "Habitación · planos gravitatorios incompatibles deliberadamente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de habitación mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "impossiblemirrorroomsoftclose",
       "name": "Habitación · reflejo de un espacio alternativo · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de habitación mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "mobiusroomsoftclose",
       "name": "Habitación · recorrido continuo de topología imposible · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de habitación mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "shadowcloneroomsoftclose",
       "name": "Habitación · sombras que forman siluetas independientes · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de habitación mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "infinitezoomdoorsoftseries",
       "name": "Puerta · escala recursiva con transición coherente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puerta mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerta mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "gravityfolddoorsoftseries",
       "name": "Puerta · planos gravitatorios incompatibles deliberadamente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puerta mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerta mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "impossiblemirrordoorsoftseries",
       "name": "Puerta · reflejo de un espacio alternativo · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puerta mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerta mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "mobiusdoorsoftseries",
       "name": "Puerta · recorrido continuo de topología imposible · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puerta mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerta mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "shadowclonedoorsoftseries",
       "name": "Puerta · sombras que forman siluetas independientes · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de puerta mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerta mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "infinitezoomclocksoftsquare",
       "name": "Reloj · escala recursiva con transición coherente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de reloj mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "gravityfoldclocksoftsquare",
       "name": "Reloj · planos gravitatorios incompatibles deliberadamente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de reloj mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "impossiblemirrorclocksoftsquare",
       "name": "Reloj · reflejo de un espacio alternativo · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de reloj mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "mobiusclocksoftsquare",
       "name": "Reloj · recorrido continuo de topología imposible · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de reloj mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "shadowcloneclocksoftsquare",
       "name": "Reloj · sombras que forman siluetas independientes · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de reloj mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "infinitezoomgardensoftvertical",
       "name": "Jardín · escala recursiva con transición coherente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de jardín mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "gravityfoldgardensoftvertical",
       "name": "Jardín · planos gravitatorios incompatibles deliberadamente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de jardín mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "impossiblemirrorgardensoftvertical",
       "name": "Jardín · reflejo de un espacio alternativo · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de jardín mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "mobiusgardensoftvertical",
       "name": "Jardín · recorrido continuo de topología imposible · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de jardín mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "shadowclonegardensoftvertical",
       "name": "Jardín · sombras que forman siluetas independientes · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de jardín mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "infinitezoomislandsoftwide",
       "name": "Isla · escala recursiva con transición coherente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de isla mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de isla mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "gravityfoldislandsoftwide",
       "name": "Isla · planos gravitatorios incompatibles deliberadamente · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de isla mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de isla mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "impossiblemirrorislandsoftwide",
       "name": "Isla · reflejo de un espacio alternativo · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de isla mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de isla mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "mobiusislandsoftwide",
       "name": "Isla · recorrido continuo de topología imposible · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de isla mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de isla mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "shadowcloneislandsoftwide",
       "name": "Isla · sombras que forman siluetas independientes · soft / wide",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de isla mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de isla mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "infinitezoommuseumsoftclose",
       "name": "Museo · escala recursiva con transición coherente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de museo mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "gravityfoldmuseumsoftclose",
       "name": "Museo · planos gravitatorios incompatibles deliberadamente · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de museo mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "impossiblemirrormuseumsoftclose",
       "name": "Museo · reflejo de un espacio alternativo · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de museo mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "mobiusmuseumsoftclose",
       "name": "Museo · recorrido continuo de topología imposible · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de museo mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "shadowclonemuseumsoftclose",
       "name": "Museo · sombras que forman siluetas independientes · soft / close",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de museo mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "infinitezoomtunnelsoftseries",
       "name": "Túnel · escala recursiva con transición coherente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de túnel mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de túnel mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "gravityfoldtunnelsoftseries",
       "name": "Túnel · planos gravitatorios incompatibles deliberadamente · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de túnel mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de túnel mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "impossiblemirrortunnelsoftseries",
       "name": "Túnel · reflejo de un espacio alternativo · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de túnel mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de túnel mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "mobiustunnelsoftseries",
       "name": "Túnel · recorrido continuo de topología imposible · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de túnel mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de túnel mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "shadowclonetunnelsoftseries",
       "name": "Túnel · sombras que forman siluetas independientes · soft / series",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de túnel mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de túnel mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "infinitezoomwaterfallsoftsquare",
       "name": "Cascada · escala recursiva con transición coherente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de cascada mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cascada mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "gravityfoldwaterfallsoftsquare",
       "name": "Cascada · planos gravitatorios incompatibles deliberadamente · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de cascada mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cascada mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "impossiblemirrorwaterfallsoftsquare",
       "name": "Cascada · reflejo de un espacio alternativo · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de cascada mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cascada mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "mobiuswaterfallsoftsquare",
       "name": "Cascada · recorrido continuo de topología imposible · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de cascada mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cascada mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "shadowclonewaterfallsoftsquare",
       "name": "Cascada · sombras que forman siluetas independientes · soft / square",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de cascada mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cascada mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "infinitezoomcitysoftvertical",
       "name": "Ciudad · escala recursiva con transición coherente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ciudad mediante escala recursiva con transición coherente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante escala recursiva con transición coherente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "gravityfoldcitysoftvertical",
       "name": "Ciudad · planos gravitatorios incompatibles deliberadamente · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ciudad mediante planos gravitatorios incompatibles deliberadamente. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante planos gravitatorios incompatibles deliberadamente. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "impossiblemirrorcitysoftvertical",
       "name": "Ciudad · reflejo de un espacio alternativo · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ciudad mediante reflejo de un espacio alternativo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante reflejo de un espacio alternativo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "mobiuscitysoftvertical",
       "name": "Ciudad · recorrido continuo de topología imposible · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ciudad mediante recorrido continuo de topología imposible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante recorrido continuo de topología imposible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "shadowclonecitysoftvertical",
       "name": "Ciudad · sombras que forman siluetas independientes · soft / vertical",
       "cat": "Perspectivas imposibles y efectos ópticos",
-      "prompt": "Crea una propuesta visual de ciudad mediante sombras que forman siluetas independientes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ciudad mediante sombras que forman siluetas independientes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-prompt-types-v1",
-  "catalogVersion": "1.0.1",
-  "updatedAt": "2026-12-30T17:18:12.466Z",
+  "catalogVersion": "1.0.2",
+  "updatedAt": "2026-12-30T18:17:08.925Z",
   "modalities": [
     "image",
     "image_edit",
@@ -22,14 +22,14 @@
   "distribution": {
     "image": 28090,
     "image_edit": 4080,
-    "video": 2055,
+    "video": 2051,
     "video_edit": 0,
     "audio": 9,
     "text": 4265,
     "3d": 6862,
     "code": 111,
     "presentation": 3,
-    "graphic_design": 2163,
+    "graphic_design": 2167,
     "multimodal": 94,
     "pending_review": 400
   },

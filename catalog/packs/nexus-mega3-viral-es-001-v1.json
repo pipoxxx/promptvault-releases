@@ -24,7 +24,7 @@
       "id": "revealcoffeesoftwide",
       "name": "Café · revelación progresiva del tema · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de café mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "beforeaftercoffeesoftwide",
       "name": "Café · comparación antes y después sin inventar resultados · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de café mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "loopcoffeesoftwide",
       "name": "Café · secuencia con inicio y cierre visual coincidentes · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de café mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "povcoffeesoftwide",
       "name": "Café · perspectiva subjetiva con acción clara · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de café mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "splitstorycoffeesoftwide",
       "name": "Café · relato en dos paneles complementarios · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de café mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "revealoutfitsoftclose",
       "name": "Atuendo · revelación progresiva del tema · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de atuendo mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de atuendo mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "beforeafteroutfitsoftclose",
       "name": "Atuendo · comparación antes y después sin inventar resultados · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de atuendo mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de atuendo mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "loopoutfitsoftclose",
       "name": "Atuendo · secuencia con inicio y cierre visual coincidentes · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de atuendo mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de atuendo mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "povoutfitsoftclose",
       "name": "Atuendo · perspectiva subjetiva con acción clara · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de atuendo mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de atuendo mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "splitstoryoutfitsoftclose",
       "name": "Atuendo · relato en dos paneles complementarios · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de atuendo mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de atuendo mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "revealrecipesoftseries",
       "name": "Receta · revelación progresiva del tema · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de receta mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de receta mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "beforeafterrecipesoftseries",
       "name": "Receta · comparación antes y después sin inventar resultados · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de receta mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de receta mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "looprecipesoftseries",
       "name": "Receta · secuencia con inicio y cierre visual coincidentes · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de receta mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de receta mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "povrecipesoftseries",
       "name": "Receta · perspectiva subjetiva con acción clara · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de receta mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de receta mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "splitstoryrecipesoftseries",
       "name": "Receta · relato en dos paneles complementarios · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de receta mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de receta mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "revealtravelsoftsquare",
       "name": "Viaje · revelación progresiva del tema · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de viaje mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viaje mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "beforeaftertravelsoftsquare",
       "name": "Viaje · comparación antes y después sin inventar resultados · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de viaje mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viaje mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "looptravelsoftsquare",
       "name": "Viaje · secuencia con inicio y cierre visual coincidentes · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de viaje mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viaje mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "povtravelsoftsquare",
       "name": "Viaje · perspectiva subjetiva con acción clara · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de viaje mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viaje mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "splitstorytravelsoftsquare",
       "name": "Viaje · relato en dos paneles complementarios · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de viaje mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de viaje mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "revealdesksoftvertical",
       "name": "Escritorio · revelación progresiva del tema · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de escritorio mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escritorio mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "beforeafterdesksoftvertical",
       "name": "Escritorio · comparación antes y después sin inventar resultados · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de escritorio mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escritorio mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "loopdesksoftvertical",
       "name": "Escritorio · secuencia con inicio y cierre visual coincidentes · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de escritorio mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escritorio mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "povdesksoftvertical",
       "name": "Escritorio · perspectiva subjetiva con acción clara · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de escritorio mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escritorio mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "splitstorydesksoftvertical",
       "name": "Escritorio · relato en dos paneles complementarios · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de escritorio mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de escritorio mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "revealbooksoftwide",
       "name": "Libro · revelación progresiva del tema · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de libro mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "beforeafterbooksoftwide",
       "name": "Libro · comparación antes y después sin inventar resultados · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de libro mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "loopbooksoftwide",
       "name": "Libro · secuencia con inicio y cierre visual coincidentes · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de libro mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "povbooksoftwide",
       "name": "Libro · perspectiva subjetiva con acción clara · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de libro mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "splitstorybooksoftwide",
       "name": "Libro · relato en dos paneles complementarios · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de libro mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "revealplantsoftclose",
       "name": "Planta · revelación progresiva del tema · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de planta mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "beforeafterplantsoftclose",
       "name": "Planta · comparación antes y después sin inventar resultados · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de planta mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "loopplantsoftclose",
       "name": "Planta · secuencia con inicio y cierre visual coincidentes · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de planta mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "povplantsoftclose",
       "name": "Planta · perspectiva subjetiva con acción clara · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de planta mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "splitstoryplantsoftclose",
       "name": "Planta · relato en dos paneles complementarios · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de planta mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "revealcraftsoftseries",
       "name": "Manualidad · revelación progresiva del tema · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de manualidad mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de manualidad mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "beforeaftercraftsoftseries",
       "name": "Manualidad · comparación antes y después sin inventar resultados · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de manualidad mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de manualidad mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "loopcraftsoftseries",
       "name": "Manualidad · secuencia con inicio y cierre visual coincidentes · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de manualidad mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de manualidad mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "povcraftsoftseries",
       "name": "Manualidad · perspectiva subjetiva con acción clara · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de manualidad mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de manualidad mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "splitstorycraftsoftseries",
       "name": "Manualidad · relato en dos paneles complementarios · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de manualidad mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de manualidad mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "revealsneakersoftsquare",
       "name": "Zapatilla · revelación progresiva del tema · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de zapatilla mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de zapatilla mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "beforeaftersneakersoftsquare",
       "name": "Zapatilla · comparación antes y después sin inventar resultados · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de zapatilla mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de zapatilla mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "loopsneakersoftsquare",
       "name": "Zapatilla · secuencia con inicio y cierre visual coincidentes · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de zapatilla mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de zapatilla mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "povsneakersoftsquare",
       "name": "Zapatilla · perspectiva subjetiva con acción clara · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de zapatilla mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de zapatilla mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "splitstorysneakersoftsquare",
       "name": "Zapatilla · relato en dos paneles complementarios · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de zapatilla mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de zapatilla mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "revealmakeupsoftvertical",
       "name": "Maquillaje · revelación progresiva del tema · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de maquillaje mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de maquillaje mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "beforeaftermakeupsoftvertical",
       "name": "Maquillaje · comparación antes y después sin inventar resultados · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de maquillaje mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de maquillaje mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "loopmakeupsoftvertical",
       "name": "Maquillaje · secuencia con inicio y cierre visual coincidentes · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de maquillaje mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de maquillaje mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "povmakeupsoftvertical",
       "name": "Maquillaje · perspectiva subjetiva con acción clara · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de maquillaje mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de maquillaje mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "splitstorymakeupsoftvertical",
       "name": "Maquillaje · relato en dos paneles complementarios · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de maquillaje mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de maquillaje mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "revealgardensoftwide",
       "name": "Jardín · revelación progresiva del tema · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de jardín mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "beforeaftergardensoftwide",
       "name": "Jardín · comparación antes y después sin inventar resultados · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de jardín mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "loopgardensoftwide",
       "name": "Jardín · secuencia con inicio y cierre visual coincidentes · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de jardín mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "povgardensoftwide",
       "name": "Jardín · perspectiva subjetiva con acción clara · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de jardín mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "splitstorygardensoftwide",
       "name": "Jardín · relato en dos paneles complementarios · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de jardín mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "revealfitnesssoftclose",
       "name": "Ejercicio · revelación progresiva del tema · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de ejercicio mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ejercicio mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "beforeafterfitnesssoftclose",
       "name": "Ejercicio · comparación antes y después sin inventar resultados · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de ejercicio mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ejercicio mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "loopfitnesssoftclose",
       "name": "Ejercicio · secuencia con inicio y cierre visual coincidentes · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de ejercicio mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ejercicio mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "povfitnesssoftclose",
       "name": "Ejercicio · perspectiva subjetiva con acción clara · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de ejercicio mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ejercicio mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "splitstoryfitnesssoftclose",
       "name": "Ejercicio · relato en dos paneles complementarios · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de ejercicio mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ejercicio mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "revealpetsoftseries",
       "name": "Mascota · revelación progresiva del tema · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mascota mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mascota mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "beforeafterpetsoftseries",
       "name": "Mascota · comparación antes y después sin inventar resultados · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mascota mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mascota mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "looppetsoftseries",
       "name": "Mascota · secuencia con inicio y cierre visual coincidentes · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mascota mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mascota mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "povpetsoftseries",
       "name": "Mascota · perspectiva subjetiva con acción clara · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mascota mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mascota mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "splitstorypetsoftseries",
       "name": "Mascota · relato en dos paneles complementarios · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mascota mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mascota mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "revealroomsoftsquare",
       "name": "Habitación · revelación progresiva del tema · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de habitación mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "beforeafterroomsoftsquare",
       "name": "Habitación · comparación antes y después sin inventar resultados · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de habitación mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "looproomsoftsquare",
       "name": "Habitación · secuencia con inicio y cierre visual coincidentes · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de habitación mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "povroomsoftsquare",
       "name": "Habitación · perspectiva subjetiva con acción clara · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de habitación mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "splitstoryroomsoftsquare",
       "name": "Habitación · relato en dos paneles complementarios · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de habitación mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de habitación mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "revealmarketsoftvertical",
       "name": "Mercado · revelación progresiva del tema · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mercado mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mercado mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "beforeaftermarketsoftvertical",
       "name": "Mercado · comparación antes y después sin inventar resultados · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mercado mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mercado mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "loopmarketsoftvertical",
       "name": "Mercado · secuencia con inicio y cierre visual coincidentes · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mercado mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mercado mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "povmarketsoftvertical",
       "name": "Mercado · perspectiva subjetiva con acción clara · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mercado mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mercado mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "splitstorymarketsoftvertical",
       "name": "Mercado · relato en dos paneles complementarios · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de mercado mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mercado mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "revealmusicsoftwide",
       "name": "Música · revelación progresiva del tema · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de música mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "beforeaftermusicsoftwide",
       "name": "Música · comparación antes y después sin inventar resultados · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de música mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "loopmusicsoftwide",
       "name": "Música · secuencia con inicio y cierre visual coincidentes · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de música mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "povmusicsoftwide",
       "name": "Música · perspectiva subjetiva con acción clara · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de música mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "splitstorymusicsoftwide",
       "name": "Música · relato en dos paneles complementarios · soft / wide",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de música mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de música mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "revealartsoftclose",
       "name": "Obra artística · revelación progresiva del tema · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de obra artística mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de obra artística mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "beforeafterartsoftclose",
       "name": "Obra artística · comparación antes y después sin inventar resultados · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de obra artística mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de obra artística mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "loopartsoftclose",
       "name": "Obra artística · secuencia con inicio y cierre visual coincidentes · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de obra artística mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de obra artística mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "povartsoftclose",
       "name": "Obra artística · perspectiva subjetiva con acción clara · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de obra artística mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de obra artística mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "splitstoryartsoftclose",
       "name": "Obra artística · relato en dos paneles complementarios · soft / close",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de obra artística mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de obra artística mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "revealfoodsoftseries",
       "name": "Plato · revelación progresiva del tema · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de plato mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de plato mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "beforeafterfoodsoftseries",
       "name": "Plato · comparación antes y después sin inventar resultados · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de plato mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de plato mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "loopfoodsoftseries",
       "name": "Plato · secuencia con inicio y cierre visual coincidentes · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de plato mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de plato mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "povfoodsoftseries",
       "name": "Plato · perspectiva subjetiva con acción clara · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de plato mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de plato mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "splitstoryfoodsoftseries",
       "name": "Plato · relato en dos paneles complementarios · soft / series",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de plato mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de plato mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "revealgiftsoftsquare",
       "name": "Regalo · revelación progresiva del tema · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de regalo mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de regalo mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "beforeaftergiftsoftsquare",
       "name": "Regalo · comparación antes y después sin inventar resultados · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de regalo mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de regalo mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "loopgiftsoftsquare",
       "name": "Regalo · secuencia con inicio y cierre visual coincidentes · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de regalo mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de regalo mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "povgiftsoftsquare",
       "name": "Regalo · perspectiva subjetiva con acción clara · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de regalo mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de regalo mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "splitstorygiftsoftsquare",
       "name": "Regalo · relato en dos paneles complementarios · soft / square",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de regalo mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de regalo mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "revealfestivalsoftvertical",
       "name": "Festival · revelación progresiva del tema · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de festival mediante revelación progresiva del tema. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de festival mediante revelación progresiva del tema. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "beforeafterfestivalsoftvertical",
       "name": "Festival · comparación antes y después sin inventar resultados · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de festival mediante comparación antes y después sin inventar resultados. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de festival mediante comparación antes y después sin inventar resultados. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "loopfestivalsoftvertical",
       "name": "Festival · secuencia con inicio y cierre visual coincidentes · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de festival mediante secuencia con inicio y cierre visual coincidentes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de festival mediante secuencia con inicio y cierre visual coincidentes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "povfestivalsoftvertical",
       "name": "Festival · perspectiva subjetiva con acción clara · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de festival mediante perspectiva subjetiva con acción clara. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de festival mediante perspectiva subjetiva con acción clara. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "splitstoryfestivalsoftvertical",
       "name": "Festival · relato en dos paneles complementarios · soft / vertical",
       "cat": "Redes sociales y negocios",
-      "prompt": "Crea una propuesta visual de festival mediante relato en dos paneles complementarios. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de festival mediante relato en dos paneles complementarios. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. No prometas viralidad; evita texto ilegible y deja espacio para subtítulos. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

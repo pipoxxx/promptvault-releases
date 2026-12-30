@@ -24,7 +24,7 @@
       "id": "establishingstationsoftwide",
       "name": "Estación · plano general que establece geografía · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estación mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estación mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "revealstationsoftwide",
       "name": "Estación · revelación narrativa mediante primer término · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estación mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estación mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "suspensestationsoftwide",
       "name": "Estación · tensión mediante espacio negativo y luz · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estación mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estación mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "matchcutstationsoftwide",
       "name": "Estación · dos encuadres unidos por una forma común · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estación mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estación mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "aftermathstationsoftwide",
       "name": "Estación · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estación mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estación mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "establishingharborsoftclose",
       "name": "Puerto · plano general que establece geografía · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de puerto mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerto mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "revealharborsoftclose",
       "name": "Puerto · revelación narrativa mediante primer término · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de puerto mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerto mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "suspenseharborsoftclose",
       "name": "Puerto · tensión mediante espacio negativo y luz · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de puerto mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerto mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "matchcutharborsoftclose",
       "name": "Puerto · dos encuadres unidos por una forma común · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de puerto mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerto mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "aftermathharborsoftclose",
       "name": "Puerto · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de puerto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de puerto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "establishingcabinsoftseries",
       "name": "Cabaña · plano general que establece geografía · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cabaña mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabaña mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "revealcabinsoftseries",
       "name": "Cabaña · revelación narrativa mediante primer término · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cabaña mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabaña mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "suspensecabinsoftseries",
       "name": "Cabaña · tensión mediante espacio negativo y luz · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cabaña mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabaña mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "matchcutcabinsoftseries",
       "name": "Cabaña · dos encuadres unidos por una forma común · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cabaña mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabaña mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "aftermathcabinsoftseries",
       "name": "Cabaña · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cabaña mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabaña mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "establishingalleysoftsquare",
       "name": "Callejón · plano general que establece geografía · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de callejón mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de callejón mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "revealalleysoftsquare",
       "name": "Callejón · revelación narrativa mediante primer término · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de callejón mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de callejón mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "suspensealleysoftsquare",
       "name": "Callejón · tensión mediante espacio negativo y luz · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de callejón mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de callejón mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "matchcutalleysoftsquare",
       "name": "Callejón · dos encuadres unidos por una forma común · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de callejón mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de callejón mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "aftermathalleysoftsquare",
       "name": "Callejón · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de callejón mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de callejón mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "establishingtheatersoftvertical",
       "name": "Teatro · plano general que establece geografía · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de teatro mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de teatro mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "revealtheatersoftvertical",
       "name": "Teatro · revelación narrativa mediante primer término · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de teatro mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de teatro mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "suspensetheatersoftvertical",
       "name": "Teatro · tensión mediante espacio negativo y luz · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de teatro mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de teatro mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "matchcuttheatersoftvertical",
       "name": "Teatro · dos encuadres unidos por una forma común · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de teatro mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de teatro mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "aftermaththeatersoftvertical",
       "name": "Teatro · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de teatro mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de teatro mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "establishingairportsoftwide",
       "name": "Aeropuerto · plano general que establece geografía · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de aeropuerto mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de aeropuerto mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "revealairportsoftwide",
       "name": "Aeropuerto · revelación narrativa mediante primer término · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de aeropuerto mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de aeropuerto mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "suspenseairportsoftwide",
       "name": "Aeropuerto · tensión mediante espacio negativo y luz · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de aeropuerto mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de aeropuerto mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "matchcutairportsoftwide",
       "name": "Aeropuerto · dos encuadres unidos por una forma común · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de aeropuerto mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de aeropuerto mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "aftermathairportsoftwide",
       "name": "Aeropuerto · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de aeropuerto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de aeropuerto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "establishingdesertsoftclose",
       "name": "Desierto · plano general que establece geografía · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de desierto mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "revealdesertsoftclose",
       "name": "Desierto · revelación narrativa mediante primer término · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de desierto mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "suspensedesertsoftclose",
       "name": "Desierto · tensión mediante espacio negativo y luz · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de desierto mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "matchcutdesertsoftclose",
       "name": "Desierto · dos encuadres unidos por una forma común · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de desierto mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "aftermathdesertsoftclose",
       "name": "Desierto · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de desierto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de desierto mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "establishingforestsoftseries",
       "name": "Bosque · plano general que establece geografía · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de bosque mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "revealforestsoftseries",
       "name": "Bosque · revelación narrativa mediante primer término · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de bosque mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "suspenseforestsoftseries",
       "name": "Bosque · tensión mediante espacio negativo y luz · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de bosque mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "matchcutforestsoftseries",
       "name": "Bosque · dos encuadres unidos por una forma común · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de bosque mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "aftermathforestsoftseries",
       "name": "Bosque · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de bosque mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bosque mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "establishingrooftopsoftsquare",
       "name": "Azotea · plano general que establece geografía · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de azotea mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de azotea mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "revealrooftopsoftsquare",
       "name": "Azotea · revelación narrativa mediante primer término · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de azotea mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de azotea mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "suspenserooftopsoftsquare",
       "name": "Azotea · tensión mediante espacio negativo y luz · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de azotea mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de azotea mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "matchcutrooftopsoftsquare",
       "name": "Azotea · dos encuadres unidos por una forma común · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de azotea mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de azotea mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "aftermathrooftopsoftsquare",
       "name": "Azotea · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de azotea mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de azotea mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "establishingdinersoftvertical",
       "name": "Cafetería · plano general que establece geografía · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cafetería mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cafetería mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "revealdinersoftvertical",
       "name": "Cafetería · revelación narrativa mediante primer término · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cafetería mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cafetería mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "suspensedinersoftvertical",
       "name": "Cafetería · tensión mediante espacio negativo y luz · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cafetería mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cafetería mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "matchcutdinersoftvertical",
       "name": "Cafetería · dos encuadres unidos por una forma común · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cafetería mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cafetería mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "aftermathdinersoftvertical",
       "name": "Cafetería · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de cafetería mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cafetería mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "establishinghotelsoftwide",
       "name": "Hotel · plano general que establece geografía · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de hotel mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hotel mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "revealhotelsoftwide",
       "name": "Hotel · revelación narrativa mediante primer término · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de hotel mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hotel mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "suspensehotelsoftwide",
       "name": "Hotel · tensión mediante espacio negativo y luz · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de hotel mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hotel mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "matchcuthotelsoftwide",
       "name": "Hotel · dos encuadres unidos por una forma común · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de hotel mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hotel mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "aftermathhotelsoftwide",
       "name": "Hotel · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de hotel mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hotel mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "establishingsubwaysoftclose",
       "name": "Metro · plano general que establece geografía · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de metro mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de metro mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "revealsubwaysoftclose",
       "name": "Metro · revelación narrativa mediante primer término · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de metro mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de metro mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "suspensesubwaysoftclose",
       "name": "Metro · tensión mediante espacio negativo y luz · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de metro mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de metro mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "matchcutsubwaysoftclose",
       "name": "Metro · dos encuadres unidos por una forma común · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de metro mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de metro mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "aftermathsubwaysoftclose",
       "name": "Metro · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de metro mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de metro mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "establishingobservatorysoftseries",
       "name": "Observatorio · plano general que establece geografía · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de observatorio mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de observatorio mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "revealobservatorysoftseries",
       "name": "Observatorio · revelación narrativa mediante primer término · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de observatorio mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de observatorio mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "suspenseobservatorysoftseries",
       "name": "Observatorio · tensión mediante espacio negativo y luz · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de observatorio mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de observatorio mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "matchcutobservatorysoftseries",
       "name": "Observatorio · dos encuadres unidos por una forma común · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de observatorio mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de observatorio mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "aftermathobservatorysoftseries",
       "name": "Observatorio · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de observatorio mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de observatorio mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "establishingfactorysoftsquare",
       "name": "Fábrica · plano general que establece geografía · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de fábrica mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fábrica mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "revealfactorysoftsquare",
       "name": "Fábrica · revelación narrativa mediante primer término · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de fábrica mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fábrica mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "suspensefactorysoftsquare",
       "name": "Fábrica · tensión mediante espacio negativo y luz · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de fábrica mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fábrica mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "matchcutfactorysoftsquare",
       "name": "Fábrica · dos encuadres unidos por una forma común · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de fábrica mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fábrica mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "aftermathfactorysoftsquare",
       "name": "Fábrica · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de fábrica mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fábrica mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "establishinggardensoftvertical",
       "name": "Jardín · plano general que establece geografía · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de jardín mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "revealgardensoftvertical",
       "name": "Jardín · revelación narrativa mediante primer término · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de jardín mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "suspensegardensoftvertical",
       "name": "Jardín · tensión mediante espacio negativo y luz · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de jardín mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "matchcutgardensoftvertical",
       "name": "Jardín · dos encuadres unidos por una forma común · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de jardín mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "aftermathgardensoftvertical",
       "name": "Jardín · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de jardín mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardín mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "establishingbeachsoftwide",
       "name": "Playa · plano general que establece geografía · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de playa mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de playa mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "revealbeachsoftwide",
       "name": "Playa · revelación narrativa mediante primer término · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de playa mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de playa mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "suspensebeachsoftwide",
       "name": "Playa · tensión mediante espacio negativo y luz · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de playa mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de playa mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "matchcutbeachsoftwide",
       "name": "Playa · dos encuadres unidos por una forma común · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de playa mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de playa mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "aftermathbeachsoftwide",
       "name": "Playa · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / wide",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de playa mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de playa mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "establishingmountainsoftclose",
       "name": "Montaña · plano general que establece geografía · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de montaña mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de montaña mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "revealmountainsoftclose",
       "name": "Montaña · revelación narrativa mediante primer término · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de montaña mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de montaña mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "suspensemountainsoftclose",
       "name": "Montaña · tensión mediante espacio negativo y luz · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de montaña mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de montaña mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "matchcutmountainsoftclose",
       "name": "Montaña · dos encuadres unidos por una forma común · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de montaña mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de montaña mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "aftermathmountainsoftclose",
       "name": "Montaña · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / close",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de montaña mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de montaña mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "establishingstudiosoftseries",
       "name": "Estudio · plano general que establece geografía · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estudio mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estudio mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "revealstudiosoftseries",
       "name": "Estudio · revelación narrativa mediante primer término · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estudio mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estudio mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "suspensestudiosoftseries",
       "name": "Estudio · tensión mediante espacio negativo y luz · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estudio mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estudio mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "matchcutstudiosoftseries",
       "name": "Estudio · dos encuadres unidos por una forma común · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estudio mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estudio mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "aftermathstudiosoftseries",
       "name": "Estudio · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / series",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de estudio mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de estudio mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "establishingroadsoftsquare",
       "name": "Carretera · plano general que establece geografía · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de carretera mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de carretera mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "revealroadsoftsquare",
       "name": "Carretera · revelación narrativa mediante primer término · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de carretera mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de carretera mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "suspenseroadsoftsquare",
       "name": "Carretera · tensión mediante espacio negativo y luz · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de carretera mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de carretera mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "matchcutroadsoftsquare",
       "name": "Carretera · dos encuadres unidos por una forma común · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de carretera mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de carretera mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "aftermathroadsoftsquare",
       "name": "Carretera · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / square",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de carretera mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de carretera mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "establishingmuseumsoftvertical",
       "name": "Museo · plano general que establece geografía · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de museo mediante plano general que establece geografía. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante plano general que establece geografía. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "revealmuseumsoftvertical",
       "name": "Museo · revelación narrativa mediante primer término · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de museo mediante revelación narrativa mediante primer término. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante revelación narrativa mediante primer término. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "suspensemuseumsoftvertical",
       "name": "Museo · tensión mediante espacio negativo y luz · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de museo mediante tensión mediante espacio negativo y luz. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante tensión mediante espacio negativo y luz. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "matchcutmuseumsoftvertical",
       "name": "Museo · dos encuadres unidos por una forma común · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de museo mediante dos encuadres unidos por una forma común. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante dos encuadres unidos por una forma común. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "aftermathmuseumsoftvertical",
       "name": "Museo · escena posterior a un acontecimiento sugerido sin violencia gráfica · soft / vertical",
       "cat": "Escenas de cine",
-      "prompt": "Crea una propuesta visual de museo mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de museo mediante escena posterior a un acontecimiento sugerido sin violencia gráfica. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si hay referencia, conserva los rasgos y elementos que no se solicite cambiar. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

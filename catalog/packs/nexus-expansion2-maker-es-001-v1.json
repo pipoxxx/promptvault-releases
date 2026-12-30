@@ -255,35 +255,35 @@
       "id": "nxv2-maker-four-color-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · four-color · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-four-color-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · four-color · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-four-color-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · four-color · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-four-color-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · four-color · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-four-color-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · four-color · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica four-color: limita a cuatro colores sólidos y zonas cerradas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -605,35 +605,35 @@
       "id": "nxv2-maker-inlay-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · inlay · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-inlay-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · inlay · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-inlay-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · inlay · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-inlay-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · inlay · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-inlay-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · inlay · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica inlay: separa regiones para inserciones de color. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -955,35 +955,35 @@
       "id": "nxv2-maker-relief-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · relief · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-relief-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · relief · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-relief-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · relief · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-relief-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · relief · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-relief-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · relief · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica relief: propón niveles de relieve diferenciados. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -1305,35 +1305,35 @@
       "id": "nxv2-maker-silhouette-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · silhouette · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-silhouette-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · silhouette · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-silhouette-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · silhouette · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-silhouette-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · silhouette · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-silhouette-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · silhouette · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica silhouette: prioriza contorno continuo y legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -1655,35 +1655,35 @@
       "id": "nxv2-maker-layered-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · layered · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-layered-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · layered · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-layered-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · layered · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-layered-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · layered · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-layered-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · layered · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica layered: separa capas conceptuales alineadas. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -2005,35 +2005,35 @@
       "id": "nxv2-maker-snap-fit-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · snap-fit · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-snap-fit-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · snap-fit · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-snap-fit-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · snap-fit · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-snap-fit-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · snap-fit · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-snap-fit-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · snap-fit · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica snap-fit: plantea uniones desmontables con tolerancias por verificar. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -2355,35 +2355,35 @@
       "id": "nxv2-maker-modular-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · modular · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-modular-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · modular · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-modular-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · modular · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-modular-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · modular · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-modular-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · modular · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica modular: divide en módulos con interfaces claras. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -2705,35 +2705,35 @@
       "id": "nxv2-maker-emboss-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · emboss · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-emboss-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · emboss · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-emboss-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · emboss · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-emboss-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · emboss · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-emboss-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · emboss · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica emboss: plantea grabado elevado legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -3055,35 +3055,35 @@
       "id": "nxv2-maker-deboss-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · deboss · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-deboss-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · deboss · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-deboss-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · deboss · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-deboss-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · deboss · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-deboss-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · deboss · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica deboss: plantea grabado hundido legible. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
@@ -3405,35 +3405,35 @@
       "id": "nxv2-maker-stencil-08-clean",
       "name": "Diseño para fabricación · Etiqueta de mascota · stencil · Limpio",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza lectura clara del efecto, fondo sobrio y composición sin elementos distractores. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-stencil-08-detail",
       "name": "Diseño para fabricación · Etiqueta de mascota · stencil · Detalle",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Prioriza detalles materiales, bordes limpios y coherencia entre primer plano y fondo. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-stencil-08-dramatic",
       "name": "Diseño para fabricación · Etiqueta de mascota · stencil · Dramático",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Usa contraste dirigido y jerarquía visual marcada sin ocultar la acción principal. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-stencil-08-natural",
       "name": "Diseño para fabricación · Etiqueta de mascota · stencil · Natural",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Mantén una apariencia natural, color moderado y transiciones discretas. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {
       "id": "nxv2-maker-stencil-08-editorial",
       "name": "Diseño para fabricación · Etiqueta de mascota · stencil · Editorial",
       "cat": "Impresión 3D",
-      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos.",
+      "prompt": "Encargo: etiqueta de mascota. Técnica stencil: evita islas desconectadas mediante puentes. Entrega referencia conceptual frontal, no un archivo CAD validado; comprueba tolerancias y fabricabilidad antes de imprimir. Organiza la composición con espacio negativo y jerarquía editorial, sin añadir textos. Conserva la identidad, especie o raza real, morfología, tamaño, pelaje o plumaje, colores, manchas y rasgos individuales del animal de referencia sin antropomorfizarlo.",
       "promptType": "3d"
     },
     {

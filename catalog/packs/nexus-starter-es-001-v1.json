@@ -360,42 +360,42 @@
       "id": "rackfocusreveal",
       "name": "Revelación por cambio de foco",
       "cat": "Video y animación",
-      "prompt": "Genera un plano continuo donde el foco pasa de un elemento cercano al sujeto del fondo. Define inicio y final nítidos, transición gradual, cámara fija y ausencia de deformaciones.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Genera un plano continuo donde el foco pasa de un elemento cercano al sujeto del fondo. Define inicio y final nítidos, transición gradual, cámara fija y ausencia de deformaciones.",
       "promptType": "video"
     },
     {
       "id": "productassemblyloop",
       "name": "Bucle de montaje de producto",
       "cat": "Video y animación",
-      "prompt": "Anima una secuencia conceptual de piezas que se ensamblan y vuelven al estado inicial. Conserva cantidad, forma y color de piezas, cámara fija y continuidad; no inventes funcionamiento interno no visible.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Anima una secuencia conceptual de piezas que se ensamblan y vuelven al estado inicial. Conserva cantidad, forma y color de piezas, cámara fija y continuidad; no inventes funcionamiento interno no visible.",
       "promptType": "video"
     },
     {
       "id": "lightshiftportrait",
       "name": "Retrato con luz cambiante",
       "cat": "Video y animación",
-      "prompt": "Crea un clip de retrato con el sujeto inmóvil y una luz lateral que pasa de cálida a fría. Preserva facciones, ropa y encuadre; cambia solo la iluminación sin parpadeo.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Crea un clip de retrato con el sujeto inmóvil y una luz lateral que pasa de cálida a fría. Preserva facciones, ropa y encuadre; cambia solo la iluminación sin parpadeo.",
       "promptType": "video"
     },
     {
       "id": "weatherwindowloop",
       "name": "Bucle de ventana lluviosa",
       "cat": "Video y animación",
-      "prompt": "Anima gotas deslizándose por una ventana con fondo urbano estable y reflejos sutiles. Mantén movimiento continuo, sin cortes ni cambios de geometría, con cierre visual compatible con el inicio.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Anima gotas deslizándose por una ventana con fondo urbano estable y reflejos sutiles. Mantén movimiento continuo, sin cortes ni cambios de geometría, con cierre visual compatible con el inicio.",
       "promptType": "video"
     },
     {
       "id": "stopmotionrecipe",
       "name": "Receta en stop motion",
       "cat": "Video y animación",
-      "prompt": "Representa una receta aportada mediante tomas cenitales de ingredientes que aparecen en secuencia. Conserva cantidades relativas y orden de pasos, sin sustituir ingredientes ni añadir texto ilegible.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Representa una receta aportada mediante tomas cenitales de ingredientes que aparecen en secuencia. Conserva cantidades relativas y orden de pasos, sin sustituir ingredientes ni añadir texto ilegible.",
       "promptType": "video"
     },
     {
       "id": "objectscalevideo",
       "name": "Video con escala coherente",
       "cat": "Video y animación",
-      "prompt": "Muestra el objeto de referencia al lado de una regla o elemento de escala especificado, con movimiento suave de cámara. No atribuyas dimensiones si no se entregan; mantén la relación de tamaños.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Muestra el objeto de referencia al lado de una regla o elemento de escala especificado, con movimiento suave de cámara. No atribuyas dimensiones si no se entregan; mantén la relación de tamaños.",
       "promptType": "video"
     },
     {
@@ -409,21 +409,21 @@
       "id": "shadowtimelapse",
       "name": "Timelapse de sombras",
       "cat": "Video y animación",
-      "prompt": "Genera un clip de un espacio fijo donde la luz solar y sombras evolucionan gradualmente. Mantén arquitectura y mobiliario constantes, sin saltos ni cambios de exposición bruscos.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Genera un clip de un espacio fijo donde la luz solar y sombras evolucionan gradualmente. Mantén arquitectura y mobiliario constantes, sin saltos ni cambios de exposición bruscos.",
       "promptType": "video"
     },
     {
       "id": "handgesturecontinuity",
       "name": "Continuidad de gesto de manos",
       "cat": "Video y animación",
-      "prompt": "Anima el gesto descrito usando manos de referencia, con movimiento anatómico natural, número constante de dedos, agarre coherente y objeto estable; evita cambios de identidad.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Anima el gesto descrito usando manos de referencia, con movimiento anatómico natural, número constante de dedos, agarre coherente y objeto estable; evita cambios de identidad.",
       "promptType": "video"
     },
     {
       "id": "shotreverseboard",
       "name": "Plano y contraplano",
       "cat": "Video y animación",
-      "prompt": "Crea una hoja de referencia de dos planos de conversación con miradas coherentes, eje espacial constante y luz equivalente. Conserva identidad, vestuario y ubicación de los personajes.",
+      "prompt": "Crea un VIDEO con movimiento visible y continuidad temporal: Crea una hoja de referencia de dos planos de conversación con miradas coherentes, eje espacial constante y luz equivalente. Conserva identidad, vestuario y ubicación de los personajes.",
       "promptType": "video"
     },
     {
@@ -570,7 +570,7 @@
       "id": "lensreflectioncleanup",
       "name": "Limpiar reflejo de lente",
       "cat": "Edición de precisión",
-      "prompt": "Reduce solo el reflejo no deseado marcado en las gafas o lente. Preserva marco, transparencia, ojos y luz de la escena; no reconstruyas rasgos ocultos sin evidencia.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Reduce solo el reflejo no deseado marcado en las gafas o lente. Preserva marco, transparencia, ojos y luz de la escena; no reconstruyas rasgos ocultos sin evidencia.",
       "promptType": "image_edit"
     },
     {
@@ -584,7 +584,7 @@
       "id": "backgroundedgepolish",
       "name": "Pulir borde de recorte",
       "cat": "Edición de precisión",
-      "prompt": "Refina solo los bordes del sujeto recortado, conservando pelos finos y transparencias naturales. No cambies el contorno real ni reemplaces el fondo salvo indicación.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Refina solo los bordes del sujeto recortado, conservando pelos finos y transparencias naturales. No cambies el contorno real ni reemplaces el fondo salvo indicación.",
       "promptType": "image_edit"
     },
     {
@@ -612,21 +612,21 @@
       "id": "clothingwrinkleedit",
       "name": "Suavizar arruga de ropa",
       "cat": "Edición de precisión",
-      "prompt": "Reduce solo las arrugas indicadas en la prenda sin borrar trama, costuras, volumen corporal ni pliegues naturales. Conserva color y patrón de tela.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Reduce solo las arrugas indicadas en la prenda sin borrar trama, costuras, volumen corporal ni pliegues naturales. Conserva color y patrón de tela.",
       "promptType": "image_edit"
     },
     {
       "id": "localglarebalance",
       "name": "Equilibrar brillo localizado",
       "cat": "Edición de precisión",
-      "prompt": "Reduce el brillo especular excesivo en la zona marcada sin modificar la forma del material. Mantén reflejos que aportan volumen y evita inventar detalles quemados.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Reduce el brillo especular excesivo en la zona marcada sin modificar la forma del material. Mantén reflejos que aportan volumen y evita inventar detalles quemados.",
       "promptType": "image_edit"
     },
     {
       "id": "photoedgeextension",
       "name": "Extensión controlada de borde",
       "cat": "Edición de precisión",
-      "prompt": "Amplía el lienzo por el lado indicado conservando todos los píxeles centrales de referencia en lo posible. Prolonga líneas y texturas de forma coherente sin duplicar objetos.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Amplía el lienzo por el lado indicado conservando todos los píxeles centrales de referencia en lo posible. Prolonga líneas y texturas de forma coherente sin duplicar objetos.",
       "promptType": "image_edit"
     },
     {

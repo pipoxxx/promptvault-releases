@@ -24,7 +24,7 @@
       "id": "heroperfumesoftwide",
       "name": "Perfume · imagen principal con producto protagonista · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de perfume mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de perfume mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "explodedperfumesoftwide",
       "name": "Perfume · despiece conceptual sin inventar componentes técnicos · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de perfume mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de perfume mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "lifestyleperfumesoftwide",
       "name": "Perfume · uso contextual verosímil · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de perfume mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de perfume mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "packshotperfumesoftwide",
       "name": "Perfume · fotografía limpia de catálogo · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de perfume mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de perfume mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "campaignperfumesoftwide",
       "name": "Perfume · composición publicitaria con espacio para texto · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de perfume mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de perfume mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "herowatchsoftclose",
       "name": "Reloj · imagen principal con producto protagonista · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de reloj mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "explodedwatchsoftclose",
       "name": "Reloj · despiece conceptual sin inventar componentes técnicos · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de reloj mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "lifestylewatchsoftclose",
       "name": "Reloj · uso contextual verosímil · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de reloj mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "packshotwatchsoftclose",
       "name": "Reloj · fotografía limpia de catálogo · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de reloj mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "campaignwatchsoftclose",
       "name": "Reloj · composición publicitaria con espacio para texto · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de reloj mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de reloj mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "heroshoesoftseries",
       "name": "Calzado · imagen principal con producto protagonista · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de calzado mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calzado mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "explodedshoesoftseries",
       "name": "Calzado · despiece conceptual sin inventar componentes técnicos · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de calzado mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calzado mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "lifestyleshoesoftseries",
       "name": "Calzado · uso contextual verosímil · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de calzado mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calzado mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "packshotshoesoftseries",
       "name": "Calzado · fotografía limpia de catálogo · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de calzado mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calzado mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "campaignshoesoftseries",
       "name": "Calzado · composición publicitaria con espacio para texto · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de calzado mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de calzado mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "herobagsoftsquare",
       "name": "Bolso · imagen principal con producto protagonista · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de bolso mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bolso mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "explodedbagsoftsquare",
       "name": "Bolso · despiece conceptual sin inventar componentes técnicos · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de bolso mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bolso mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "lifestylebagsoftsquare",
       "name": "Bolso · uso contextual verosímil · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de bolso mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bolso mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "packshotbagsoftsquare",
       "name": "Bolso · fotografía limpia de catálogo · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de bolso mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bolso mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "campaignbagsoftsquare",
       "name": "Bolso · composición publicitaria con espacio para texto · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de bolso mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bolso mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "herocoffeesoftvertical",
       "name": "Café · imagen principal con producto protagonista · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de café mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "explodedcoffeesoftvertical",
       "name": "Café · despiece conceptual sin inventar componentes técnicos · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de café mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "lifestylecoffeesoftvertical",
       "name": "Café · uso contextual verosímil · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de café mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "packshotcoffeesoftvertical",
       "name": "Café · fotografía limpia de catálogo · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de café mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "campaigncoffeesoftvertical",
       "name": "Café · composición publicitaria con espacio para texto · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de café mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de café mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "heroteasoftwide",
       "name": "Té · imagen principal con producto protagonista · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de té mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de té mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "explodedteasoftwide",
       "name": "Té · despiece conceptual sin inventar componentes técnicos · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de té mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de té mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "lifestyleteasoftwide",
       "name": "Té · uso contextual verosímil · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de té mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de té mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "packshotteasoftwide",
       "name": "Té · fotografía limpia de catálogo · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de té mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de té mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "campaignteasoftwide",
       "name": "Té · composición publicitaria con espacio para texto · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de té mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de té mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "herosoapsoftclose",
       "name": "Jabón · imagen principal con producto protagonista · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de jabón mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jabón mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "explodedsoapsoftclose",
       "name": "Jabón · despiece conceptual sin inventar componentes técnicos · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de jabón mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jabón mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "lifestylesoapsoftclose",
       "name": "Jabón · uso contextual verosímil · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de jabón mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jabón mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "packshotsoapsoftclose",
       "name": "Jabón · fotografía limpia de catálogo · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de jabón mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jabón mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "campaignsoapsoftclose",
       "name": "Jabón · composición publicitaria con espacio para texto · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de jabón mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jabón mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "herolampsoftseries",
       "name": "Lámpara · imagen principal con producto protagonista · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de lámpara mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lámpara mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "explodedlampsoftseries",
       "name": "Lámpara · despiece conceptual sin inventar componentes técnicos · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de lámpara mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lámpara mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "lifestylelampsoftseries",
       "name": "Lámpara · uso contextual verosímil · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de lámpara mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lámpara mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "packshotlampsoftseries",
       "name": "Lámpara · fotografía limpia de catálogo · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de lámpara mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lámpara mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "campaignlampsoftseries",
       "name": "Lámpara · composición publicitaria con espacio para texto · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de lámpara mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de lámpara mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "herochairsoftsquare",
       "name": "Silla · imagen principal con producto protagonista · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de silla mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silla mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "explodedchairsoftsquare",
       "name": "Silla · despiece conceptual sin inventar componentes técnicos · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de silla mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silla mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "lifestylechairsoftsquare",
       "name": "Silla · uso contextual verosímil · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de silla mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silla mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "packshotchairsoftsquare",
       "name": "Silla · fotografía limpia de catálogo · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de silla mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silla mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "campaignchairsoftsquare",
       "name": "Silla · composición publicitaria con espacio para texto · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de silla mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de silla mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "herobottlesoftvertical",
       "name": "Botella · imagen principal con producto protagonista · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de botella mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de botella mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "explodedbottlesoftvertical",
       "name": "Botella · despiece conceptual sin inventar componentes técnicos · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de botella mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de botella mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "lifestylebottlesoftvertical",
       "name": "Botella · uso contextual verosímil · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de botella mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de botella mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "packshotbottlesoftvertical",
       "name": "Botella · fotografía limpia de catálogo · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de botella mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de botella mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "campaignbottlesoftvertical",
       "name": "Botella · composición publicitaria con espacio para texto · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de botella mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de botella mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "heroheadphonessoftwide",
       "name": "Audífonos · imagen principal con producto protagonista · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de audífonos mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de audífonos mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "explodedheadphonessoftwide",
       "name": "Audífonos · despiece conceptual sin inventar componentes técnicos · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de audífonos mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de audífonos mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "lifestyleheadphonessoftwide",
       "name": "Audífonos · uso contextual verosímil · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de audífonos mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de audífonos mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "packshotheadphonessoftwide",
       "name": "Audífonos · fotografía limpia de catálogo · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de audífonos mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de audífonos mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "campaignheadphonessoftwide",
       "name": "Audífonos · composición publicitaria con espacio para texto · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de audífonos mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de audífonos mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "herocamerasoftclose",
       "name": "Cámara · imagen principal con producto protagonista · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cámara mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cámara mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "explodedcamerasoftclose",
       "name": "Cámara · despiece conceptual sin inventar componentes técnicos · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cámara mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cámara mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "lifestylecamerasoftclose",
       "name": "Cámara · uso contextual verosímil · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cámara mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cámara mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "packshotcamerasoftclose",
       "name": "Cámara · fotografía limpia de catálogo · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cámara mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cámara mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "campaigncamerasoftclose",
       "name": "Cámara · composición publicitaria con espacio para texto · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cámara mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cámara mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "herobooksoftseries",
       "name": "Libro · imagen principal con producto protagonista · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de libro mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "explodedbooksoftseries",
       "name": "Libro · despiece conceptual sin inventar componentes técnicos · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de libro mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "lifestylebooksoftseries",
       "name": "Libro · uso contextual verosímil · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de libro mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "packshotbooksoftseries",
       "name": "Libro · fotografía limpia de catálogo · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de libro mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "campaignbooksoftseries",
       "name": "Libro · composición publicitaria con espacio para texto · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de libro mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de libro mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "herochocolatesoftsquare",
       "name": "Chocolate · imagen principal con producto protagonista · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de chocolate mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chocolate mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "explodedchocolatesoftsquare",
       "name": "Chocolate · despiece conceptual sin inventar componentes técnicos · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de chocolate mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chocolate mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "lifestylechocolatesoftsquare",
       "name": "Chocolate · uso contextual verosímil · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de chocolate mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chocolate mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "packshotchocolatesoftsquare",
       "name": "Chocolate · fotografía limpia de catálogo · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de chocolate mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chocolate mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "campaignchocolatesoftsquare",
       "name": "Chocolate · composición publicitaria con espacio para texto · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de chocolate mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chocolate mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "herojewelrysoftvertical",
       "name": "Joyería · imagen principal con producto protagonista · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de joyería mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de joyería mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "explodedjewelrysoftvertical",
       "name": "Joyería · despiece conceptual sin inventar componentes técnicos · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de joyería mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de joyería mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "lifestylejewelrysoftvertical",
       "name": "Joyería · uso contextual verosímil · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de joyería mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de joyería mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "packshotjewelrysoftvertical",
       "name": "Joyería · fotografía limpia de catálogo · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de joyería mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de joyería mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "campaignjewelrysoftvertical",
       "name": "Joyería · composición publicitaria con espacio para texto · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de joyería mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de joyería mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "heroceramicsoftwide",
       "name": "Cerámica · imagen principal con producto protagonista · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cerámica mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cerámica mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "explodedceramicsoftwide",
       "name": "Cerámica · despiece conceptual sin inventar componentes técnicos · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cerámica mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cerámica mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "lifestyleceramicsoftwide",
       "name": "Cerámica · uso contextual verosímil · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cerámica mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cerámica mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "packshotceramicsoftwide",
       "name": "Cerámica · fotografía limpia de catálogo · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cerámica mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cerámica mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "campaignceramicsoftwide",
       "name": "Cerámica · composición publicitaria con espacio para texto · soft / wide",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cerámica mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cerámica mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "heroplantsoftclose",
       "name": "Planta · imagen principal con producto protagonista · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de planta mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "explodedplantsoftclose",
       "name": "Planta · despiece conceptual sin inventar componentes técnicos · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de planta mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "lifestyleplantsoftclose",
       "name": "Planta · uso contextual verosímil · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de planta mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "packshotplantsoftclose",
       "name": "Planta · fotografía limpia de catálogo · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de planta mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "campaignplantsoftclose",
       "name": "Planta · composición publicitaria con espacio para texto · soft / close",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de planta mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de planta mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "heronotebooksoftseries",
       "name": "Cuaderno · imagen principal con producto protagonista · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cuaderno mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cuaderno mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "explodednotebooksoftseries",
       "name": "Cuaderno · despiece conceptual sin inventar componentes técnicos · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cuaderno mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cuaderno mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "lifestylenotebooksoftseries",
       "name": "Cuaderno · uso contextual verosímil · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cuaderno mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cuaderno mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "packshotnotebooksoftseries",
       "name": "Cuaderno · fotografía limpia de catálogo · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cuaderno mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cuaderno mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "campaignnotebooksoftseries",
       "name": "Cuaderno · composición publicitaria con espacio para texto · soft / series",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de cuaderno mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cuaderno mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "heroglassessoftsquare",
       "name": "Gafas · imagen principal con producto protagonista · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de gafas mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gafas mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "explodedglassessoftsquare",
       "name": "Gafas · despiece conceptual sin inventar componentes técnicos · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de gafas mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gafas mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "lifestyleglassessoftsquare",
       "name": "Gafas · uso contextual verosímil · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de gafas mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gafas mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "packshotglassessoftsquare",
       "name": "Gafas · fotografía limpia de catálogo · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de gafas mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gafas mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "campaignglassessoftsquare",
       "name": "Gafas · composición publicitaria con espacio para texto · soft / square",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de gafas mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gafas mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "herospeakersoftvertical",
       "name": "Altavoz · imagen principal con producto protagonista · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de altavoz mediante imagen principal con producto protagonista. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de altavoz mediante imagen principal con producto protagonista. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "explodedspeakersoftvertical",
       "name": "Altavoz · despiece conceptual sin inventar componentes técnicos · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de altavoz mediante despiece conceptual sin inventar componentes técnicos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de altavoz mediante despiece conceptual sin inventar componentes técnicos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "lifestylespeakersoftvertical",
       "name": "Altavoz · uso contextual verosímil · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de altavoz mediante uso contextual verosímil. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de altavoz mediante uso contextual verosímil. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "packshotspeakersoftvertical",
       "name": "Altavoz · fotografía limpia de catálogo · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de altavoz mediante fotografía limpia de catálogo. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de altavoz mediante fotografía limpia de catálogo. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "campaignspeakersoftvertical",
       "name": "Altavoz · composición publicitaria con espacio para texto · soft / vertical",
       "cat": "Publicidad",
-      "prompt": "Crea una propuesta visual de altavoz mediante composición publicitaria con espacio para texto. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de altavoz mediante composición publicitaria con espacio para texto. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Conserva marca y geometría del producto de referencia; no inventes logotipos ni afirmaciones comerciales. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

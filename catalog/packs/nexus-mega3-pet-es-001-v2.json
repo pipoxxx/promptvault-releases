@@ -24,7 +24,7 @@
       "id": "movieposterdachshundsoftwide",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -59,7 +59,7 @@
       "id": "royalportraitdachshundsoftwide",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "tinyworlddachshundsoftwide",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "storybookdachshundsoftwide",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "spaceexplorerdachshundsoftwide",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "moviepostercatsoftclose",
       "name": "Gato · cartel de aventura protagonizado por la mascota · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de gato mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de gato mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -234,7 +234,7 @@
       "id": "royalportraitcatsoftclose",
       "name": "Gato · retrato ceremonial con accesorios no restrictivos · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de gato mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gato mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "tinyworldcatsoftclose",
       "name": "Gato · escenario miniatura a escala del animal · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de gato mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gato mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "storybookcatsoftclose",
       "name": "Gato · ilustración narrativa con anatomía reconocible · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de gato mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gato mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "spaceexplorercatsoftclose",
       "name": "Gato · entorno espacial ficticio sin poner al animal en peligro · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de gato mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de gato mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "movieposterrabbitsoftseries",
       "name": "Conejo · cartel de aventura protagonizado por la mascota · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de conejo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de conejo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -409,7 +409,7 @@
       "id": "royalportraitrabbitsoftseries",
       "name": "Conejo · retrato ceremonial con accesorios no restrictivos · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de conejo mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de conejo mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "tinyworldrabbitsoftseries",
       "name": "Conejo · escenario miniatura a escala del animal · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de conejo mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de conejo mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "storybookrabbitsoftseries",
       "name": "Conejo · ilustración narrativa con anatomía reconocible · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de conejo mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de conejo mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "spaceexplorerrabbitsoftseries",
       "name": "Conejo · entorno espacial ficticio sin poner al animal en peligro · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de conejo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de conejo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "movieposterparrotsoftsquare",
       "name": "Loro · cartel de aventura protagonizado por la mascota · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de loro mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de loro mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -584,7 +584,7 @@
       "id": "royalportraitparrotsoftsquare",
       "name": "Loro · retrato ceremonial con accesorios no restrictivos · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de loro mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de loro mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "tinyworldparrotsoftsquare",
       "name": "Loro · escenario miniatura a escala del animal · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de loro mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de loro mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "storybookparrotsoftsquare",
       "name": "Loro · ilustración narrativa con anatomía reconocible · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de loro mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de loro mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "spaceexplorerparrotsoftsquare",
       "name": "Loro · entorno espacial ficticio sin poner al animal en peligro · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de loro mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de loro mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "movieposterhamstersoftvertical",
       "name": "Hámster · cartel de aventura protagonizado por la mascota · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hámster mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de hámster mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -759,7 +759,7 @@
       "id": "royalportraithamstersoftvertical",
       "name": "Hámster · retrato ceremonial con accesorios no restrictivos · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hámster mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hámster mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "tinyworldhamstersoftvertical",
       "name": "Hámster · escenario miniatura a escala del animal · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hámster mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hámster mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "storybookhamstersoftvertical",
       "name": "Hámster · ilustración narrativa con anatomía reconocible · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hámster mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hámster mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "spaceexplorerhamstersoftvertical",
       "name": "Hámster · entorno espacial ficticio sin poner al animal en peligro · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hámster mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hámster mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "movieposterturtlesoftwide",
       "name": "Tortuga · cartel de aventura protagonizado por la mascota · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de tortuga mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de tortuga mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -934,7 +934,7 @@
       "id": "royalportraitturtlesoftwide",
       "name": "Tortuga · retrato ceremonial con accesorios no restrictivos · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de tortuga mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tortuga mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "tinyworldturtlesoftwide",
       "name": "Tortuga · escenario miniatura a escala del animal · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de tortuga mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tortuga mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "storybookturtlesoftwide",
       "name": "Tortuga · ilustración narrativa con anatomía reconocible · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de tortuga mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tortuga mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "spaceexplorerturtlesoftwide",
       "name": "Tortuga · entorno espacial ficticio sin poner al animal en peligro · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de tortuga mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de tortuga mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "movieposterpoodlesoftclose",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "royalportraitpoodlesoftclose",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "tinyworldpoodlesoftclose",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "storybookpoodlesoftclose",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "spaceexplorerpoodlesoftclose",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "movieposterbeaglesoftseries",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "royalportraitbeaglesoftseries",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "tinyworldbeaglesoftseries",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "storybookbeaglesoftseries",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "spaceexplorerbeaglesoftseries",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "movieposterbulldogsoftsquare",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "royalportraitbulldogsoftsquare",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "tinyworldbulldogsoftsquare",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "storybookbulldogsoftsquare",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "spaceexplorerbulldogsoftsquare",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "movieposterhuskysoftvertical",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "royalportraithuskysoftvertical",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "tinyworldhuskysoftvertical",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "storybookhuskysoftvertical",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "spaceexplorerhuskysoftvertical",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "movieposterretrieversoftwide",
       "name": "Retriever · cartel de aventura protagonizado por la mascota · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de retriever mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de retriever mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "royalportraitretrieversoftwide",
       "name": "Retriever · retrato ceremonial con accesorios no restrictivos · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de retriever mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de retriever mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "tinyworldretrieversoftwide",
       "name": "Retriever · escenario miniatura a escala del animal · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de retriever mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de retriever mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "storybookretrieversoftwide",
       "name": "Retriever · ilustración narrativa con anatomía reconocible · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de retriever mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de retriever mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "spaceexplorerretrieversoftwide",
       "name": "Retriever · entorno espacial ficticio sin poner al animal en peligro · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de retriever mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de retriever mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "movieposterchihuahuasoftclose",
       "name": "Mascota de referencia · cartel de aventura protagonizado por la mascota · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "royalportraitchihuahuasoftclose",
       "name": "Mascota de referencia · retrato ceremonial con accesorios no restrictivos · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "tinyworldchihuahuasoftclose",
       "name": "Mascota de referencia · escenario miniatura a escala del animal · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "storybookchihuahuasoftclose",
       "name": "Mascota de referencia · ilustración narrativa con anatomía reconocible · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "spaceexplorerchihuahuasoftclose",
       "name": "Mascota de referencia · entorno espacial ficticio sin poner al animal en peligro · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual protagonizada por el animal de la imagen de referencia, conservando su identidad, especie o raza real, anatomía, proporciones, pelaje o plumaje, colores, manchas y características individuales, mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "movieposterferretsoftseries",
       "name": "Hurón · cartel de aventura protagonizado por la mascota · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hurón mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de hurón mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "royalportraitferretsoftseries",
       "name": "Hurón · retrato ceremonial con accesorios no restrictivos · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hurón mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hurón mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "tinyworldferretsoftseries",
       "name": "Hurón · escenario miniatura a escala del animal · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hurón mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hurón mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "storybookferretsoftseries",
       "name": "Hurón · ilustración narrativa con anatomía reconocible · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hurón mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hurón mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "spaceexplorerferretsoftseries",
       "name": "Hurón · entorno espacial ficticio sin poner al animal en peligro · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de hurón mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de hurón mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "movieposterguineapigsoftsquare",
       "name": "Cobaya · cartel de aventura protagonizado por la mascota · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cobaya mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de cobaya mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "royalportraitguineapigsoftsquare",
       "name": "Cobaya · retrato ceremonial con accesorios no restrictivos · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cobaya mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cobaya mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "tinyworldguineapigsoftsquare",
       "name": "Cobaya · escenario miniatura a escala del animal · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cobaya mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cobaya mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "storybookguineapigsoftsquare",
       "name": "Cobaya · ilustración narrativa con anatomía reconocible · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cobaya mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cobaya mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "spaceexplorerguineapigsoftsquare",
       "name": "Cobaya · entorno espacial ficticio sin poner al animal en peligro · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cobaya mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cobaya mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "moviepostercockatielsoftvertical",
       "name": "Ninfa · cartel de aventura protagonizado por la mascota · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de ninfa mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de ninfa mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "royalportraitcockatielsoftvertical",
       "name": "Ninfa · retrato ceremonial con accesorios no restrictivos · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de ninfa mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ninfa mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "tinyworldcockatielsoftvertical",
       "name": "Ninfa · escenario miniatura a escala del animal · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de ninfa mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ninfa mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "storybookcockatielsoftvertical",
       "name": "Ninfa · ilustración narrativa con anatomía reconocible · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de ninfa mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ninfa mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "spaceexplorercockatielsoftvertical",
       "name": "Ninfa · entorno espacial ficticio sin poner al animal en peligro · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de ninfa mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de ninfa mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "movieposterhorsesoftwide",
       "name": "Caballo · cartel de aventura protagonizado por la mascota · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de caballo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de caballo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "royalportraithorsesoftwide",
       "name": "Caballo · retrato ceremonial con accesorios no restrictivos · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de caballo mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de caballo mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "tinyworldhorsesoftwide",
       "name": "Caballo · escenario miniatura a escala del animal · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de caballo mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de caballo mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "storybookhorsesoftwide",
       "name": "Caballo · ilustración narrativa con anatomía reconocible · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de caballo mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de caballo mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "spaceexplorerhorsesoftwide",
       "name": "Caballo · entorno espacial ficticio sin poner al animal en peligro · soft / wide",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de caballo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de caballo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "moviepostergoatsoftclose",
       "name": "Cabra · cartel de aventura protagonizado por la mascota · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cabra mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de cabra mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "royalportraitgoatsoftclose",
       "name": "Cabra · retrato ceremonial con accesorios no restrictivos · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cabra mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabra mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "tinyworldgoatsoftclose",
       "name": "Cabra · escenario miniatura a escala del animal · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cabra mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabra mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "storybookgoatsoftclose",
       "name": "Cabra · ilustración narrativa con anatomía reconocible · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cabra mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabra mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "spaceexplorergoatsoftclose",
       "name": "Cabra · entorno espacial ficticio sin poner al animal en peligro · soft / close",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de cabra mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de cabra mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "moviepostersheepsoftseries",
       "name": "Oveja · cartel de aventura protagonizado por la mascota · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de oveja mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de oveja mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "royalportraitsheepsoftseries",
       "name": "Oveja · retrato ceremonial con accesorios no restrictivos · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de oveja mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de oveja mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "tinyworldsheepsoftseries",
       "name": "Oveja · escenario miniatura a escala del animal · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de oveja mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de oveja mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "storybooksheepsoftseries",
       "name": "Oveja · ilustración narrativa con anatomía reconocible · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de oveja mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de oveja mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "spaceexplorersheepsoftseries",
       "name": "Oveja · entorno espacial ficticio sin poner al animal en peligro · soft / series",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de oveja mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de oveja mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "movieposterducksoftsquare",
       "name": "Pato · cartel de aventura protagonizado por la mascota · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de pato mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de pato mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "royalportraitducksoftsquare",
       "name": "Pato · retrato ceremonial con accesorios no restrictivos · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de pato mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de pato mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "tinyworldducksoftsquare",
       "name": "Pato · escenario miniatura a escala del animal · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de pato mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de pato mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "storybookducksoftsquare",
       "name": "Pato · ilustración narrativa con anatomía reconocible · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de pato mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de pato mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "spaceexplorerducksoftsquare",
       "name": "Pato · entorno espacial ficticio sin poner al animal en peligro · soft / square",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de pato mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de pato mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "movieposterhedgehogsoftvertical",
       "name": "Erizo · cartel de aventura protagonizado por la mascota · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de erizo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Diseña una pieza gráfica estática: Crea una propuesta visual de erizo mediante cartel de aventura protagonizado por la mascota. Aplica transiciones visuales suaves y composición equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "graphic_design"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "royalportraithedgehogsoftvertical",
       "name": "Erizo · retrato ceremonial con accesorios no restrictivos · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de erizo mediante retrato ceremonial con accesorios no restrictivos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de erizo mediante retrato ceremonial con accesorios no restrictivos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "tinyworldhedgehogsoftvertical",
       "name": "Erizo · escenario miniatura a escala del animal · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de erizo mediante escenario miniatura a escala del animal. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de erizo mediante escenario miniatura a escala del animal. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "storybookhedgehogsoftvertical",
       "name": "Erizo · ilustración narrativa con anatomía reconocible · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de erizo mediante ilustración narrativa con anatomía reconocible. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de erizo mediante ilustración narrativa con anatomía reconocible. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "spaceexplorerhedgehogsoftvertical",
       "name": "Erizo · entorno espacial ficticio sin poner al animal en peligro · soft / vertical",
       "cat": "Pet Studio · Mascotas",
-      "prompt": "Crea una propuesta visual de erizo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de erizo mediante entorno espacial ficticio sin poner al animal en peligro. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Si existe referencia, conserva pelaje, marcas, anatomía y expresión reconocible. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

@@ -1,0 +1,38 @@
+{
+  "catalogVersion": "1.0.2",
+  "previousVersion": "1.0.1",
+  "appCompatibilityMin": "6.20.0",
+  "releasedAt": "2026-12-30T18:17:08.925Z",
+  "manifestSha256": "f0b529c15611265b1c4ff7cb392a6895c2ecde35c67dc227da4915b445574944",
+  "totalCollections": 145,
+  "totalPrompts": 48132,
+  "changes": [
+    "Correcciones mínimas de claridad de modalidad e Identity Lock en 6914 prompts identificados.",
+    "Conservados intactos 40818 prompts ya correctos, 186 especializados y 400 pending_review.",
+    "4 carteles estáticos en nexus-viral-trends-studio-v2-es-001 reclasificados de video a graphic_design."
+  ],
+  "correctedTotal": 6914,
+  "identityLockReinforced": 148,
+  "correctedByModality": {
+    "3d": 2333,
+    "image_edit": 1851,
+    "video": 2000,
+    "graphic_design": 33,
+    "image": 690,
+    "text": 7
+  },
+  "promptTypesDistribution": {
+    "image": 28090,
+    "image_edit": 4080,
+    "video": 2051,
+    "video_edit": 0,
+    "audio": 9,
+    "text": 4265,
+    "3d": 6862,
+    "code": 111,
+    "presentation": 3,
+    "graphic_design": 2167,
+    "multimodal": 94,
+    "pending_review": 400
+  }
+}

@@ -115,140 +115,140 @@
       "id": "lego",
       "name": "Personaje LEGO",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una minifigura de bloques de plástico, con articulaciones y rasgos reconocibles. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una minifigura de bloques de plástico, con articulaciones y rasgos reconocibles. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "funko",
       "name": "Figura Funko Pop",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una figura de vinilo coleccionable de cabeza grande y ojos estilizados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una figura de vinilo coleccionable de cabeza grande y ojos estilizados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "pixar",
       "name": "Personaje animado 3D",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje de película de animación 3D, expresivo y de acabado cinematográfico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje de película de animación 3D, expresivo y de acabado cinematográfico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "disney",
       "name": "Animación clásica",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje de animación clásica, expresivo, de líneas limpias y colores cálidos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje de animación clásica, expresivo, de líneas limpias y colores cálidos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "ghibli",
       "name": "Ilustración Ghibli",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una ilustración de animación japonesa artesanal, con fondos pintados y luz suave. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una ilustración de animación japonesa artesanal, con fondos pintados y luz suave. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "anime",
       "name": "Anime",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una ilustración anime con líneas definidas y sombreado expresivo. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una ilustración anime con líneas definidas y sombreado expresivo. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "manga",
       "name": "Manga",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una viñeta manga con tinta, tramas y contraste. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una viñeta manga con tinta, tramas y contraste. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "simpsons",
       "name": "Los Simpson",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje de comedia animada de piel amarilla, contornos negros y colores planos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje de comedia animada de piel amarilla, contornos negros y colores planos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "southpark",
       "name": "South Park",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje de animación de recortes de papel con formas simples. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje de animación de recortes de papel con formas simples. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "gta6",
       "name": "Póster GTA",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una ilustración promocional de videojuego de acción urbana tropical, con paleta cinematográfica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una ilustración promocional de videojuego de acción urbana tropical, con paleta cinematográfica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "marvel",
       "name": "Superhéroe de cómic",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un superhéroe de cómic con vestuario original y composición dinámica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un superhéroe de cómic con vestuario original y composición dinámica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "cyberpunk",
       "name": "Cyberpunk",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje futurista con luces de neón y ambiente urbano tecnológico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje futurista con luces de neón y ambiente urbano tecnológico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "caricature",
       "name": "Caricatura",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en una caricatura simpática con rasgos expresivos exagerados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en una caricatura simpática con rasgos expresivos exagerados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "claymation",
       "name": "Plastilina",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en un personaje de plastilina artesanal con textura de stop motion. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en un personaje de plastilina artesanal con textura de stop motion. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "pixelart",
       "name": "Pixel art",
       "cat": "Arte y personajes",
-      "prompt": "Transforma la imagen de referencia en arte pixelado retro de píxeles nítidos y paleta limitada. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Transforma la imagen de referencia en arte pixelado retro de píxeles nítidos y paleta limitada. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
       "promptType": "image_edit"
     },
     {
       "id": "3dfigure",
       "name": "Figura coleccionable",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza el sujeto como una figura coleccionable 3D, con volúmenes definidos, base estable y detalles legibles. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza el sujeto como una figura coleccionable 3D, con volúmenes definidos, base estable y detalles legibles. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "3dbust",
       "name": "Busto escultórico",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza un busto escultórico del sujeto, con base y formas bien definidas. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza un busto escultórico del sujeto, con base y formas bien definidas. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "3dstatue",
       "name": "Estatua realista",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza una estatua realista de cuerpo completo, con anatomía y materiales escultóricos. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza una estatua realista de cuerpo completo, con anatomía y materiales escultóricos. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "3dminiature",
       "name": "Miniatura",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza una miniatura coleccionable con detalles simplificados y legibles a pequeña escala. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza una miniatura coleccionable con detalles simplificados y legibles a pequeña escala. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "3dkeychain",
       "name": "Diseño de llavero",
       "cat": "Impresión 3D",
-      "prompt": "Crea una referencia plana frontal para un llavero, con silueta cerrada, zonas sólidas delimitadas y una perforación integrada para la argolla; sin sombras ni degradados. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea una referencia plana frontal para un llavero, con silueta cerrada, zonas sólidas delimitadas y una perforación integrada para la argolla; sin sombras ni degradados. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
@@ -262,14 +262,14 @@
       "id": "actionfigure",
       "name": "Figura de acción",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza una figura de acción coleccionable dentro de su empaque, con accesorios y etiquetas legibles. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza una figura de acción coleccionable dentro de su empaque, con accesorios y etiquetas legibles. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "bobblehead",
       "name": "Figura cabezona",
       "cat": "Impresión 3D",
-      "prompt": "Visualiza una figura coleccionable con cabeza sobredimensionada y cuerpo compacto sobre una base. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Visualiza una figura coleccionable con cabeza sobredimensionada y cuerpo compacto sobre una base. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
@@ -290,7 +290,7 @@
       "id": "paintedfigure",
       "name": "Figura pintada",
       "cat": "Impresión 3D",
-      "prompt": "Simula la figura de referencia pintada a mano, con una paleta coherente, detalles definidos y acabado de colección. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Simula la figura de referencia pintada a mano, con una paleta coherente, detalles definidos y acabado de colección. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
@@ -304,21 +304,21 @@
       "id": "multicolor4",
       "name": "Cuatro colores sólidos",
       "cat": "Impresión 3D",
-      "prompt": "Convierte la referencia en un gráfico frontal plano con exactamente cuatro colores sólidos, sin degradados, sombras ni texturas. Delimita las zonas y conserva la legibilidad. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Convierte la referencia en un gráfico frontal plano con exactamente cuatro colores sólidos, sin degradados, sombras ni texturas. Delimita las zonas y conserva la legibilidad. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "vectorflat",
       "name": "Diseño estilo vectorial",
       "cat": "Impresión 3D",
-      "prompt": "Convierte la referencia en un gráfico frontal plano con formas cerradas, colores sólidos, contornos nítidos y fondo transparente. Conserva textos y proporciones. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Convierte la referencia en un gráfico frontal plano con formas cerradas, colores sólidos, contornos nítidos y fondo transparente. Conserva textos y proporciones. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
       "id": "turnaround3d",
       "name": "Vistas para modelado",
       "cat": "Impresión 3D",
-      "prompt": "Crea una hoja de referencia con vistas frontal, lateral y posterior coherentes, a igual escala y sobre fondo neutro. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea una hoja de referencia con vistas frontal, lateral y posterior coherentes, a igual escala y sobre fondo neutro. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "3d"
     },
     {
@@ -409,7 +409,7 @@
       "id": "enhancephoto",
       "name": "Mejorar calidad",
       "cat": "Edición y restauración",
-      "prompt": "Mejora nitidez, exposición y claridad sin inventar detalles ni cambiar la identidad. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Mejora nitidez, exposición y claridad sin inventar detalles ni cambiar la identidad. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "image_edit"
     },
     {
@@ -423,7 +423,7 @@
       "id": "transparentbackground",
       "name": "Fondo transparente",
       "cat": "Edición y restauración",
-      "prompt": "Aísla el sujeto y entrega una imagen PNG con fondo realmente transparente. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Aísla el sujeto y entrega una imagen PNG con fondo realmente transparente. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "image_edit"
     },
     {
@@ -444,7 +444,7 @@
       "id": "expandimage",
       "name": "Ampliar imagen",
       "cat": "Edición y restauración",
-      "prompt": "Extiende los bordes del encuadre con contenido coherente; conserva intacta la zona original. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Extiende los bordes del encuadre con contenido coherente; conserva intacta la zona original. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "image_edit"
     },
     {
@@ -458,7 +458,7 @@
       "id": "skinretouch",
       "name": "Retocar piel",
       "cat": "Edición y restauración",
-      "prompt": "Aplica un retoque sutil de piel, conservando poros, rasgos y textura natural. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Aplica un retoque sutil de piel, conservando poros, rasgos y textura natural. Conserva la identidad y los elementos relevantes de la referencia cuando corresponda.",
       "promptType": "image_edit"
     },
     {
@@ -857,21 +857,21 @@
       "id": "removeglare",
       "name": "Eliminar reflejos",
       "cat": "Edición y restauración",
-      "prompt": "Reduce reflejos molestos en la superficie indicada sin inventar detalles ocultos ni alterar otras zonas.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Reduce reflejos molestos en la superficie indicada sin inventar detalles ocultos ni alterar otras zonas.",
       "promptType": "image_edit"
     },
     {
       "id": "changehaircolor",
       "name": "Cambiar color de cabello",
       "cat": "Edición y restauración",
-      "prompt": "Aplica el color de cabello indicado conservando textura, corte, raíces naturales y rasgos faciales.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Aplica el color de cabello indicado conservando textura, corte, raíces naturales y rasgos faciales.",
       "promptType": "image_edit"
     },
     {
       "id": "changeoutfit",
       "name": "Cambiar vestimenta",
       "cat": "Edición y restauración",
-      "prompt": "Sustituye solo la vestimenta por la descrita; conserva identidad, postura, fondo y expresión.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Sustituye solo la vestimenta por la descrita; conserva identidad, postura, fondo y expresión.",
       "promptType": "image_edit"
     },
     {
@@ -885,7 +885,7 @@
       "id": "fixwhitebalance",
       "name": "Corregir balance de blancos",
       "cat": "Edición y restauración",
-      "prompt": "Neutraliza dominantes de color no deseadas y preserva colores reales, exposición y detalle.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Neutraliza dominantes de color no deseadas y preserva colores reales, exposición y detalle.",
       "promptType": "image_edit"
     },
     {
@@ -899,14 +899,14 @@
       "id": "sharpenphoto",
       "name": "Mejorar nitidez",
       "cat": "Edición y restauración",
-      "prompt": "Reduce suavidad y mejora bordes naturales sin halos ni inventar detalles de alta frecuencia.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Reduce suavidad y mejora bordes naturales sin halos ni inventar detalles de alta frecuencia.",
       "promptType": "image_edit"
     },
     {
       "id": "reframephoto",
       "name": "Reencuadrar fotografía",
       "cat": "Edición y restauración",
-      "prompt": "Adapta la composición a la relación de aspecto indicada; conserva el sujeto completo cuando sea posible.",
+      "prompt": "Edita la imagen de referencia modificando únicamente lo solicitado y conservando intactos la identidad y los elementos no modificados: Adapta la composición a la relación de aspecto indicada; conserva el sujeto completo cuando sea posible.",
       "promptType": "image_edit"
     },
     {
@@ -2313,182 +2313,182 @@
       "id": "3drender",
       "name": "Render 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea una visualización tridimensional con materiales y luces coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea una visualización tridimensional con materiales y luces coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "cinematic3d",
       "name": "Escena 3D cinematográfica",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Usa composición cinematográfica, profundidad y luces dramáticas. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Usa composición cinematográfica, profundidad y luces dramáticas. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "isometric3d",
       "name": "Render 3D isométrico",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Representa volúmenes con proyección isométrica. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa volúmenes con proyección isométrica. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "clayrender",
       "name": "Render de arcilla",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Usa material mate uniforme para destacar forma y volumen. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Usa material mate uniforme para destacar forma y volumen. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "wireframe",
       "name": "Visualización de malla",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Representa la geometría con líneas de malla visibles como concepto. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa la geometría con líneas de malla visibles como concepto. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "ultrareal3d",
       "name": "Render 3D ultrarrealista",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Simula materiales físicos, detalles finos y luz realista. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Simula materiales físicos, detalles finos y luz realista. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "product3d",
       "name": "Visualización 3D de producto",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Representa el producto con proporciones y materiales fieles. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa el producto con proporciones y materiales fieles. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "abstract3d",
       "name": "Composición 3D abstracta",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Organiza formas volumétricas, materiales y ritmos abstractos. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Organiza formas volumétricas, materiales y ritmos abstractos. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "neon3d",
       "name": "Neón 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Usa materiales emisivos y luces de neón con reflejos coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Usa materiales emisivos y luces de neón con reflejos coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "glitch3d",
       "name": "Distorsión digital 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Integra fragmentación, aberración cromática y efectos digitales controlados. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Integra fragmentación, aberración cromática y efectos digitales controlados. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "cyberpunk3d",
       "name": "Escena cyberpunk 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea un entorno futurista con luces urbanas y tecnología imaginaria. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea un entorno futurista con luces urbanas y tecnología imaginaria. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "toon3d",
       "name": "Estilo cartoon 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Usa formas estilizadas, colores definidos y sombreado de animación. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Usa formas estilizadas, colores definidos y sombreado de animación. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "fantasy3d",
       "name": "Entorno fantástico 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea un mundo fantástico con materiales y escala coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea un mundo fantástico con materiales y escala coherentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "scifi3d",
       "name": "Ciencia ficción 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Diseña una escena futurista con tecnología ficticia y luz ambiental. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Diseña una escena futurista con tecnología ficticia y luz ambiental. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "dreamscape",
       "name": "Paisaje onírico",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Compón un paisaje surreal con transiciones y escalas inesperadas. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Compón un paisaje surreal con transiciones y escalas inesperadas. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "floating",
       "name": "Objetos flotantes",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Suspende visualmente objetos con composición equilibrada. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Suspende visualmente objetos con composición equilibrada. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "metaverse",
       "name": "Escena de mundo virtual",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea un entorno virtual futurista con arquitectura imaginaria. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea un entorno virtual futurista con arquitectura imaginaria. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "holographic",
       "name": "Efecto holográfico",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Simula translucidez, interferencias y reflejos iridiscentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Simula translucidez, interferencias y reflejos iridiscentes. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "portal",
       "name": "Portal fantástico",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Integra una abertura hacia otro entorno con luz y profundidad. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Integra una abertura hacia otro entorno con luz y profundidad. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "crystal3d",
       "name": "Cristal y vidrio 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Representa materiales transparentes con refracción y reflejos plausibles. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Representa materiales transparentes con refracción y reflejos plausibles. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "liquid3d",
       "name": "Forma líquida 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea formas fluidas con superficies continuas y reflejos. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea formas fluidas con superficies continuas y reflejos. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "space3d",
       "name": "Escena espacial 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Compón un entorno cósmico con escala visual y luz coherente. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Compón un entorno cósmico con escala visual y luz coherente. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "void",
       "name": "Vacío surrealista",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Usa espacio negativo y formas aisladas en un ambiente minimalista. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Usa espacio negativo y formas aisladas en un ambiente minimalista. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "dystopian3d",
       "name": "Entorno distópico 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Crea un paisaje ficticio deteriorado con atmósfera cinematográfica. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Crea un paisaje ficticio deteriorado con atmósfera cinematográfica. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "aiworld",
       "name": "Mundo imaginario 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Construye un mundo original con lenguaje visual coherente. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Construye un mundo original con lenguaje visual coherente. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {
       "id": "surrealportrait",
       "name": "Retrato surrealista 3D",
       "cat": "3D, CGI y surrealismo",
-      "prompt": "Integra elementos oníricos en un retrato conservando identidad si hay referencia. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
+      "prompt": "Genera un diseño de modelo 3D (geometría 3D tridimensional para modelado o impresión 3D): Integra elementos oníricos en un retrato conservando identidad si hay referencia. Usa la referencia o descripción como base, conserva los elementos esenciales y entrega una imagen coherente, sin añadir texto no solicitado.",
       "promptType": "3d"
     },
     {

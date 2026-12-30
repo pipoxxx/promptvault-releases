@@ -24,7 +24,7 @@
       "id": "turnaroundexplorersoftwide",
       "name": "Explorador · vistas frontal lateral y posterior alineadas · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de explorador mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de explorador mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -59,7 +59,7 @@
       "id": "expressionexplorersoftwide",
       "name": "Explorador · hoja de expresiones sin cambiar rasgos · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de explorador mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de explorador mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -94,7 +94,7 @@
       "id": "wardrobeexplorersoftwide",
       "name": "Explorador · variantes de vestuario manteniendo identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de explorador mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de explorador mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -129,7 +129,7 @@
       "id": "multiverseexplorersoftwide",
       "name": "Explorador · versiones ambientales con misma identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de explorador mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de explorador mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -164,7 +164,7 @@
       "id": "posesheetexplorersoftwide",
       "name": "Explorador · poses variadas con proporciones constantes · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de explorador mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de explorador mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -199,7 +199,7 @@
       "id": "turnaroundartistsoftclose",
       "name": "Artista · vistas frontal lateral y posterior alineadas · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de artista mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de artista mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -234,7 +234,7 @@
       "id": "expressionartistsoftclose",
       "name": "Artista · hoja de expresiones sin cambiar rasgos · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de artista mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de artista mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -269,7 +269,7 @@
       "id": "wardrobeartistsoftclose",
       "name": "Artista · variantes de vestuario manteniendo identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de artista mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de artista mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -304,7 +304,7 @@
       "id": "multiverseartistsoftclose",
       "name": "Artista · versiones ambientales con misma identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de artista mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de artista mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -339,7 +339,7 @@
       "id": "posesheetartistsoftclose",
       "name": "Artista · poses variadas con proporciones constantes · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de artista mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de artista mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -374,7 +374,7 @@
       "id": "turnaroundchefsoftseries",
       "name": "Chef · vistas frontal lateral y posterior alineadas · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de chef mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chef mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -409,7 +409,7 @@
       "id": "expressionchefsoftseries",
       "name": "Chef · hoja de expresiones sin cambiar rasgos · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de chef mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chef mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -444,7 +444,7 @@
       "id": "wardrobechefsoftseries",
       "name": "Chef · variantes de vestuario manteniendo identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de chef mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chef mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -479,7 +479,7 @@
       "id": "multiversechefsoftseries",
       "name": "Chef · versiones ambientales con misma identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de chef mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chef mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -514,7 +514,7 @@
       "id": "posesheetchefsoftseries",
       "name": "Chef · poses variadas con proporciones constantes · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de chef mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de chef mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -549,7 +549,7 @@
       "id": "turnaroundpilotsoftsquare",
       "name": "Piloto · vistas frontal lateral y posterior alineadas · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de piloto mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piloto mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -584,7 +584,7 @@
       "id": "expressionpilotsoftsquare",
       "name": "Piloto · hoja de expresiones sin cambiar rasgos · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de piloto mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piloto mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -619,7 +619,7 @@
       "id": "wardrobepilotsoftsquare",
       "name": "Piloto · variantes de vestuario manteniendo identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de piloto mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piloto mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -654,7 +654,7 @@
       "id": "multiversepilotsoftsquare",
       "name": "Piloto · versiones ambientales con misma identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de piloto mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piloto mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -689,7 +689,7 @@
       "id": "posesheetpilotsoftsquare",
       "name": "Piloto · poses variadas con proporciones constantes · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de piloto mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de piloto mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -724,7 +724,7 @@
       "id": "turnaroundgardenersoftvertical",
       "name": "Jardinero · vistas frontal lateral y posterior alineadas · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de jardinero mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardinero mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -759,7 +759,7 @@
       "id": "expressiongardenersoftvertical",
       "name": "Jardinero · hoja de expresiones sin cambiar rasgos · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de jardinero mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardinero mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -794,7 +794,7 @@
       "id": "wardrobegardenersoftvertical",
       "name": "Jardinero · variantes de vestuario manteniendo identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de jardinero mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardinero mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -829,7 +829,7 @@
       "id": "multiversegardenersoftvertical",
       "name": "Jardinero · versiones ambientales con misma identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de jardinero mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardinero mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -864,7 +864,7 @@
       "id": "posesheetgardenersoftvertical",
       "name": "Jardinero · poses variadas con proporciones constantes · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de jardinero mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de jardinero mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -899,7 +899,7 @@
       "id": "turnaroundmusiciansoftwide",
       "name": "Músico · vistas frontal lateral y posterior alineadas · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de músico mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de músico mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -934,7 +934,7 @@
       "id": "expressionmusiciansoftwide",
       "name": "Músico · hoja de expresiones sin cambiar rasgos · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de músico mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de músico mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -969,7 +969,7 @@
       "id": "wardrobemusiciansoftwide",
       "name": "Músico · variantes de vestuario manteniendo identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de músico mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de músico mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "multiversemusiciansoftwide",
       "name": "Músico · versiones ambientales con misma identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de músico mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de músico mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1039,7 +1039,7 @@
       "id": "posesheetmusiciansoftwide",
       "name": "Músico · poses variadas con proporciones constantes · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de músico mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de músico mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1074,7 +1074,7 @@
       "id": "turnarounddetectivesoftclose",
       "name": "Detective · vistas frontal lateral y posterior alineadas · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de detective mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de detective mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "expressiondetectivesoftclose",
       "name": "Detective · hoja de expresiones sin cambiar rasgos · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de detective mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de detective mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1144,7 +1144,7 @@
       "id": "wardrobedetectivesoftclose",
       "name": "Detective · variantes de vestuario manteniendo identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de detective mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de detective mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1179,7 +1179,7 @@
       "id": "multiversedetectivesoftclose",
       "name": "Detective · versiones ambientales con misma identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de detective mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de detective mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1214,7 +1214,7 @@
       "id": "posesheetdetectivesoftclose",
       "name": "Detective · poses variadas con proporciones constantes · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de detective mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de detective mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "turnaroundscientistsoftseries",
       "name": "Científico · vistas frontal lateral y posterior alineadas · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de científico mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de científico mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1284,7 +1284,7 @@
       "id": "expressionscientistsoftseries",
       "name": "Científico · hoja de expresiones sin cambiar rasgos · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de científico mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de científico mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "wardrobescientistsoftseries",
       "name": "Científico · variantes de vestuario manteniendo identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de científico mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de científico mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1354,7 +1354,7 @@
       "id": "multiversescientistsoftseries",
       "name": "Científico · versiones ambientales con misma identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de científico mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de científico mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1389,7 +1389,7 @@
       "id": "posesheetscientistsoftseries",
       "name": "Científico · poses variadas con proporciones constantes · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de científico mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de científico mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1424,7 +1424,7 @@
       "id": "turnaroundteachersoftsquare",
       "name": "Docente · vistas frontal lateral y posterior alineadas · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de docente mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de docente mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1459,7 +1459,7 @@
       "id": "expressionteachersoftsquare",
       "name": "Docente · hoja de expresiones sin cambiar rasgos · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de docente mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de docente mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "wardrobeteachersoftsquare",
       "name": "Docente · variantes de vestuario manteniendo identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de docente mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de docente mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "multiverseteachersoftsquare",
       "name": "Docente · versiones ambientales con misma identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de docente mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de docente mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1564,7 +1564,7 @@
       "id": "posesheetteachersoftsquare",
       "name": "Docente · poses variadas con proporciones constantes · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de docente mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de docente mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1599,7 +1599,7 @@
       "id": "turnaroundathletesoftvertical",
       "name": "Deportista · vistas frontal lateral y posterior alineadas · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de deportista mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de deportista mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "expressionathletesoftvertical",
       "name": "Deportista · hoja de expresiones sin cambiar rasgos · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de deportista mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de deportista mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1669,7 +1669,7 @@
       "id": "wardrobeathletesoftvertical",
       "name": "Deportista · variantes de vestuario manteniendo identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de deportista mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de deportista mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1704,7 +1704,7 @@
       "id": "multiverseathletesoftvertical",
       "name": "Deportista · versiones ambientales con misma identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de deportista mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de deportista mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1739,7 +1739,7 @@
       "id": "posesheetathletesoftvertical",
       "name": "Deportista · poses variadas con proporciones constantes · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de deportista mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de deportista mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1774,7 +1774,7 @@
       "id": "turnaroundmechanicsoftwide",
       "name": "Mecánico · vistas frontal lateral y posterior alineadas · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de mecánico mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mecánico mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1809,7 +1809,7 @@
       "id": "expressionmechanicsoftwide",
       "name": "Mecánico · hoja de expresiones sin cambiar rasgos · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de mecánico mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mecánico mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1844,7 +1844,7 @@
       "id": "wardrobemechanicsoftwide",
       "name": "Mecánico · variantes de vestuario manteniendo identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de mecánico mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mecánico mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1879,7 +1879,7 @@
       "id": "multiversemechanicsoftwide",
       "name": "Mecánico · versiones ambientales con misma identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de mecánico mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mecánico mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1914,7 +1914,7 @@
       "id": "posesheetmechanicsoftwide",
       "name": "Mecánico · poses variadas con proporciones constantes · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de mecánico mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de mecánico mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1949,7 +1949,7 @@
       "id": "turnaroundlibrariansoftclose",
       "name": "Bibliotecario · vistas frontal lateral y posterior alineadas · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bibliotecario mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bibliotecario mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -1984,7 +1984,7 @@
       "id": "expressionlibrariansoftclose",
       "name": "Bibliotecario · hoja de expresiones sin cambiar rasgos · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bibliotecario mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bibliotecario mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2019,7 +2019,7 @@
       "id": "wardrobelibrariansoftclose",
       "name": "Bibliotecario · variantes de vestuario manteniendo identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bibliotecario mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bibliotecario mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2054,7 +2054,7 @@
       "id": "multiverselibrariansoftclose",
       "name": "Bibliotecario · versiones ambientales con misma identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bibliotecario mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bibliotecario mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "posesheetlibrariansoftclose",
       "name": "Bibliotecario · poses variadas con proporciones constantes · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bibliotecario mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bibliotecario mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2124,7 +2124,7 @@
       "id": "turnaroundsailorsoftseries",
       "name": "Marinero · vistas frontal lateral y posterior alineadas · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de marinero mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de marinero mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2159,7 +2159,7 @@
       "id": "expressionsailorsoftseries",
       "name": "Marinero · hoja de expresiones sin cambiar rasgos · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de marinero mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de marinero mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2194,7 +2194,7 @@
       "id": "wardrobesailorsoftseries",
       "name": "Marinero · variantes de vestuario manteniendo identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de marinero mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de marinero mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2229,7 +2229,7 @@
       "id": "multiversesailorsoftseries",
       "name": "Marinero · versiones ambientales con misma identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de marinero mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de marinero mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2264,7 +2264,7 @@
       "id": "posesheetsailorsoftseries",
       "name": "Marinero · poses variadas con proporciones constantes · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de marinero mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de marinero mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2299,7 +2299,7 @@
       "id": "turnaroundarchitectsoftsquare",
       "name": "Arquitecto · vistas frontal lateral y posterior alineadas · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de arquitecto mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arquitecto mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2334,7 +2334,7 @@
       "id": "expressionarchitectsoftsquare",
       "name": "Arquitecto · hoja de expresiones sin cambiar rasgos · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de arquitecto mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arquitecto mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2369,7 +2369,7 @@
       "id": "wardrobearchitectsoftsquare",
       "name": "Arquitecto · variantes de vestuario manteniendo identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de arquitecto mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arquitecto mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": "multiversearchitectsoftsquare",
       "name": "Arquitecto · versiones ambientales con misma identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de arquitecto mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arquitecto mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2439,7 +2439,7 @@
       "id": "posesheetarchitectsoftsquare",
       "name": "Arquitecto · poses variadas con proporciones constantes · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de arquitecto mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de arquitecto mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2474,7 +2474,7 @@
       "id": "turnarounddancersoftvertical",
       "name": "Bailarín · vistas frontal lateral y posterior alineadas · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bailarín mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bailarín mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2509,7 +2509,7 @@
       "id": "expressiondancersoftvertical",
       "name": "Bailarín · hoja de expresiones sin cambiar rasgos · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bailarín mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bailarín mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2544,7 +2544,7 @@
       "id": "wardrobedancersoftvertical",
       "name": "Bailarín · variantes de vestuario manteniendo identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bailarín mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bailarín mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2579,7 +2579,7 @@
       "id": "multiversedancersoftvertical",
       "name": "Bailarín · versiones ambientales con misma identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bailarín mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bailarín mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2614,7 +2614,7 @@
       "id": "posesheetdancersoftvertical",
       "name": "Bailarín · poses variadas con proporciones constantes · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de bailarín mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de bailarín mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "turnaroundphotographersoftwide",
       "name": "Fotógrafo · vistas frontal lateral y posterior alineadas · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de fotógrafo mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fotógrafo mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2684,7 +2684,7 @@
       "id": "expressionphotographersoftwide",
       "name": "Fotógrafo · hoja de expresiones sin cambiar rasgos · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de fotógrafo mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fotógrafo mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2719,7 +2719,7 @@
       "id": "wardrobephotographersoftwide",
       "name": "Fotógrafo · variantes de vestuario manteniendo identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de fotógrafo mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fotógrafo mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2754,7 +2754,7 @@
       "id": "multiversephotographersoftwide",
       "name": "Fotógrafo · versiones ambientales con misma identidad · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de fotógrafo mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fotógrafo mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2789,7 +2789,7 @@
       "id": "posesheetphotographersoftwide",
       "name": "Fotógrafo · poses variadas con proporciones constantes · soft / wide",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de fotógrafo mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de fotógrafo mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato panorámico con equilibrio lateral. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2824,7 +2824,7 @@
       "id": "turnaroundtailorsoftclose",
       "name": "Sastre · vistas frontal lateral y posterior alineadas · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de sastre mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sastre mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2859,7 +2859,7 @@
       "id": "expressiontailorsoftclose",
       "name": "Sastre · hoja de expresiones sin cambiar rasgos · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de sastre mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sastre mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2894,7 +2894,7 @@
       "id": "wardrobetailorsoftclose",
       "name": "Sastre · variantes de vestuario manteniendo identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de sastre mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sastre mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "multiversetailorsoftclose",
       "name": "Sastre · versiones ambientales con misma identidad · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de sastre mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sastre mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2964,7 +2964,7 @@
       "id": "posesheettailorsoftclose",
       "name": "Sastre · poses variadas con proporciones constantes · soft / close",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de sastre mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de sastre mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza encuadre cercano sin cortar elementos esenciales. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -2999,7 +2999,7 @@
       "id": "turnaroundbakersoftseries",
       "name": "Panadero · vistas frontal lateral y posterior alineadas · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de panadero mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de panadero mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3034,7 +3034,7 @@
       "id": "expressionbakersoftseries",
       "name": "Panadero · hoja de expresiones sin cambiar rasgos · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de panadero mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de panadero mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3069,7 +3069,7 @@
       "id": "wardrobebakersoftseries",
       "name": "Panadero · variantes de vestuario manteniendo identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de panadero mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de panadero mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3104,7 +3104,7 @@
       "id": "multiversebakersoftseries",
       "name": "Panadero · versiones ambientales con misma identidad · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de panadero mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de panadero mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3139,7 +3139,7 @@
       "id": "posesheetbakersoftseries",
       "name": "Panadero · poses variadas con proporciones constantes · soft / series",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de panadero mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de panadero mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza serie de tres propuestas coherentes con el mismo tema. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3174,7 +3174,7 @@
       "id": "turnaroundrangersoftsquare",
       "name": "Guardaparques · vistas frontal lateral y posterior alineadas · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de guardaparques mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de guardaparques mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "expressionrangersoftsquare",
       "name": "Guardaparques · hoja de expresiones sin cambiar rasgos · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de guardaparques mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de guardaparques mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3244,7 +3244,7 @@
       "id": "wardroberangersoftsquare",
       "name": "Guardaparques · variantes de vestuario manteniendo identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de guardaparques mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de guardaparques mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3279,7 +3279,7 @@
       "id": "multiverserangersoftsquare",
       "name": "Guardaparques · versiones ambientales con misma identidad · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de guardaparques mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de guardaparques mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3314,7 +3314,7 @@
       "id": "posesheetrangersoftsquare",
       "name": "Guardaparques · poses variadas con proporciones constantes · soft / square",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de guardaparques mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de guardaparques mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato cuadrado con márgenes seguros. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3349,7 +3349,7 @@
       "id": "turnaroundinventorsoftvertical",
       "name": "Inventor · vistas frontal lateral y posterior alineadas · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de inventor mediante vistas frontal lateral y posterior alineadas. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de inventor mediante vistas frontal lateral y posterior alineadas. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3384,7 +3384,7 @@
       "id": "expressioninventorsoftvertical",
       "name": "Inventor · hoja de expresiones sin cambiar rasgos · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de inventor mediante hoja de expresiones sin cambiar rasgos. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de inventor mediante hoja de expresiones sin cambiar rasgos. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3419,7 +3419,7 @@
       "id": "wardrobeinventorsoftvertical",
       "name": "Inventor · variantes de vestuario manteniendo identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de inventor mediante variantes de vestuario manteniendo identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de inventor mediante variantes de vestuario manteniendo identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3454,7 +3454,7 @@
       "id": "multiverseinventorsoftvertical",
       "name": "Inventor · versiones ambientales con misma identidad · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de inventor mediante versiones ambientales con misma identidad. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de inventor mediante versiones ambientales con misma identidad. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {
@@ -3489,7 +3489,7 @@
       "id": "posesheetinventorsoftvertical",
       "name": "Inventor · poses variadas con proporciones constantes · soft / vertical",
       "cat": "Continuidad e identidad",
-      "prompt": "Crea una propuesta visual de inventor mediante poses variadas con proporciones constantes. Aplica transiciones visuales suaves y ritmo tranquilo; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
+      "prompt": "Genera una imagen estática: Crea una propuesta visual de inventor mediante poses variadas con proporciones constantes. Aplica iluminación suave, armonía cromática y composición estática equilibrada; utiliza formato vertical con lectura de arriba abajo. Usa la referencia como ancla de identidad; conserva rasgos, edad aparente y proporciones. Evita artefactos accidentales y elementos ajenos al objetivo.",
       "promptType": "image"
     },
     {

@@ -2110,7 +2110,7 @@
       "id": "nxu-cinema-vfx-logotipoluminoso-plano",
       "name": "Logotipo luminoso · Plano",
       "cat": "Video y animación",
-      "prompt": "Encargo: logotipo luminoso. Diseña un fotograma cinematográfico con punto de vista, profundidad, dirección de luz y composición narrativa. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: logotipo luminoso. Diseña un fotograma cinematográfico con punto de vista, profundidad, dirección de luz y composición narrativa. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
@@ -2124,21 +2124,21 @@
       "id": "nxu-cinema-vfx-logotipoluminoso-composicion",
       "name": "Logotipo luminoso · Composicion",
       "cat": "Video y animación",
-      "prompt": "Encargo: logotipo luminoso. Diseña una composición por capas: primer plano, sujeto, fondo y efecto; especifica oclusiones, sombras y reflejos. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: logotipo luminoso. Diseña una composición por capas: primer plano, sujeto, fondo y efecto; especifica oclusiones, sombras y reflejos. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
       "id": "nxu-cinema-vfx-logotipoluminoso-storyboard",
       "name": "Logotipo luminoso · Storyboard",
       "cat": "Video y animación",
-      "prompt": "Encargo: logotipo luminoso. Entrega un storyboard de cuatro planos numerados, con encuadre, acción y transición; mantiene continuidad de vestuario, espacio y luz. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: logotipo luminoso. Entrega un storyboard de cuatro planos numerados, con encuadre, acción y transición; mantiene continuidad de vestuario, espacio y luz. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
       "id": "nxu-cinema-vfx-logotipoluminoso-control",
       "name": "Logotipo luminoso · Control",
       "cat": "Video y animación",
-      "prompt": "Encargo: logotipo luminoso. Redacta una variante de control visual con un único efecto dominante, límites de intensidad y lista de artefactos a evitar. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: logotipo luminoso. Redacta una variante de control visual con un único efecto dominante, límites de intensidad y lista de artefactos a evitar. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
@@ -2390,7 +2390,7 @@
       "id": "nxu-cinema-vfx-envasedecarton-plano",
       "name": "Envase de cartón · Plano",
       "cat": "Video y animación",
-      "prompt": "Encargo: envase de cartón. Diseña un fotograma cinematográfico con punto de vista, profundidad, dirección de luz y composición narrativa. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: envase de cartón. Diseña un fotograma cinematográfico con punto de vista, profundidad, dirección de luz y composición narrativa. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
@@ -2404,21 +2404,21 @@
       "id": "nxu-cinema-vfx-envasedecarton-composicion",
       "name": "Envase de cartón · Composicion",
       "cat": "Video y animación",
-      "prompt": "Encargo: envase de cartón. Diseña una composición por capas: primer plano, sujeto, fondo y efecto; especifica oclusiones, sombras y reflejos. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: envase de cartón. Diseña una composición por capas: primer plano, sujeto, fondo y efecto; especifica oclusiones, sombras y reflejos. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
       "id": "nxu-cinema-vfx-envasedecarton-storyboard",
       "name": "Envase de cartón · Storyboard",
       "cat": "Video y animación",
-      "prompt": "Encargo: envase de cartón. Entrega un storyboard de cuatro planos numerados, con encuadre, acción y transición; mantiene continuidad de vestuario, espacio y luz. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: envase de cartón. Entrega un storyboard de cuatro planos numerados, con encuadre, acción y transición; mantiene continuidad de vestuario, espacio y luz. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {
       "id": "nxu-cinema-vfx-envasedecarton-control",
       "name": "Envase de cartón · Control",
       "cat": "Video y animación",
-      "prompt": "Encargo: envase de cartón. Redacta una variante de control visual con un único efecto dominante, límites de intensidad y lista de artefactos a evitar. El movimiento debe conservar geometría y texto. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar video. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
+      "prompt": "Encargo: envase de cartón. Redacta una variante de control visual con un único efecto dominante, límites de intensidad y lista de artefactos a evitar. Conserva geometría y legibilidad del texto en una pieza gráfica estática. Si el motor solo admite imagen, entrega un fotograma o storyboard, no prometas generar composición gráfica estática. Mantén los efectos libres de parpadeos y cambios accidentales de identidad.",
       "promptType": "graphic_design"
     },
     {

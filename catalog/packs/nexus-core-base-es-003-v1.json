@@ -578,7 +578,7 @@
       "id": "motionmovimientodecamarahero",
       "name": "Movimiento de cámara · Vista principal",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -586,7 +586,7 @@
       "id": "motionmovimientodecamaradetail",
       "name": "Movimiento de cámara · Detalle",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -594,7 +594,7 @@
       "id": "motionmovimientodecamarasheet",
       "name": "Movimiento de cámara · Hoja de referencias",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -602,7 +602,7 @@
       "id": "motionmovimientodecamaracompare",
       "name": "Movimiento de cámara · Variantes controladas",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -610,7 +610,7 @@
       "id": "motionmovimientodecamarabrief",
       "name": "Movimiento de cámara · Dirección creativa",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de movimiento de cámara. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -618,7 +618,7 @@
       "id": "motiontransiciondeescenariohero",
       "name": "Transición de escenario · Vista principal",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -626,7 +626,7 @@
       "id": "motiontransiciondeescenariodetail",
       "name": "Transición de escenario · Detalle",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -634,7 +634,7 @@
       "id": "motiontransiciondeescenariosheet",
       "name": "Transición de escenario · Hoja de referencias",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -642,7 +642,7 @@
       "id": "motiontransiciondeescenariocompare",
       "name": "Transición de escenario · Variantes controladas",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -650,7 +650,7 @@
       "id": "motiontransiciondeescenariobrief",
       "name": "Transición de escenario · Dirección creativa",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de transición de escenario. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -658,7 +658,7 @@
       "id": "motionanimaciondeproductohero",
       "name": "Animación de producto · Vista principal",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -666,7 +666,7 @@
       "id": "motionanimaciondeproductodetail",
       "name": "Animación de producto · Detalle",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -674,7 +674,7 @@
       "id": "motionanimaciondeproductosheet",
       "name": "Animación de producto · Hoja de referencias",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -682,7 +682,7 @@
       "id": "motionanimaciondeproductocompare",
       "name": "Animación de producto · Variantes controladas",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -690,7 +690,7 @@
       "id": "motionanimaciondeproductobrief",
       "name": "Animación de producto · Dirección creativa",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de animación de producto. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -698,7 +698,7 @@
       "id": "motionciclodepersonajehero",
       "name": "Ciclo de personaje · Vista principal",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -706,7 +706,7 @@
       "id": "motionciclodepersonajedetail",
       "name": "Ciclo de personaje · Detalle",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -714,7 +714,7 @@
       "id": "motionciclodepersonajesheet",
       "name": "Ciclo de personaje · Hoja de referencias",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -722,7 +722,7 @@
       "id": "motionciclodepersonajecompare",
       "name": "Ciclo de personaje · Variantes controladas",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -730,7 +730,7 @@
       "id": "motionciclodepersonajebrief",
       "name": "Ciclo de personaje · Dirección creativa",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de ciclo de personaje. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -738,7 +738,7 @@
       "id": "motionrevelaciondelogotipohero",
       "name": "Revelación de logotipo · Vista principal",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una composición principal con punto focal claro y fondo controlado. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -746,7 +746,7 @@
       "id": "motionrevelaciondelogotipodetail",
       "name": "Revelación de logotipo · Detalle",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega un encuadre cercano centrado en textura, bordes y elementos críticos; evita recortes accidentales. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -754,7 +754,7 @@
       "id": "motionrevelaciondelogotiposheet",
       "name": "Revelación de logotipo · Hoja de referencias",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una hoja con tres vistas complementarias claramente separadas y coherentes entre sí. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -762,7 +762,7 @@
       "id": "motionrevelaciondelogotipocompare",
       "name": "Revelación de logotipo · Variantes controladas",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Presenta tres alternativas cambiando únicamente iluminación o composición, manteniendo el sujeto y sus atributos. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
@@ -770,7 +770,7 @@
       "id": "motionrevelaciondelogotipobrief",
       "name": "Revelación de logotipo · Dirección creativa",
       "cat": "Video y animación",
-      "prompt": "Crea una propuesta visual de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
+      "prompt": "Crea una secuencia de VIDEO cinematográfico de revelación de logotipo. Describe inicio, movimiento y final; conserva continuidad temporal y evita saltos de identidad. Para motores de imagen, entrega storyboard. Entrega una propuesta visual con espacio negativo y jerarquía clara, apta para revisión creativa. Si existe una referencia, úsala como fuente principal y respeta las restricciones explícitas del usuario.",
       "engine": "Motor de video compatible o storyboard de imagen",
       "promptType": "video"
     },
