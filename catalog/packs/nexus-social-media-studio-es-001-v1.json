@@ -32,14 +32,14 @@
       "name": "Portada de reel con titular breve",
       "cat": "Redes sociales",
       "prompt": "Crea una pieza visual para redes sociales sobre portada de reel con titular breve. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado.",
-      "promptType": "video"
+      "promptType": "graphic_design"
     },
     {
       "id": "socialmediastudio005",
       "name": "Miniatura de video con foco en rostro",
       "cat": "Redes sociales",
       "prompt": "Crea una pieza visual para redes sociales sobre miniatura de video con foco en rostro. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "socialmediastudio006",
@@ -151,7 +151,7 @@
       "name": "Creatividad TikTok para reto de marca",
       "cat": "Redes sociales",
       "prompt": "Crea una pieza visual para redes sociales sobre creatividad TikTok para reto de marca. Diseña una jerarquía inmediata, un foco principal, contraste accesible y márgenes seguros para interfaz móvil. Reserva zonas limpias para texto editable, adapta la composición a formato vertical o cuadrado según convenga y evita texto ilegible generado.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "socialmediastudio022",

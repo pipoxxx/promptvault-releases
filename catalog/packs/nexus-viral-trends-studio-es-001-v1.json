@@ -67,28 +67,28 @@
       "name": "Retrato cinematográfico de primer plano",
       "cat": "Cinematografía social",
       "prompt": "Crea un primer plano cinematográfico con profundidad de campo reducida, iluminación motivada y textura natural de piel. Preserva fielmente la identidad.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_010",
       "name": "Retrato noir en blanco y negro",
       "cat": "Cinematografía social",
       "prompt": "Convierte la fotografía en un retrato noir monocromático, con sombras controladas, luces laterales y negros ricos sin perder detalle facial.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_011",
       "name": "Retrato wet look dramático",
       "cat": "Cinematografía social",
       "prompt": "Crea un retrato dramático de apariencia húmeda, con gotas realistas en cabello y piel, sin simular lesiones ni cambiar la identidad. Mantén textura cutánea natural.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_012",
       "name": "Retrato con luz de contorno dorada",
       "cat": "Cinematografía social",
       "prompt": "Añade iluminación de contorno cálida y fondo oscuro elegante. Conserva el color real de ojos, piel y cabello; evita halos artificiales.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_013",
@@ -109,14 +109,14 @@
       "name": "Retrato en lluvia urbana",
       "cat": "Cinematografía social",
       "prompt": "Sitúa al sujeto en una calle lluviosa nocturna con reflejos y luz ambiental coherentes. Mantén rostro, cabello y proporciones sin embellecimiento automático.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_016",
       "name": "Retrato de neón cyberpunk",
       "cat": "Cinematografía social",
       "prompt": "Aplica iluminación de neón magenta y cian en un entorno urbano futurista. Mantén el rostro realista y evita modificar facciones o edad aparente.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_017",
@@ -130,14 +130,14 @@
       "name": "Fotografía extrema desde el suelo",
       "cat": "Cinematografía social",
       "prompt": "Reencuadra la escena desde un punto de vista muy bajo, con sensación de escala y energía. Conserva anatomía y proporciones naturales.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_019",
       "name": "Retrato deportivo congelado en acción",
       "cat": "Cinematografía social",
       "prompt": "Representa al sujeto durante una acción deportiva congelada por obturador rápido. Respeta postura, equipamiento y anatomía real.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_020",
@@ -263,21 +263,21 @@
       "name": "Retrato convertido en ilustración de póster",
       "cat": "Cinematografía social",
       "prompt": "Transforma la fotografía en un póster ilustrado original con composición dramática. No añadas títulos, créditos ni marcas sin autorización.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "graphic_design"
     },
     {
       "id": "nvts_038",
       "name": "Portada de videojuego original",
       "cat": "Cinematografía social",
       "prompt": "Diseña una imagen de portada de videojuego ficticio protagonizada por el sujeto. Usa lenguaje visual original y evita logotipos o personajes existentes.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "graphic_design"
     },
     {
       "id": "nvts_039",
       "name": "Pantalla de carga de videojuego",
       "cat": "Cinematografía social",
       "prompt": "Crea una escena tipo pantalla de carga de videojuego con el sujeto como protagonista, entorno detallado y composición panorámica. Sin marcas ni textos inventados.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_040",
@@ -564,7 +564,7 @@
       "name": "Póster de festival ficticio sin texto",
       "cat": "Música y arte gráfico",
       "prompt": "Crea el arte visual de un festival ficticio sin texto, con composición enérgica y elementos originales. Deja espacio para añadir información después.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "nvts_081",
@@ -599,14 +599,14 @@
       "name": "Retrato con doble exposición artística",
       "cat": "Cinematografía social",
       "prompt": "Crea una doble exposición artística combinando el retrato y un paisaje complementario. Mantén el rostro legible y las capas visualmente equilibradas.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_086",
       "name": "Silueta con paisaje interior",
       "cat": "Cinematografía social",
       "prompt": "Integra un paisaje dentro de la silueta del sujeto mediante doble exposición. Conserva contorno reconocible y evita duplicar rasgos faciales.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_087",
@@ -641,21 +641,21 @@
       "name": "Escena de película de ciencia ficción",
       "cat": "Cinematografía social",
       "prompt": "Sitúa al sujeto en una escena de ciencia ficción original con iluminación volumétrica y escala épica. Conserva identidad y anatomía.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_092",
       "name": "Retrato de fantasía medieval",
       "cat": "Cinematografía social",
       "prompt": "Transforma la escena en un retrato de fantasía medieval original, con vestuario y entorno coherentes. Mantén rostro y edad aparente.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_093",
       "name": "Retrato de explorador futurista",
       "cat": "Cinematografía social",
       "prompt": "Crea un retrato futurista de explorador con equipo funcional y entorno especulativo. No añadas elementos que oculten la identidad.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_094",
@@ -718,14 +718,14 @@
       "name": "Miniatura de video con sujeto protagonista",
       "cat": "Cinematografía social",
       "prompt": "Diseña una miniatura visual de alto contraste con el sujeto como protagonista y espacio reservado para texto. No inventes palabras ni cifras.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_103",
       "name": "Carrusel visual de tres escenas",
       "cat": "Cinematografía social",
       "prompt": "Genera tres imágenes coordinadas para un carrusel social con continuidad de sujeto, paleta y narrativa. Mantén identidad y formato consistente.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_104",
@@ -739,7 +739,7 @@
       "name": "Retrato en cabina fotográfica futurista",
       "cat": "Cinematografía social",
       "prompt": "Sitúa al sujeto en una cabina fotográfica futurista con luces suaves y reflejos coherentes. Mantén proporciones y rasgos intactos.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_106",
@@ -788,7 +788,7 @@
       "name": "Retrato con mascota en portada de calendario",
       "cat": "Mascotas virales",
       "prompt": "Crea una imagen de calendario protagonizada por persona y mascota, con composición mensual sin fechas generadas. Mantén ambas identidades.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "nvts_113",
@@ -830,7 +830,7 @@
       "name": "Retrato de artista en portada de single",
       "cat": "Música y arte gráfico",
       "prompt": "Crea arte cuadrado para un single musical con retrato protagonista y tratamiento visual distintivo. Deja el texto para edición posterior.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "nvts_119",
@@ -907,21 +907,21 @@
       "name": "Retrato con reflejo en escaparate",
       "cat": "Cinematografía social",
       "prompt": "Compón al sujeto junto a un escaparate con reflejos físicamente coherentes. Evita duplicar rostro o crear reflejos inconsistentes.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_130",
       "name": "Retrato en espejo con doble encuadre",
       "cat": "Cinematografía social",
       "prompt": "Utiliza un espejo para mostrar al sujeto desde dos ángulos coherentes. Asegura que el reflejo corresponda exactamente a la pose real.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_131",
       "name": "Retrato con sombras de persiana",
       "cat": "Cinematografía social",
       "prompt": "Proyecta sombras de persiana sobre el entorno y parcialmente sobre el sujeto, sin ocultar rasgos esenciales. Mantén dirección de luz consistente.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_132",
@@ -1040,7 +1040,7 @@
       "name": "Portada de podcast con retrato",
       "cat": "Música y arte gráfico",
       "prompt": "Diseña una portada cuadrada de podcast con retrato, contraste y espacio tipográfico. No generes títulos ni marcas falsas.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "nvts_149",
@@ -1089,7 +1089,7 @@
       "name": "Retrato con fondo reemplazado de forma realista",
       "cat": "Cinematografía social",
       "prompt": "Sustituye únicamente el fondo por el escenario solicitado, adaptando luz y profundidad. Conserva intactos sujeto, cabello y bordes naturales.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_156",
@@ -1215,14 +1215,14 @@
       "name": "Fotografía publicitaria con espacio negativo",
       "cat": "Producto y comercio",
       "prompt": "Compón una imagen publicitaria dejando espacio negativo para copy posterior. Mantén el producto completo y protagonista.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "multimodal"
+      "promptType": "image"
     },
     {
       "id": "nvts_174",
       "name": "Retrato con iluminación de geles de color",
       "cat": "Cinematografía social",
       "prompt": "Aplica dos luces de color desde direcciones opuestas, conservando tonos de piel naturales y rasgos sin modificación.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_175",
@@ -1236,21 +1236,21 @@
       "name": "Retrato de perfil en luz de ventana nocturna",
       "cat": "Cinematografía social",
       "prompt": "Crea una escena nocturna junto a una ventana con luces urbanas desenfocadas. Conserva rasgos y reflejos consistentes.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_177",
       "name": "Retrato con lluvia de pétalos",
       "cat": "Cinematografía social",
       "prompt": "Añade pétalos en movimiento alrededor del sujeto, sin cubrir el rostro. Mantén dirección de viento y profundidad coherentes.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_178",
       "name": "Retrato de fantasía floral",
       "cat": "Cinematografía social",
       "prompt": "Crea un retrato artístico rodeado de flores y vegetación fantástica, con integración realista y rostro intacto.\n\nFIDELIDAD Y CONTROL:\n- Usa la imagen suministrada como referencia principal cuando exista. Conserva identidad facial, edad aparente, tono y textura de piel, cabello, ojos y rasgos distintivos de cada persona.\n- Si aparecen animales, conserva especie, raza o tipo, patrón de pelaje, manchas, ojos, hocico, orejas, tamaño y anatomía. No intercambies rasgos entre sujetos.\n- Mantén el número exacto de personas y animales. No agregues, elimines ni dupliques sujetos.\n- Integra perspectiva, escala, iluminación, sombras, reflejos, profundidad de campo y textura de forma coherente.\n- Evita manos deformes, extremidades adicionales, rostros duplicados, texto ilegible, marcas de agua y logotipos no solicitados.\n\nPERSONALIZACIÓN:\n[Indica sujetos, vestuario, escenario, paleta, encuadre, relación de aspecto y elementos que deben conservarse o modificarse. Si no se especifica, elige una solución visual coherente con la referencia.]\n\nRESULTADO:\nEntrega una imagen visualmente consistente y de alta calidad. Modifica únicamente lo solicitado; no inventes información, rasgos ni elementos que contradigan las referencias.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nvts_179",

@@ -74,7 +74,7 @@
       "name": "Retrato editorial de una persona adulta en un estudio neutro · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de retrato editorial de una persona adulta en un estudio neutro. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0201",
@@ -144,7 +144,7 @@
       "name": "Escena urbana lluviosa al anochecer · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de escena urbana lluviosa al anochecer. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0301",
@@ -214,7 +214,7 @@
       "name": "Interior doméstico habitado con objetos cotidianos · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de interior doméstico habitado con objetos cotidianos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0401",
@@ -284,7 +284,7 @@
       "name": "Retrato ambiental de un artesano en su taller · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de retrato ambiental de un artesano en su taller. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0501",
@@ -354,7 +354,7 @@
       "name": "Escena costera con rocas mojadas y espuma · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de escena costera con rocas mojadas y espuma. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0601",
@@ -424,7 +424,7 @@
       "name": "Bodegón de objetos de uso diario sobre una mesa · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de bodegón de objetos de uso diario sobre una mesa. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0701",
@@ -494,7 +494,7 @@
       "name": "Calle histórica con fachadas envejecidas · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de calle histórica con fachadas envejecidas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0801",
@@ -564,7 +564,7 @@
       "name": "Escena de mercado con productos frescos · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de escena de mercado con productos frescos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype0901",
@@ -634,7 +634,7 @@
       "name": "Estación de transporte en hora tranquila · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de estación de transporte en hora tranquila. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1001",
@@ -704,7 +704,7 @@
       "name": "Paisaje montañoso con atmósfera cambiante · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de paisaje montañoso con atmósfera cambiante. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1101",
@@ -774,7 +774,7 @@
       "name": "Retrato de perfil con luz lateral suave · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de retrato de perfil con luz lateral suave. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1201",
@@ -844,7 +844,7 @@
       "name": "Cafetería pequeña con luz de ventana · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de cafetería pequeña con luz de ventana. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1301",
@@ -914,7 +914,7 @@
       "name": "Taller mecánico con herramientas usadas · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de taller mecánico con herramientas usadas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1401",
@@ -984,7 +984,7 @@
       "name": "Invernadero con plantas de distintas especies · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de invernadero con plantas de distintas especies. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1501",
@@ -1054,7 +1054,7 @@
       "name": "Habitación de hotel con textiles naturales · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de habitación de hotel con textiles naturales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1601",
@@ -1124,7 +1124,7 @@
       "name": "Plaza pública después de la lluvia · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de plaza pública después de la lluvia. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1701",
@@ -1194,7 +1194,7 @@
       "name": "Puerto pesquero durante la mañana · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de puerto pesquero durante la mañana. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1801",
@@ -1264,7 +1264,7 @@
       "name": "Biblioteca con libros y mobiliario usado · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de biblioteca con libros y mobiliario usado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype1901",
@@ -1334,7 +1334,7 @@
       "name": "Cocina doméstica en plena preparación · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de cocina doméstica en plena preparación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2001",
@@ -1404,7 +1404,7 @@
       "name": "Sendero forestal con suelo húmedo · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de sendero forestal con suelo húmedo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2101",
@@ -1474,7 +1474,7 @@
       "name": "Escena de invierno con nieve parcialmente derretida · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de escena de invierno con nieve parcialmente derretida. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2201",
@@ -1544,7 +1544,7 @@
       "name": "Fachada de hormigón expuesta al sol · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de fachada de hormigón expuesta al sol. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2301",
@@ -1614,7 +1614,7 @@
       "name": "Estudio de cerámica con piezas en proceso · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de estudio de cerámica con piezas en proceso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2401",
@@ -1684,7 +1684,7 @@
       "name": "Lavandería urbana con prendas reales · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de lavandería urbana con prendas reales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2501",
@@ -1754,7 +1754,7 @@
       "name": "Estación de servicio en carretera · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de estación de servicio en carretera. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2601",
@@ -1824,7 +1824,7 @@
       "name": "Comedor familiar preparado para una comida · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de comedor familiar preparado para una comida. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2701",
@@ -1894,7 +1894,7 @@
       "name": "Tienda de flores con tallos y hojas · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de tienda de flores con tallos y hojas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2801",
@@ -1964,7 +1964,7 @@
       "name": "Pasillo de edificio antiguo · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de pasillo de edificio antiguo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype2901",
@@ -2034,7 +2034,7 @@
       "name": "Patio interior con plantas y sombras · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de patio interior con plantas y sombras. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3001",
@@ -2104,7 +2104,7 @@
       "name": "Pequeño comercio de barrio · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de pequeño comercio de barrio. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3101",
@@ -2174,7 +2174,7 @@
       "name": "Retrato de músico durante una prueba de sonido · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de retrato de músico durante una prueba de sonido. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3201",
@@ -2244,7 +2244,7 @@
       "name": "Ciclista descansando junto a una ruta · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de ciclista descansando junto a una ruta. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3301",
@@ -2314,7 +2314,7 @@
       "name": "Persona leyendo junto a una ventana · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de persona leyendo junto a una ventana. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3401",
@@ -2384,7 +2384,7 @@
       "name": "Barco amarrado en un muelle · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de barco amarrado en un muelle. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3501",
@@ -2454,7 +2454,7 @@
       "name": "Taller de reparación de relojes · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de taller de reparación de relojes. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3601",
@@ -2524,7 +2524,7 @@
       "name": "Vitrina de museo con objetos históricos · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de vitrina de museo con objetos históricos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3701",
@@ -2594,7 +2594,7 @@
       "name": "Panadería antes de abrir · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de panadería antes de abrir. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3801",
@@ -2664,7 +2664,7 @@
       "name": "Aula vacía con luz matinal · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de aula vacía con luz matinal. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype3901",
@@ -2734,7 +2734,7 @@
       "name": "Estudio de fotografía con equipo visible · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de estudio de fotografía con equipo visible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4001",
@@ -2804,7 +2804,7 @@
       "name": "Terraza urbana en día nublado · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de terraza urbana en día nublado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4101",
@@ -2874,7 +2874,7 @@
       "name": "Sendero de grava junto a un río · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de sendero de grava junto a un río. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4201",
@@ -2944,7 +2944,7 @@
       "name": "Fachada de ladrillo con señales del tiempo · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de fachada de ladrillo con señales del tiempo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4301",
@@ -3014,7 +3014,7 @@
       "name": "Mesa de trabajo con herramientas de precisión · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de mesa de trabajo con herramientas de precisión. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4401",
@@ -3084,7 +3084,7 @@
       "name": "Frutería con cajas de madera · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de frutería con cajas de madera. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4501",
@@ -3154,7 +3154,7 @@
       "name": "Pasarela peatonal sobre una vía · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de pasarela peatonal sobre una vía. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4601",
@@ -3224,7 +3224,7 @@
       "name": "Interior de tren con pasajeros discretos · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de interior de tren con pasajeros discretos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4701",
@@ -3294,7 +3294,7 @@
       "name": "Zona de construcción al final de la jornada · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de zona de construcción al final de la jornada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4801",
@@ -3364,7 +3364,7 @@
       "name": "Casa rural con mobiliario funcional · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de casa rural con mobiliario funcional. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype4901",
@@ -3434,7 +3434,7 @@
       "name": "Plataforma portuaria con contenedores · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de plataforma portuaria con contenedores. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7hype5001",
@@ -3504,7 +3504,7 @@
       "name": "Parque público en otoño · Entrega",
       "cat": "Hiperrealismo",
       "prompt": "Desarrolla una imagen de parque público en otoño. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Hiperrealismo» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     }
   ]
 }

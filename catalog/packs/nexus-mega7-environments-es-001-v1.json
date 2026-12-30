@@ -74,7 +74,7 @@
       "name": "Interior de vivienda con señales discretas de uso · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de interior de vivienda con señales discretas de uso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0201",
@@ -144,7 +144,7 @@
       "name": "Calle comercial con escaparates y tránsito moderado · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de calle comercial con escaparates y tránsito moderado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0301",
@@ -214,7 +214,7 @@
       "name": "Paisaje rural con vegetación autóctona · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de paisaje rural con vegetación autóctona. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0401",
@@ -284,7 +284,7 @@
       "name": "Costa rocosa con mareas y humedad · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de costa rocosa con mareas y humedad. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0501",
@@ -354,7 +354,7 @@
       "name": "Bosque templado con capas de vegetación · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de bosque templado con capas de vegetación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0601",
@@ -424,7 +424,7 @@
       "name": "Desierto pedregoso con erosión visible · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de desierto pedregoso con erosión visible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0701",
@@ -494,7 +494,7 @@
       "name": "Montaña con nieve, roca y atmósfera · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de montaña con nieve, roca y atmósfera. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0801",
@@ -564,7 +564,7 @@
       "name": "Humedal con reflejos y vegetación emergente · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de humedal con reflejos y vegetación emergente. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi0901",
@@ -634,7 +634,7 @@
       "name": "Estación ferroviaria con materiales envejecidos · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de estación ferroviaria con materiales envejecidos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1001",
@@ -704,7 +704,7 @@
       "name": "Almacén industrial con polvo y desgaste · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de almacén industrial con polvo y desgaste. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1101",
@@ -774,7 +774,7 @@
       "name": "Cocina profesional en hora de preparación · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de cocina profesional en hora de preparación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1201",
@@ -844,7 +844,7 @@
       "name": "Aula con mobiliario y materiales reales · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de aula con mobiliario y materiales reales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1301",
@@ -914,7 +914,7 @@
       "name": "Laboratorio limpio con equipos plausibles · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de laboratorio limpio con equipos plausibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1401",
@@ -984,7 +984,7 @@
       "name": "Taller de carpintería con virutas y herramientas · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de taller de carpintería con virutas y herramientas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1501",
@@ -1054,7 +1054,7 @@
       "name": "Garaje doméstico con objetos almacenados · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de garaje doméstico con objetos almacenados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1601",
@@ -1124,7 +1124,7 @@
       "name": "Invernadero con condensación y plantas · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de invernadero con condensación y plantas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1701",
@@ -1194,7 +1194,7 @@
       "name": "Mercado cubierto con luz mixta · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de mercado cubierto con luz mixta. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1801",
@@ -1264,7 +1264,7 @@
       "name": "Puerto con redes y estructuras húmedas · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de puerto con redes y estructuras húmedas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi1901",
@@ -1334,7 +1334,7 @@
       "name": "Patio de escuela con marcas de uso · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de patio de escuela con marcas de uso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2001",
@@ -1404,7 +1404,7 @@
       "name": "Hospital moderno sin datos personales visibles · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de hospital moderno sin datos personales visibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2101",
@@ -1474,7 +1474,7 @@
       "name": "Pasillo de hotel con alfombra y luz funcional · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de pasillo de hotel con alfombra y luz funcional. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2201",
@@ -1544,7 +1544,7 @@
       "name": "Edificio de oficinas al final de jornada · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de edificio de oficinas al final de jornada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2301",
@@ -1614,7 +1614,7 @@
       "name": "Cafetería con mesas y utensilios usados · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de cafetería con mesas y utensilios usados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2401",
@@ -1684,7 +1684,7 @@
       "name": "Biblioteca con polvo en haces de luz · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de biblioteca con polvo en haces de luz. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2501",
@@ -1754,7 +1754,7 @@
       "name": "Museo con vitrinas y control de iluminación · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de museo con vitrinas y control de iluminación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2601",
@@ -1824,7 +1824,7 @@
       "name": "Obra en construcción con materiales apilados · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de obra en construcción con materiales apilados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2701",
@@ -1894,7 +1894,7 @@
       "name": "Estación de autobuses con señalética funcional · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de estación de autobuses con señalética funcional. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2801",
@@ -1964,7 +1964,7 @@
       "name": "Túnel peatonal con humedad y luminarias · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de túnel peatonal con humedad y luminarias. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi2901",
@@ -2034,7 +2034,7 @@
       "name": "Parque urbano después de lluvia · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de parque urbano después de lluvia. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3001",
@@ -2104,7 +2104,7 @@
       "name": "Plaza de piedra en día ventoso · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de plaza de piedra en día ventoso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3101",
@@ -2174,7 +2174,7 @@
       "name": "Sendero forestal con hojas y barro · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de sendero forestal con hojas y barro. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3201",
@@ -2244,7 +2244,7 @@
       "name": "Cabaña de montaña con humo de chimenea · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de cabaña de montaña con humo de chimenea. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3301",
@@ -2314,7 +2314,7 @@
       "name": "Invernadero tropical con hojas mojadas · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de invernadero tropical con hojas mojadas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3401",
@@ -2384,7 +2384,7 @@
       "name": "Acantilado con bruma marina · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de acantilado con bruma marina. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3501",
@@ -2454,7 +2454,7 @@
       "name": "Río poco profundo sobre cantos rodados · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de río poco profundo sobre cantos rodados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3601",
@@ -2524,7 +2524,7 @@
       "name": "Cantera con estratos geológicos · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de cantera con estratos geológicos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3701",
@@ -2594,7 +2594,7 @@
       "name": "Viñedo con suelo trabajado · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de viñedo con suelo trabajado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3801",
@@ -2664,7 +2664,7 @@
       "name": "Huerto con herramientas y compost · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de huerto con herramientas y compost. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi3901",
@@ -2734,7 +2734,7 @@
       "name": "Granja con establos limpios y funcionales · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de granja con establos limpios y funcionales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4001",
@@ -2804,7 +2804,7 @@
       "name": "Invernadero de investigación · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de invernadero de investigación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4101",
@@ -2874,7 +2874,7 @@
       "name": "Interior de ferry con luz de cubierta · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de interior de ferry con luz de cubierta. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4201",
@@ -2944,7 +2944,7 @@
       "name": "Vagón de tren con superficies reflectantes · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de vagón de tren con superficies reflectantes. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4301",
@@ -3014,7 +3014,7 @@
       "name": "Aeropuerto en hora valle · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de aeropuerto en hora valle. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4401",
@@ -3084,7 +3084,7 @@
       "name": "Centro de distribución logística · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de centro de distribución logística. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4501",
@@ -3154,7 +3154,7 @@
       "name": "Estacionamiento subterráneo con señalización · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de estacionamiento subterráneo con señalización. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4601",
@@ -3224,7 +3224,7 @@
       "name": "Teatro vacío antes de función · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de teatro vacío antes de función. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4701",
@@ -3294,7 +3294,7 @@
       "name": "Estudio de grabación con tratamiento acústico · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de estudio de grabación con tratamiento acústico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4801",
@@ -3364,7 +3364,7 @@
       "name": "Sala de servidores con flujo de aire · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de sala de servidores con flujo de aire. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi4901",
@@ -3434,7 +3434,7 @@
       "name": "Centro deportivo con suelo técnico · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de centro deportivo con suelo técnico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7envi5001",
@@ -3504,7 +3504,7 @@
       "name": "Terraza residencial con objetos cotidianos · Entrega",
       "cat": "Escenarios realistas",
       "prompt": "Desarrolla una imagen de terraza residencial con objetos cotidianos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Escenarios realistas» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     }
   ]
 }

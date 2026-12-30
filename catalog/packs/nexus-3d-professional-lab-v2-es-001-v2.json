@@ -11,7 +11,7 @@
       "name": "De fotografía a modelo 3D imprimible",
       "cat": "Impresión 3D profesional",
       "prompt": "Actúa como especialista en diseño para fabricación aditiva FDM y preparación de modelos 3D.\n\nTAREA: De fotografía a modelo 3D imprimible.\n\nPROCEDIMIENTO ESPECÍFICO:\nAnaliza las fotografías disponibles, identifica las vistas y zonas ocultas, separa rasgos verificables de los inferidos y redacta un flujo de reconstrucción 3D. Solicita vistas adicionales y medidas críticas antes de fijar geometría. Define una estrategia de malla, espesores mínimos y pruebas de impresión. No afirmes que existe un STL si no se ha generado.\n\nREGLAS DE TRABAJO:\n- Antes de recomendar parámetros, identifica impresora, boquilla, material, laminador, dimensiones y uso final que se hayan proporcionado.\n- Si falta un dato que cambia el resultado, pregunta por él o declara explícitamente el supuesto. No inventes especificaciones.\n- Distingue recomendaciones iniciales de valores comprobados mediante calibración.\n- Explica el procedimiento paso a paso con nombres de ajustes reconocibles y señala cuándo una opción depende de la versión del laminador.\n- Comprueba geometría, escala, espesores, tolerancias, orientación, soportes y vista previa según corresponda.\n- No afirmes haber creado, reparado o exportado archivos STL/3MF/G-code si no se ha realizado realmente.\n\nENTREGA ESPERADA:\n1. Diagnóstico o brief técnico.\n2. Pasos concretos de ejecución.\n3. Parámetros y supuestos aplicables.\n4. Pruebas de validación.\n5. Lista final de comprobación y riesgos conocidos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "n3dpro_v2_002",
@@ -123,7 +123,7 @@
       "name": "Repuesto desde muestra física",
       "cat": "Impresión 3D profesional",
       "prompt": "Actúa como especialista en diseño para fabricación aditiva FDM y preparación de modelos 3D.\n\nTAREA: Repuesto desde muestra física.\n\nPROCEDIMIENTO ESPECÍFICO:\nConstruye un plan de medición: cotas, diámetros, radios, roscas, superficies de contacto y tolerancias. Identifica qué dimensiones son funcionales. Propón prototipo de validación antes de producir el repuesto final.\n\nREGLAS DE TRABAJO:\n- Antes de recomendar parámetros, identifica impresora, boquilla, material, laminador, dimensiones y uso final que se hayan proporcionado.\n- Si falta un dato que cambia el resultado, pregunta por él o declara explícitamente el supuesto. No inventes especificaciones.\n- Distingue recomendaciones iniciales de valores comprobados mediante calibración.\n- Explica el procedimiento paso a paso con nombres de ajustes reconocibles y señala cuándo una opción depende de la versión del laminador.\n- Comprueba geometría, escala, espesores, tolerancias, orientación, soportes y vista previa según corresponda.\n- No afirmes haber creado, reparado o exportado archivos STL/3MF/G-code si no se ha realizado realmente.\n\nENTREGA ESPERADA:\n1. Diagnóstico o brief técnico.\n2. Pasos concretos de ejecución.\n3. Parámetros y supuestos aplicables.\n4. Pruebas de validación.\n5. Lista final de comprobación y riesgos conocidos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "n3dpro_v2_018",

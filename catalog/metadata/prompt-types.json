@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-prompt-types-v1",
-  "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-30T16:37:25.985Z",
+  "catalogVersion": "1.0.1",
+  "updatedAt": "2026-12-30T17:18:12.466Z",
   "modalities": [
     "image",
     "image_edit",
@@ -15,23 +15,23 @@
     "graphic_design",
     "multimodal"
   ],
-  "reviewMarker": "review_needed",
+  "reviewMarker": "pending_review",
   "totalPrompts": 48132,
-  "classifiedCount": 46998,
-  "reviewNeededCount": 1134,
+  "classifiedCount": 47732,
+  "reviewNeededCount": 400,
   "distribution": {
-    "image": 29539,
-    "image_edit": 4165,
-    "video": 2256,
+    "image": 28090,
+    "image_edit": 4080,
+    "video": 2055,
     "video_edit": 0,
     "audio": 9,
-    "text": 903,
-    "3d": 6883,
+    "text": 4265,
+    "3d": 6862,
     "code": 111,
     "presentation": 3,
-    "graphic_design": 2352,
-    "multimodal": 777,
-    "review_needed": 1134
+    "graphic_design": 2163,
+    "multimodal": 94,
+    "pending_review": 400
   },
   "labelsEs": {
     "image": "Imagen",
@@ -45,6 +45,6 @@
     "presentation": "Presentación",
     "graphic_design": "Diseño gráfico",
     "multimodal": "Multimodal",
-    "review_needed": "Pendiente de revisión (ambiguo)"
+    "pending_review": "Pendiente de revisión"
   }
 }

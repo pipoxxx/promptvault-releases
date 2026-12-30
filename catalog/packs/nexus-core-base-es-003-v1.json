@@ -1020,7 +1020,7 @@
       "cat": "Sports & Fitness Studio",
       "engine": "Motor de imagen con referencia si corresponde",
       "prompt": "Crea una fotografía deportiva de competidor con shorts de competición y pose frontal, con encuadre de cuerpo entero, luz natural lateral y lente de 50 mm. Mantén anatomía, manos, articulaciones, equipamiento y escala coherentes. Si hay imagen de referencia, conserva rostro, edad aparente, tono de piel y tatuajes visibles; modifica la musculatura solo si el concepto o el usuario lo solicita. Evita deformaciones, logotipos inventados y filtros de belleza.\n\nEN: Create a sports photograph of a physique competitor in board shorts and front pose, with full-body framing, natural side light and 50 mm lens. Maintain coherent anatomy, hands, joints, equipment and scale. If a reference image is provided, preserve face, apparent age, skin tone and visible tattoos; change musculature only when requested by the concept or user. Avoid distortions, invented logos and beauty filters.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "mensphysiquecinematic",
@@ -1028,7 +1028,7 @@
       "cat": "Sports & Fitness Studio",
       "engine": "Motor de imagen con referencia si corresponde",
       "prompt": "Crea una fotografía deportiva de competidor con shorts de competición y pose frontal, con contraluz dramático, contraste controlado y composición cinematográfica. Mantén anatomía, manos, articulaciones, equipamiento y escala coherentes. Si hay imagen de referencia, conserva rostro, edad aparente, tono de piel y tatuajes visibles; modifica la musculatura solo si el concepto o el usuario lo solicita. Evita deformaciones, logotipos inventados y filtros de belleza.\n\nEN: Create a sports photograph of a physique competitor in board shorts and front pose, with dramatic rim light, controlled contrast and cinematic composition. Maintain coherent anatomy, hands, joints, equipment and scale. If a reference image is provided, preserve face, apparent age, skin tone and visible tattoos; change musculature only when requested by the concept or user. Avoid distortions, invented logos and beauty filters.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "mensphysiqueeditorial",
@@ -1036,7 +1036,7 @@
       "cat": "Sports & Fitness Studio",
       "engine": "Motor de imagen con referencia si corresponde",
       "prompt": "Crea una fotografía deportiva de competidor con shorts de competición y pose frontal, con luz de estudio suave, fondo limpio y composición de revista. Mantén anatomía, manos, articulaciones, equipamiento y escala coherentes. Si hay imagen de referencia, conserva rostro, edad aparente, tono de piel y tatuajes visibles; modifica la musculatura solo si el concepto o el usuario lo solicita. Evita deformaciones, logotipos inventados y filtros de belleza.\n\nEN: Create a sports photograph of a physique competitor in board shorts and front pose, with soft studio light, clean background and magazine composition. Maintain coherent anatomy, hands, joints, equipment and scale. If a reference image is provided, preserve face, apparent age, skin tone and visible tattoos; change musculature only when requested by the concept or user. Avoid distortions, invented logos and beauty filters.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "mensphysiqueaction",
@@ -1044,7 +1044,7 @@
       "cat": "Sports & Fitness Studio",
       "engine": "Motor de imagen con referencia si corresponde",
       "prompt": "Crea una fotografía deportiva de competidor con shorts de competición y pose frontal, con instante deportivo congelado, obturación rápida y perspectiva dinámica. Mantén anatomía, manos, articulaciones, equipamiento y escala coherentes. Si hay imagen de referencia, conserva rostro, edad aparente, tono de piel y tatuajes visibles; modifica la musculatura solo si el concepto o el usuario lo solicita. Evita deformaciones, logotipos inventados y filtros de belleza.\n\nEN: Create a sports photograph of a physique competitor in board shorts and front pose, with frozen sporting moment, fast shutter and dynamic perspective. Maintain coherent anatomy, hands, joints, equipment and scale. If a reference image is provided, preserve face, apparent age, skin tone and visible tattoos; change musculature only when requested by the concept or user. Avoid distortions, invented logos and beauty filters.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "mensphysiquecommercial",
@@ -1052,7 +1052,7 @@
       "cat": "Sports & Fitness Studio",
       "engine": "Motor de imagen con referencia si corresponde",
       "prompt": "Crea una fotografía deportiva de competidor con shorts de competición y pose frontal, con iluminación comercial, espacio negativo y acabado fotográfico premium sin textos. Mantén anatomía, manos, articulaciones, equipamiento y escala coherentes. Si hay imagen de referencia, conserva rostro, edad aparente, tono de piel y tatuajes visibles; modifica la musculatura solo si el concepto o el usuario lo solicita. Evita deformaciones, logotipos inventados y filtros de belleza.\n\nEN: Create a sports photograph of a physique competitor in board shorts and front pose, with commercial lighting, negative space and premium photographic finish without text. Maintain coherent anatomy, hands, joints, equipment and scale. If a reference image is provided, preserve face, apparent age, skin tone and visible tattoos; change musculature only when requested by the concept or user. Avoid distortions, invented logos and beauty filters.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "fitnessmodel",
@@ -3611,7 +3611,7 @@
       "cat": "Fotografía de producto",
       "prompt": "Inserta el diseño de referencia en la pantalla de un dispositivo con perspectiva, bordes y reflejos coherentes. Usa la imagen de referencia o la descripción del usuario. Conserva la forma y características del producto cuando no se solicite rediseñarlo; no inventes marcas, certificaciones ni textos comerciales.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "handoutshot",

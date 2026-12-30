@@ -236,7 +236,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea una captura ficticia de videojuego con cámara, escenario y HUD coherentes con el género indicado. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "bossscene",
@@ -252,7 +252,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una ficha RPG de personaje con atributos y espacios de estadísticas; usa valores dados o marcados como ejemplo. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "mapdraw",
@@ -268,7 +268,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea un sprite de personaje con cuadrícula de píxeles coherente, silueta clara y paleta limitada. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "dungeonmap2",
@@ -276,7 +276,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un mapa de mazmorra ficticia con habitaciones, pasillos y símbolos sobre pergamino. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "achievement",
@@ -284,7 +284,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una insignia de logro de videojuego con icono central y texto suministrado. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "levelup",
@@ -292,7 +292,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un aviso de interfaz de videojuego de subida de nivel con número indicado y efecto de celebración. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "powerupicon",
@@ -300,7 +300,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea un icono de potenciador ficticio con silueta legible, halo luminoso y fondo limpio. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "questmarker",
@@ -308,7 +308,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un icono de misión fácilmente reconocible a tamaño pequeño y con contorno definido. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "skilltree",
@@ -316,7 +316,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un árbol visual de habilidades ficticias con nodos, conexiones y estados diferenciados. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "leaderboard",
@@ -324,7 +324,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una tabla de clasificación de videojuego con posiciones y nombres proporcionados o de ejemplo. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "avatarcard",
@@ -340,7 +340,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un emblema de gremio ficticio con escudo simétrico, símbolos temáticos y bordes claros. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "weaponicon",
@@ -348,7 +348,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un icono estilizado de arma ficticia para un inventario de videojuego, sin detalles de fabricación. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "armoricon",
@@ -356,7 +356,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un icono de armadura de fantasía con silueta legible, placas metálicas y luz controlada. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "mountcard",
@@ -364,7 +364,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una ficha de montura fantástica con retrato de criatura y campos de atributos suministrados. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "petcompanion",
@@ -372,7 +372,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una criatura acompañante de videojuego con silueta adorable, rasgos coherentes y estilo indicado. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "biomescene",
@@ -380,7 +380,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un entorno de videojuego para un bioma concreto, con vegetación, terreno y clima visual coherentes. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "eventbanner2",
@@ -396,7 +396,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una ruta de recompensas de temporada con nodos y conexiones, usando recompensas ficticias o dadas. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "battlepass",
@@ -404,7 +404,7 @@
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una pantalla conceptual de nivel de pase de batalla con progreso y recompensas de ejemplo. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "bottlelabel",
@@ -628,7 +628,7 @@
       "cat": "Redes sociales y negocios",
       "prompt": "Diseña una cabecera horizontal para correo, con marca y titular aportados y buena legibilidad a tamaño reducido. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "adcarousel",
@@ -636,7 +636,7 @@
       "cat": "Redes sociales y negocios",
       "prompt": "Diseña una tarjeta publicitaria de carrusel con mensaje único y sistema visual reutilizable entre piezas. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "popupad",
@@ -668,7 +668,7 @@
       "cat": "Redes sociales y negocios",
       "prompt": "Diseña una portada profesional para informe con título, autoría y fecha proporcionados. Usa el tema y los datos proporcionados; si falta texto, deja un espacio limpio en lugar de inventarlo. Prioriza legibilidad y coherencia visual.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "petpose",
@@ -684,7 +684,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa a la persona de referencia sentada en un trono, con vestimenta regia y composición solemne. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "mergepic",
@@ -692,7 +692,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Integra los sujetos de dos referencias en una escena coherente, con escala, perspectiva, iluminación e identidades diferenciadas. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "phonetopro",
@@ -708,7 +708,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como superhéroe ficticio con capa, pose decidida y composición épica. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "darkpose",
@@ -716,7 +716,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Crea una caracterización ficticia de villano cinematográfico con vestuario oscuro, luz dramática y expresión coherente. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "armorpose",
@@ -724,7 +724,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como caballero con armadura en un castillo medieval, con ambientación histórica estilizada. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "wizardpose",
@@ -732,7 +732,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como mago fantástico con bastón luminoso, vestuario temático y efectos mágicos. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "explorerpose",
@@ -740,7 +740,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto explorando ruinas ficticias entre vegetación densa, con equipo de exploración y luz filtrada. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "dancerpose",
@@ -748,7 +748,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto realizando un movimiento de danza expresivo, con anatomía coherente y ropa que acompañe la acción. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "warriorpose",
@@ -756,7 +756,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como guerrero fantástico con armadura, en una escena de batalla cinematográfica no gráfica. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "scientistpose",
@@ -764,7 +764,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto en un laboratorio luminoso con vestuario y elementos científicos plausibles. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "chefpose",
@@ -772,7 +772,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como chef en una cocina profesional activa, con utensilios y vestuario coherentes. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "artistpose",
@@ -780,7 +780,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto pintando ante un lienzo en un estudio artístico con materiales y luz natural. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "musicianpose",
@@ -788,7 +788,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto interpretando música sobre un escenario, con instrumento indicado y luz de concierto. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "athletepose",
@@ -796,7 +796,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto realizando la actividad deportiva indicada, con postura y equipamiento coherentes. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "pilotpose",
@@ -804,7 +804,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto con vestimenta de piloto junto a un avión, en una escena aeroportuaria ficticia. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "divepose",
@@ -812,7 +812,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto en una inmersión submarina ficticia con equipo adecuado, luz filtrada y entorno marino. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "climberpose",
@@ -828,7 +828,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como piloto de competición junto a un vehículo de carreras, con vestuario temático y ambiente de circuito. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "detectivepose",
@@ -836,7 +836,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como detective ficticio bajo un farol, con luz noir, abrigo y entorno urbano nocturno. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "spypose",
@@ -844,7 +844,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto como personaje de espionaje ficticio en un pasillo oscuro, con atmósfera de suspenso. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "royalguard",
@@ -852,7 +852,7 @@
       "cat": "Retratos y selfis",
       "prompt": "Representa al sujeto con uniforme ceremonial ficticio, postura firme y arquitectura palaciega. Conserva los rasgos reconocibles, edad aparente, tono de piel y proporciones de la persona de referencia; no apliques filtros de belleza ni cambies la identidad. Si falta una referencia, usa la descripción del usuario.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "spacepic",
@@ -2340,7 +2340,7 @@
       "cat": "Fotografía",
       "prompt": "Simula un fotograma VHS con ruido analógico, líneas de exploración, sangrado de color y formato de vídeo antiguo. Usa la referencia o descripción. Si hay personas, conserva sus rasgos reconocibles, edad aparente, tono de piel y proporciones; evita filtros de belleza y cambios de identidad. No inventes textos, marcas ni elementos ajenos al encargo.",
       "engine": "Imagen",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "camcorder90s",
@@ -2348,7 +2348,7 @@
       "cat": "Fotografía",
       "prompt": "Recrea la apariencia de un fotograma de cámara doméstica noventera, con resolución aparente baja, color suave y encuadre espontáneo. Usa la referencia o descripción. Si hay personas, conserva sus rasgos reconocibles, edad aparente, tono de piel y proporciones; evita filtros de belleza y cambios de identidad. No inventes textos, marcas ni elementos ajenos al encargo.",
       "engine": "Imagen",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "instaxborder",
@@ -2588,7 +2588,7 @@
       "cat": "Prompt Engineering",
       "prompt": "Detecta instrucciones incompatibles, ambigüedades, prioridades y requisitos no soportados en el prompt. Explica cada conflicto y devuelve una versión ordenada que conserve las restricciones explícitas.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "promptvariables",
@@ -2604,7 +2604,7 @@
       "cat": "Prompt Engineering",
       "prompt": "Adapta el prompt a los motores especificados. Separa instrucciones semánticas de parámetros propios de cada motor; no inventes comandos o compatibilidades. Señala lo que depende de versión o interfaz y ofrece una alternativa universal.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "promptcompare",
@@ -2612,7 +2612,7 @@
       "cat": "Prompt Engineering",
       "prompt": "Compara los dos prompts respecto al objetivo, cobertura de restricciones, precisión y posibles conflictos. Distingue diferencias de texto de resultados no comprobados. Propón una versión combinada y criterios de prueba.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "promptdebug",
@@ -2620,7 +2620,7 @@
       "cat": "Prompt Engineering",
       "prompt": "A partir del prompt, objetivo y resultado aportados, identifica causas plausibles del fallo sin atribuir certeza a procesos internos del modelo. Propón cambios pequeños, una prueba por cambio y una versión final revisada.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "promptrecipe",
@@ -2636,7 +2636,7 @@
       "cat": "Prompt Engineering",
       "prompt": "Identifica elementos indeseados relevantes para la tarea y conviértelos en restricciones concretas. Evita prohibiciones que contradigan el objetivo. Entrega el prompt positivo y restricciones separadas; advierte si el motor no admite un campo negativo.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "reversecomposition",
@@ -2676,7 +2676,7 @@
       "cat": "Reverse Prompt",
       "prompt": "Analiza el encuadre, superficie, reflejos, escala aparente y tratamiento del producto en la referencia. Devuelve una guía reproducible y un prompt; identifica qué detalles del montaje son inferencias.",
       "engine": "Texto",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "reversevideo",
@@ -2684,7 +2684,7 @@
       "cat": "Reverse Prompt",
       "prompt": "Examina el clip o fotogramas proporcionados y describe movimientos visibles, cortes, ritmo y cambios de luz. Si solo hay una imagen, no inventes movimiento observado. Propón un prompt de video que recree la intención estética.",
       "engine": "Texto",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "carbodykit",
@@ -2708,7 +2708,7 @@
       "cat": "Vehículos y personalización",
       "prompt": "Aplica el motivo y paleta indicados a los carenados de una motocicleta. Respeta curvas, juntas y piezas mecánicas; entrega maqueta visual, no plantilla de corte a escala.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "vehicleinteriorconcept",
@@ -2836,7 +2836,7 @@
       "cat": "Libros y storytelling",
       "prompt": "Diseña frente, lomo, contraportada y solapas como una composición coherente. Usa título, autor y sinopsis aportados; deja espacios para datos faltantes. No asumas medidas de impresión.",
       "engine": "Imagen",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "bookcharacterboard",
@@ -2844,7 +2844,7 @@
       "cat": "Libros y storytelling",
       "prompt": "Traduce la descripción del personaje en una hoja con retrato, vestuario, objetos y paleta. Distingue detalles expresos de decisiones visuales y no contradigas el texto aportado.",
       "engine": "Imagen",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "romanticbookscene",
@@ -2860,7 +2860,7 @@
       "cat": "Libros y storytelling",
       "prompt": "Crea una cuadrícula de seis momentos de la historia aportada siguiendo su orden. Mantén continuidad de personajes y entornos; no inventes giros ni desenlaces.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "chapterornament",
@@ -2868,7 +2868,7 @@
       "cat": "Libros y storytelling",
       "prompt": "Diseña un pequeño motivo gráfico repetible inspirado en símbolos del libro. Prioriza legibilidad a tamaño reducido y una versión monocromática; no agregues texto no solicitado.",
       "engine": "Imagen",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "booktrailerboard",
@@ -2884,7 +2884,7 @@
       "cat": "Tatuajes y arte corporal",
       "prompt": "Convierte el motivo en un dibujo de líneas negras limpias sobre blanco, sin sombreado ni fondo. Mantén contornos legibles y espacios negativos. Es una referencia, no una plantilla calibrada para piel.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "tattoosleeve",
@@ -2924,7 +2924,7 @@
       "cat": "Tatuajes y arte corporal",
       "prompt": "Propón una superposición visual del nuevo motivo sobre el tatuaje existente sin ocultar el original en la comparación. No garantices cobertura real; requiere evaluación de un tatuador.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "flashcardset",
@@ -2972,7 +2972,7 @@
       "cat": "Educación visual",
       "prompt": "Presenta dos o tres conceptos con criterios de comparación dados y ejemplos visuales. Distingue similitudes y diferencias sin agregar hechos no suministrados.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "cellillustration",
@@ -3180,7 +3180,7 @@
       "cat": "Video y animación",
       "prompt": "Mantén la fotografía inmóvil salvo la región indicada, con movimiento cíclico suave y primer y último fotograma compatibles. Conserva rostros, texto y el resto del encuadre.",
       "engine": "Motor de video compatible o storyboard de imagen",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "logoresponsiveset",
@@ -3340,7 +3340,7 @@
       "cat": "Fotografía de producto",
       "prompt": "Presenta el producto junto a referencias de escala conocidas aportadas. Respeta proporciones verificables; si faltan dimensiones, identifica la comparación como aproximada.",
       "engine": "Imagen",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "assemblysequence",
@@ -3396,7 +3396,7 @@
       "cat": "Música y conciertos",
       "prompt": "A partir de la foto de referencia, crea una portada visual de perfil musical inspirada en la presentación editorial de una plataforma de streaming. Integra la fotografía como imagen principal y deja espacios limpios para nombre artístico, descripción breve y elementos gráficos musicales. Si el usuario proporciona nombre, género, colores o texto, respétalos exactamente; si no, no inventes nombres, verificaciones, cifras de oyentes ni datos biográficos. Diseño moderno, legible, de alto contraste y acabado profesional. No reproduzcas logotipos oficiales ni afirmes que el perfil es real.",
       "engine": "Imagen",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "clones",

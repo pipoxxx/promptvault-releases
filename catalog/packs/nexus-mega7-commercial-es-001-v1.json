@@ -74,7 +74,7 @@
       "name": "Campaña de reloj de acero para catálogo premium · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de campaña de reloj de acero para catálogo premium. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0201",
@@ -144,7 +144,7 @@
       "name": "Fotografía de calzado deportivo para comercio electrónico · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de fotografía de calzado deportivo para comercio electrónico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0301",
@@ -214,7 +214,7 @@
       "name": "Cosmético en envase de vidrio sobre piedra natural · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de cosmético en envase de vidrio sobre piedra natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0401",
@@ -284,7 +284,7 @@
       "name": "Botella de bebida sin marca en estudio · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de botella de bebida sin marca en estudio. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0501",
@@ -354,7 +354,7 @@
       "name": "Joyería artesanal sobre fondo textil neutro · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de joyería artesanal sobre fondo textil neutro. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0601",
@@ -424,7 +424,7 @@
       "name": "Mueble de diseño en interior habitable · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de mueble de diseño en interior habitable. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0701",
@@ -494,7 +494,7 @@
       "name": "Electrodoméstico en cocina funcional · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de electrodoméstico en cocina funcional. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0801",
@@ -564,7 +564,7 @@
       "name": "Mochila técnica en contexto de viaje · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de mochila técnica en contexto de viaje. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm0901",
@@ -634,7 +634,7 @@
       "name": "Gafas ópticas con reflejos controlados · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de gafas ópticas con reflejos controlados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1001",
@@ -704,7 +704,7 @@
       "name": "Perfume en composición editorial sobria · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de perfume en composición editorial sobria. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1101",
@@ -774,7 +774,7 @@
       "name": "Envase alimentario con ingredientes reales · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de envase alimentario con ingredientes reales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1201",
@@ -844,7 +844,7 @@
       "name": "Herramienta profesional en taller limpio · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de herramienta profesional en taller limpio. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1301",
@@ -914,7 +914,7 @@
       "name": "Bicicleta urbana en entorno arquitectónico · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de bicicleta urbana en entorno arquitectónico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1401",
@@ -984,7 +984,7 @@
       "name": "Vehículo eléctrico en estudio de producto · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de vehículo eléctrico en estudio de producto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1501",
@@ -1054,7 +1054,7 @@
       "name": "Auriculares sobre superficie mate · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de auriculares sobre superficie mate. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1601",
@@ -1124,7 +1124,7 @@
       "name": "Lámpara encendida en interior oscuro · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de lámpara encendida en interior oscuro. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1701",
@@ -1194,7 +1194,7 @@
       "name": "Silla ergonómica en oficina real · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de silla ergonómica en oficina real. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1801",
@@ -1264,7 +1264,7 @@
       "name": "Maleta rígida en contexto aeroportuario · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de maleta rígida en contexto aeroportuario. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm1901",
@@ -1334,7 +1334,7 @@
       "name": "Cámara fotográfica con lente intercambiable · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de cámara fotográfica con lente intercambiable. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2001",
@@ -1404,7 +1404,7 @@
       "name": "Botella reutilizable con condensación · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de botella reutilizable con condensación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2101",
@@ -1474,7 +1474,7 @@
       "name": "Producto de cuidado capilar en baño natural · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto de cuidado capilar en baño natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2201",
@@ -1544,7 +1544,7 @@
       "name": "Prenda de lana en bodegón textil · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de prenda de lana en bodegón textil. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2301",
@@ -1614,7 +1614,7 @@
       "name": "Zapatilla con detalle de suela y tejido · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de zapatilla con detalle de suela y tejido. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2401",
@@ -1684,7 +1684,7 @@
       "name": "Bolso de cuero con costuras visibles · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de bolso de cuero con costuras visibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2501",
@@ -1754,7 +1754,7 @@
       "name": "Reloj deportivo en muñeca adulta · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de reloj deportivo en muñeca adulta. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2601",
@@ -1824,7 +1824,7 @@
       "name": "Vajilla cerámica en mesa preparada · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de vajilla cerámica en mesa preparada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2701",
@@ -1894,7 +1894,7 @@
       "name": "Mueble modular con uniones visibles · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de mueble modular con uniones visibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2801",
@@ -1964,7 +1964,7 @@
       "name": "Equipo de audio en sala doméstica · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de equipo de audio en sala doméstica. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm2901",
@@ -2034,7 +2034,7 @@
       "name": "Herramienta de jardín en exterior · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de herramienta de jardín en exterior. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3001",
@@ -2104,7 +2104,7 @@
       "name": "Envase de café con granos y taza · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de envase de café con granos y taza. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3101",
@@ -2174,7 +2174,7 @@
       "name": "Producto tecnológico con puertos y controles visibles · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto tecnológico con puertos y controles visibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3201",
@@ -2244,7 +2244,7 @@
       "name": "Silla de exterior bajo luz natural · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de silla de exterior bajo luz natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3301",
@@ -2314,7 +2314,7 @@
       "name": "Material de construcción en muestra comercial · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de material de construcción en muestra comercial. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3401",
@@ -2384,7 +2384,7 @@
       "name": "Lente óptica en macro de producto · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de lente óptica en macro de producto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3501",
@@ -2454,7 +2454,7 @@
       "name": "Instrumento musical en escenario vacío · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de instrumento musical en escenario vacío. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3601",
@@ -2524,7 +2524,7 @@
       "name": "Equipo de camping en paisaje natural · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de equipo de camping en paisaje natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3701",
@@ -2594,7 +2594,7 @@
       "name": "Casco de seguridad en contexto industrial · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de casco de seguridad en contexto industrial. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3801",
@@ -2664,7 +2664,7 @@
       "name": "Producto de papelería sobre escritorio · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto de papelería sobre escritorio. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm3901",
@@ -2734,7 +2734,7 @@
       "name": "Cuchillo de cocina en tabla de madera · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de cuchillo de cocina en tabla de madera. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4001",
@@ -2804,7 +2804,7 @@
       "name": "Reloj de pared en interior contemporáneo · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de reloj de pared en interior contemporáneo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4101",
@@ -2874,7 +2874,7 @@
       "name": "Prenda impermeable bajo lluvia ligera · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de prenda impermeable bajo lluvia ligera. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4201",
@@ -2944,7 +2944,7 @@
       "name": "Producto de limpieza en superficie real · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto de limpieza en superficie real. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4301",
@@ -3014,7 +3014,7 @@
       "name": "Envase de vidrio con líquido coloreado · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de envase de vidrio con líquido coloreado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4401",
@@ -3084,7 +3084,7 @@
       "name": "Packaging de cartón con impresión nítida · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de packaging de cartón con impresión nítida. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4501",
@@ -3154,7 +3154,7 @@
       "name": "Juego de herramientas en maletín abierto · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de juego de herramientas en maletín abierto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4601",
@@ -3224,7 +3224,7 @@
       "name": "Producto para mascotas en hogar luminoso · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto para mascotas en hogar luminoso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4701",
@@ -3294,7 +3294,7 @@
       "name": "Mueble infantil de madera en habitación · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de mueble infantil de madera en habitación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4801",
@@ -3364,7 +3364,7 @@
       "name": "Equipo deportivo sobre pista · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de equipo deportivo sobre pista. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm4901",
@@ -3434,7 +3434,7 @@
       "name": "Accesorio de viaje en mesa de hotel · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de accesorio de viaje en mesa de hotel. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7comm5001",
@@ -3504,7 +3504,7 @@
       "name": "Producto de iluminación en arquitectura interior · Entrega",
       "cat": "Realismo comercial",
       "prompt": "Desarrolla una imagen de producto de iluminación en arquitectura interior. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Realismo comercial» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     }
   ]
 }

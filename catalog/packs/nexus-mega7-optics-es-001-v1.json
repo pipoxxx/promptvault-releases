@@ -74,7 +74,7 @@
       "name": "Retrato con objetivo de 85 mm y perspectiva natural · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de retrato con objetivo de 85 mm y perspectiva natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0201",
@@ -144,7 +144,7 @@
       "name": "Escena arquitectónica con corrección de verticales · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de escena arquitectónica con corrección de verticales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0301",
@@ -214,7 +214,7 @@
       "name": "Macro con profundidad de campo muy reducida · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de macro con profundidad de campo muy reducida. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0401",
@@ -284,7 +284,7 @@
       "name": "Producto con lente descentrable para control de plano · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de producto con lente descentrable para control de plano. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0501",
@@ -354,7 +354,7 @@
       "name": "Retrato ambiental con angular moderado sin deformación · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de retrato ambiental con angular moderado sin deformación. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0601",
@@ -424,7 +424,7 @@
       "name": "Teleobjetivo comprimiendo capas de paisaje · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de teleobjetivo comprimiendo capas de paisaje. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0701",
@@ -494,7 +494,7 @@
       "name": "Bokeh de puntos luminosos fuera de foco · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de bokeh de puntos luminosos fuera de foco. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0801",
@@ -564,7 +564,7 @@
       "name": "Reflejo interno de lente controlado · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de reflejo interno de lente controlado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti0901",
@@ -634,7 +634,7 @@
       "name": "Filtro polarizador sobre superficie de agua · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de filtro polarizador sobre superficie de agua. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1001",
@@ -704,7 +704,7 @@
       "name": "Filtro de densidad neutra en cascada diurna · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de filtro de densidad neutra en cascada diurna. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1101",
@@ -774,7 +774,7 @@
       "name": "Lente anamórfica con destello discreto · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de lente anamórfica con destello discreto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1201",
@@ -844,7 +844,7 @@
       "name": "Fotografía nocturna con fuentes puntuales · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de fotografía nocturna con fuentes puntuales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1301",
@@ -914,7 +914,7 @@
       "name": "Escena a través de vidrio con doble reflexión · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de escena a través de vidrio con doble reflexión. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1401",
@@ -984,7 +984,7 @@
       "name": "Profundidad de campo por apilamiento macro · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de profundidad de campo por apilamiento macro. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1501",
@@ -1054,7 +1054,7 @@
       "name": "Perspectiva de cámara a nivel de suelo · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de perspectiva de cámara a nivel de suelo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1601",
@@ -1124,7 +1124,7 @@
       "name": "Teleobjetivo a través de atmósfera brumosa · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de teleobjetivo a través de atmósfera brumosa. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1701",
@@ -1194,7 +1194,7 @@
       "name": "Gran angular en interior estrecho · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de gran angular en interior estrecho. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1801",
@@ -1264,7 +1264,7 @@
       "name": "Ojo de pez en espacio arquitectónico · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de ojo de pez en espacio arquitectónico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti1901",
@@ -1334,7 +1334,7 @@
       "name": "Cambio de enfoque entre planos · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de cambio de enfoque entre planos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2001",
@@ -1404,7 +1404,7 @@
       "name": "Desenfoque por movimiento de cámara · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de desenfoque por movimiento de cámara. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2101",
@@ -1474,7 +1474,7 @@
       "name": "Distorsión de barril corregida en postproducción · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de distorsión de barril corregida en postproducción. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2201",
@@ -1544,7 +1544,7 @@
       "name": "Aberración cromática mínima y localizada · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de aberración cromática mínima y localizada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2301",
@@ -1614,7 +1614,7 @@
       "name": "Difracción en apertura pequeña · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de difracción en apertura pequeña. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2401",
@@ -1684,7 +1684,7 @@
       "name": "Destello solar fuera del eje · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de destello solar fuera del eje. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2501",
@@ -1754,7 +1754,7 @@
       "name": "Reflejo de lente en contraluz · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de reflejo de lente en contraluz. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2601",
@@ -1824,7 +1824,7 @@
       "name": "Fotografía con obturador lento de agua · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de fotografía con obturador lento de agua. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2701",
@@ -1894,7 +1894,7 @@
       "name": "Congelación de gotas con flash breve · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de congelación de gotas con flash breve. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2801",
@@ -1964,7 +1964,7 @@
       "name": "Paneo de sujeto en movimiento · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de paneo de sujeto en movimiento. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti2901",
@@ -2034,7 +2034,7 @@
       "name": "Exposición larga de tráfico nocturno · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de exposición larga de tráfico nocturno. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3001",
@@ -2104,7 +2104,7 @@
       "name": "Doble exposición óptica de reflejos · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de doble exposición óptica de reflejos. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3101",
@@ -2174,7 +2174,7 @@
       "name": "Lente macro 1:1 en objeto pequeño · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de lente macro 1:1 en objeto pequeño. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3201",
@@ -2244,7 +2244,7 @@
       "name": "Lente tilt-shift en miniatura arquitectónica · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de lente tilt-shift en miniatura arquitectónica. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3301",
@@ -2314,7 +2314,7 @@
       "name": "Foco hiperfocal en paisaje · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de foco hiperfocal en paisaje. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3401",
@@ -2384,7 +2384,7 @@
       "name": "Bokeh ovalado de apertura anamórfica · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de bokeh ovalado de apertura anamórfica. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3501",
@@ -2454,7 +2454,7 @@
       "name": "Compresión de perspectiva con teleobjetivo largo · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de compresión de perspectiva con teleobjetivo largo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3601",
@@ -2524,7 +2524,7 @@
       "name": "Viñeteo óptico natural y sutil · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de viñeteo óptico natural y sutil. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3701",
@@ -2594,7 +2594,7 @@
       "name": "Respiración de foco en plano secuencia · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de respiración de foco en plano secuencia. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3801",
@@ -2664,7 +2664,7 @@
       "name": "Filtro difusor suave en retrato · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de filtro difusor suave en retrato. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti3901",
@@ -2734,7 +2734,7 @@
       "name": "Polarización cruzada en producto · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de polarización cruzada en producto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4001",
@@ -2804,7 +2804,7 @@
       "name": "Refracción a través de prisma de vidrio · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de refracción a través de prisma de vidrio. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4101",
@@ -2874,7 +2874,7 @@
       "name": "Fotografía con espejo curvo · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de fotografía con espejo curvo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4201",
@@ -2944,7 +2944,7 @@
       "name": "Cámara detrás de cristal empañado · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de cámara detrás de cristal empañado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4301",
@@ -3014,7 +3014,7 @@
       "name": "Reflejo de escaparate con interior visible · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de reflejo de escaparate con interior visible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4401",
@@ -3084,7 +3084,7 @@
       "name": "Luz dispersada por lente vintage · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de luz dispersada por lente vintage. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4501",
@@ -3154,7 +3154,7 @@
       "name": "Captura panorámica con nodal preciso · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de captura panorámica con nodal preciso. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4601",
@@ -3224,7 +3224,7 @@
       "name": "Apilamiento de foco en joyería · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de apilamiento de foco en joyería. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4701",
@@ -3294,7 +3294,7 @@
       "name": "Perspectiva ortográfica para objeto técnico · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de perspectiva ortográfica para objeto técnico. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4801",
@@ -3364,7 +3364,7 @@
       "name": "Cámara estenopeica con viñeta natural · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de cámara estenopeica con viñeta natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti4901",
@@ -3434,7 +3434,7 @@
       "name": "Efecto de obturador rodante documentado visualmente · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de efecto de obturador rodante documentado visualmente. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7opti5001",
@@ -3504,7 +3504,7 @@
       "name": "Profundidad de campo extensa con gran angular · Entrega",
       "cat": "Óptica y lentes",
       "prompt": "Desarrolla una imagen de profundidad de campo extensa con gran angular. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Óptica y lentes» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     }
   ]
 }

@@ -494,7 +494,7 @@
       "name": "Ilustración de tinta · Taller",
       "cat": "Ilustración y arte digital",
       "prompt": "Encargo: ilustración de tinta. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Distingue técnica simulada y material real. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-papeltranslucido-fusion",
@@ -1089,7 +1089,7 @@
       "name": "Jardín dentro de engranaje · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: jardín dentro de engranaje. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-esferadeoceano-fusion",
@@ -1124,7 +1124,7 @@
       "name": "Esfera de océano · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: esfera de océano. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-torredelibrosflotante-fusion",
@@ -1159,7 +1159,7 @@
       "name": "Torre de libros flotante · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: torre de libros flotante. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-caminodenubes-fusion",
@@ -1194,7 +1194,7 @@
       "name": "Camino de nubes · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: camino de nubes. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-relojdearenainvertido-fusion",
@@ -1229,7 +1229,7 @@
       "name": "Reloj de arena invertido · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: reloj de arena invertido. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-tecladodepiedra-fusion",
@@ -1264,7 +1264,7 @@
       "name": "Teclado de piedra · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: teclado de piedra. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-paraguasdeagua-fusion",
@@ -1299,7 +1299,7 @@
       "name": "Paraguas de agua · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: paraguas de agua. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-escaleradeflores-fusion",
@@ -1334,7 +1334,7 @@
       "name": "Escalera de flores · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: escalera de flores. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-ventanadepapelliquido-fusion",
@@ -1369,7 +1369,7 @@
       "name": "Ventana de papel líquido · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: ventana de papel líquido. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-montanadetejido-fusion",
@@ -1404,7 +1404,7 @@
       "name": "Montaña de tejido · Taller",
       "cat": "3D, CGI y surrealismo",
       "prompt": "Encargo: montaña de tejido. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No declares que los objetos son físicamente realizables. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-maderaycristal-fusion",
@@ -1789,7 +1789,7 @@
       "name": "Letras de sombras · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de sombras. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdereflejos-fusion",
@@ -1824,7 +1824,7 @@
       "name": "Letras de reflejos · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de reflejos. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdehumo-fusion",
@@ -1859,7 +1859,7 @@
       "name": "Letras de humo · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de humo. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdeazulejos-fusion",
@@ -1894,7 +1894,7 @@
       "name": "Letras de azulejos · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de azulejos. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdecintas-fusion",
@@ -1929,7 +1929,7 @@
       "name": "Letras de cintas · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de cintas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdesemillas-fusion",
@@ -1964,7 +1964,7 @@
       "name": "Letras de semillas · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de semillas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdegotas-fusion",
@@ -1999,7 +1999,7 @@
       "name": "Letras de gotas · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de gotas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdeluces-fusion",
@@ -2034,7 +2034,7 @@
       "name": "Letras de luces · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de luces. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdepliegues-fusion",
@@ -2069,7 +2069,7 @@
       "name": "Letras de pliegues · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de pliegues. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-letrasdehilos-fusion",
@@ -2104,7 +2104,7 @@
       "name": "Letras de hilos · Taller",
       "cat": "Tipografía y efectos de texto",
       "prompt": "Encargo: letras de hilos. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. No inventes palabras; conserva texto literal del usuario. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-robotjardinero-fusion",
@@ -2489,7 +2489,7 @@
       "name": "Cartel sin palabras · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel sin palabras. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldesiluetas-fusion",
@@ -2524,7 +2524,7 @@
       "name": "Cartel de siluetas · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de siluetas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldeformasrepetidas-fusion",
@@ -2559,7 +2559,7 @@
       "name": "Cartel de formas repetidas · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de formas repetidas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldeuncolor-fusion",
@@ -2594,7 +2594,7 @@
       "name": "Cartel de un color · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de un color. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldedoblelectura-fusion",
@@ -2629,7 +2629,7 @@
       "name": "Cartel de doble lectura · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de doble lectura. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-cartelderecortes-fusion",
@@ -2664,7 +2664,7 @@
       "name": "Cartel de recortes · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de recortes. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldecuadriculairregular-fusion",
@@ -2699,7 +2699,7 @@
       "name": "Cartel de cuadrícula irregular · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de cuadrícula irregular. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldesombras-fusion",
@@ -2734,7 +2734,7 @@
       "name": "Cartel de sombras · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de sombras. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldetexturas-fusion",
@@ -2769,7 +2769,7 @@
       "name": "Cartel de texturas · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de texturas. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-carteldegeometria-fusion",
@@ -2804,7 +2804,7 @@
       "name": "Cartel de geometría · Taller",
       "cat": "Carteles y diseño impreso",
       "prompt": "Encargo: cartel de geometría. Redacta un ejercicio creativo reproducible, con entradas, restricciones, tres experimentos y criterios para elegir el mejor resultado. Evita texto adicional inventado. Mantén coherencia visual, evita elementos o letras accidentales, conserva atributos de referencia cuando corresponda y distingue explícitamente ficción de documentación.",
-      "promptType": "graphic_design"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-experimental-mosaicodepapel-fusion",

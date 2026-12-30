@@ -438,7 +438,7 @@
       "name": "Informe técnico de no conformidad",
       "cat": "Impresión 3D · Producción y control de calidad",
       "prompt": "Actúa como ingeniero de fabricación aditiva FDM, especialista en control de calidad y preparación de producción.\n\nTAREA: Informe técnico de no conformidad.\n\nPROCEDIMIENTO ESPECÍFICO:\nRedacta un informe de pieza no conforme con descripción, evidencia, requisito incumplido, impacto, causa probable, disposición y acción correctiva.\n\nREGLAS OBLIGATORIAS:\n- Antes de recomendar ajustes, identifica impresora, material, boquilla, laminador, dimensiones, geometría y uso final cuando estén disponibles.\n- Si falta un dato que cambia el resultado, pregunta por él o declara el supuesto. No inventes especificaciones.\n- Distingue valores iniciales de valores verificados mediante medición o calibración.\n- No prometas resistencia, tolerancia, vida útil ni seguridad sin datos y ensayos adecuados.\n- Separa requisitos funcionales de requisitos estéticos.\n- Explica el procedimiento paso a paso y señala qué depende del fabricante, material o versión del laminador.\n- Registra datos medidos, hipótesis y resultados de pruebas por separado.\n\nENTREGA:\n1. Datos conocidos y datos faltantes.\n2. Procedimiento técnico ordenado.\n3. Herramientas, materiales y ajustes necesarios.\n4. Puntos de control y criterios de aceptación.\n5. Riesgos, límites y pruebas recomendadas.\n6. Registro final para repetir el proceso.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "n3dprod_v3_063",

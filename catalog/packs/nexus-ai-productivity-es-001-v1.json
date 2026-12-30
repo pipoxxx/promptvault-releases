@@ -368,21 +368,21 @@
       "name": "Segmentación de clientes · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: segmentación de clientes. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-segmentaciondeclientes-auditoria",
       "name": "Segmentación de clientes · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: segmentación de clientes. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-segmentaciondeclientes-comparacion",
       "name": "Segmentación de clientes · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: segmentación de clientes. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-segmentaciondeclientes-resumen",
@@ -403,21 +403,21 @@
       "name": "Posicionamiento de marca · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: posicionamiento de marca. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-posicionamientodemarca-auditoria",
       "name": "Posicionamiento de marca · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: posicionamiento de marca. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-posicionamientodemarca-comparacion",
       "name": "Posicionamiento de marca · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: posicionamiento de marca. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-posicionamientodemarca-resumen",
@@ -473,21 +473,21 @@
       "name": "Propuesta de valor · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: propuesta de valor. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-propuestadevalor-auditoria",
       "name": "Propuesta de valor · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: propuesta de valor. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-propuestadevalor-comparacion",
       "name": "Propuesta de valor · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: propuesta de valor. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-propuestadevalor-resumen",
@@ -508,21 +508,21 @@
       "name": "Embudo de captación · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: embudo de captación. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-embudodecaptacion-auditoria",
       "name": "Embudo de captación · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: embudo de captación. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-embudodecaptacion-comparacion",
       "name": "Embudo de captación · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: embudo de captación. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-embudodecaptacion-resumen",
@@ -543,21 +543,21 @@
       "name": "Prueba a/b de mensajes · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: prueba A/B de mensajes. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-pruebaabdemensajes-auditoria",
       "name": "Prueba a/b de mensajes · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: prueba A/B de mensajes. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-pruebaabdemensajes-comparacion",
       "name": "Prueba a/b de mensajes · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: prueba A/B de mensajes. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-pruebaabdemensajes-resumen",
@@ -578,21 +578,21 @@
       "name": "Investigación de competencia · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: investigación de competencia. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-investigaciondecompetencia-auditoria",
       "name": "Investigación de competencia · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: investigación de competencia. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-investigaciondecompetencia-comparacion",
       "name": "Investigación de competencia · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: investigación de competencia. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-investigaciondecompetencia-resumen",
@@ -613,21 +613,21 @@
       "name": "Plan de lanzamiento · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: plan de lanzamiento. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-plandelanzamiento-auditoria",
       "name": "Plan de lanzamiento · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: plan de lanzamiento. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-plandelanzamiento-comparacion",
       "name": "Plan de lanzamiento · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: plan de lanzamiento. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-plandelanzamiento-resumen",
@@ -648,21 +648,21 @@
       "name": "Retención de clientes · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: retención de clientes. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-retenciondeclientes-auditoria",
       "name": "Retención de clientes · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: retención de clientes. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-retenciondeclientes-comparacion",
       "name": "Retención de clientes · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: retención de clientes. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-retenciondeclientes-resumen",
@@ -683,21 +683,21 @@
       "name": "Medición de campaña · Plantilla",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: medición de campaña. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-mediciondecampana-auditoria",
       "name": "Medición de campaña · Auditoria",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: medición de campaña. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-mediciondecampana-comparacion",
       "name": "Medición de campaña · Comparacion",
       "cat": "Marketing estratégico",
       "prompt": "Encargo: medición de campaña. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. No inventes cifras de mercado, ventas ni clientes. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-ai-productivity-mediciondecampana-resumen",
@@ -1768,28 +1768,28 @@
       "name": "Respuesta a consulta · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: respuesta a consulta. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-respuestaaconsulta-auditoria",
       "name": "Respuesta a consulta · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: respuesta a consulta. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-respuestaaconsulta-comparacion",
       "name": "Respuesta a consulta · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: respuesta a consulta. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-respuestaaconsulta-resumen",
       "name": "Respuesta a consulta · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: respuesta a consulta. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-seguimientocomercial-plan",
@@ -1803,28 +1803,28 @@
       "name": "Seguimiento comercial · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: seguimiento comercial. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-seguimientocomercial-auditoria",
       "name": "Seguimiento comercial · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: seguimiento comercial. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-seguimientocomercial-comparacion",
       "name": "Seguimiento comercial · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: seguimiento comercial. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-seguimientocomercial-resumen",
       "name": "Seguimiento comercial · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: seguimiento comercial. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiondedemostracion-plan",
@@ -1838,28 +1838,28 @@
       "name": "Guion de demostración · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: guion de demostración. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiondedemostracion-auditoria",
       "name": "Guion de demostración · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: guion de demostración. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiondedemostracion-comparacion",
       "name": "Guion de demostración · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: guion de demostración. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiondedemostracion-resumen",
       "name": "Guion de demostración · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: guion de demostración. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-propuestadeservicio-plan",
@@ -1873,28 +1873,28 @@
       "name": "Propuesta de servicio · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: propuesta de servicio. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-propuestadeservicio-auditoria",
       "name": "Propuesta de servicio · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: propuesta de servicio. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-propuestadeservicio-comparacion",
       "name": "Propuesta de servicio · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: propuesta de servicio. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-propuestadeservicio-resumen",
       "name": "Propuesta de servicio · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: propuesta de servicio. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-briefdecliente-plan",
@@ -1908,28 +1908,28 @@
       "name": "Brief de cliente · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: brief de cliente. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-briefdecliente-auditoria",
       "name": "Brief de cliente · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: brief de cliente. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-briefdecliente-comparacion",
       "name": "Brief de cliente · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: brief de cliente. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-briefdecliente-resumen",
       "name": "Brief de cliente · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: brief de cliente. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-preguntasdedescubrimiento-plan",
@@ -1943,28 +1943,28 @@
       "name": "Preguntas de descubrimiento · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: preguntas de descubrimiento. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-preguntasdedescubrimiento-auditoria",
       "name": "Preguntas de descubrimiento · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: preguntas de descubrimiento. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-preguntasdedescubrimiento-comparacion",
       "name": "Preguntas de descubrimiento · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: preguntas de descubrimiento. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-preguntasdedescubrimiento-resumen",
       "name": "Preguntas de descubrimiento · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: preguntas de descubrimiento. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-acuerdodealcance-plan",
@@ -1978,28 +1978,28 @@
       "name": "Acuerdo de alcance · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: acuerdo de alcance. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-acuerdodealcance-auditoria",
       "name": "Acuerdo de alcance · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: acuerdo de alcance. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-acuerdodealcance-comparacion",
       "name": "Acuerdo de alcance · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: acuerdo de alcance. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-acuerdodealcance-resumen",
       "name": "Acuerdo de alcance · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: acuerdo de alcance. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-informedeavances-plan",
@@ -2013,28 +2013,28 @@
       "name": "Informe de avances · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: informe de avances. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-informedeavances-auditoria",
       "name": "Informe de avances · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: informe de avances. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-informedeavances-comparacion",
       "name": "Informe de avances · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: informe de avances. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-informedeavances-resumen",
       "name": "Informe de avances · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: informe de avances. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-matrizdeobjeciones-plan",
@@ -2048,28 +2048,28 @@
       "name": "Matriz de objeciones · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: matriz de objeciones. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-matrizdeobjeciones-auditoria",
       "name": "Matriz de objeciones · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: matriz de objeciones. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-matrizdeobjeciones-comparacion",
       "name": "Matriz de objeciones · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: matriz de objeciones. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-matrizdeobjeciones-resumen",
       "name": "Matriz de objeciones · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: matriz de objeciones. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-reuniondecierre-plan",
@@ -2083,28 +2083,28 @@
       "name": "Reunión de cierre · Plantilla",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: reunión de cierre. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-reuniondecierre-auditoria",
       "name": "Reunión de cierre · Auditoria",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: reunión de cierre. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-reuniondecierre-comparacion",
       "name": "Reunión de cierre · Comparacion",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: reunión de cierre. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-reuniondecierre-resumen",
       "name": "Reunión de cierre · Resumen",
       "cat": "Redes sociales y negocios",
       "prompt": "Encargo: reunión de cierre. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Protege información confidencial y evita datos ficticios presentados como hechos. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-planderepaso-plan",
@@ -2118,28 +2118,28 @@
       "name": "Plan de repaso · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: plan de repaso. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-planderepaso-auditoria",
       "name": "Plan de repaso · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: plan de repaso. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-planderepaso-comparacion",
       "name": "Plan de repaso · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: plan de repaso. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-planderepaso-resumen",
       "name": "Plan de repaso · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: plan de repaso. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-tarjetasdeestudio-plan",
@@ -2153,28 +2153,28 @@
       "name": "Tarjetas de estudio · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: tarjetas de estudio. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-tarjetasdeestudio-auditoria",
       "name": "Tarjetas de estudio · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: tarjetas de estudio. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-tarjetasdeestudio-comparacion",
       "name": "Tarjetas de estudio · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: tarjetas de estudio. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-tarjetasdeestudio-resumen",
       "name": "Tarjetas de estudio · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: tarjetas de estudio. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-pruebadecomprension-plan",
@@ -2188,28 +2188,28 @@
       "name": "Prueba de comprensión · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: prueba de comprensión. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-pruebadecomprension-auditoria",
       "name": "Prueba de comprensión · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: prueba de comprensión. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-pruebadecomprension-comparacion",
       "name": "Prueba de comprensión · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: prueba de comprensión. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-pruebadecomprension-resumen",
       "name": "Prueba de comprensión · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: prueba de comprensión. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-rubricadeevaluacion-plan",
@@ -2223,28 +2223,28 @@
       "name": "Rúbrica de evaluación · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: rúbrica de evaluación. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-rubricadeevaluacion-auditoria",
       "name": "Rúbrica de evaluación · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: rúbrica de evaluación. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-rubricadeevaluacion-comparacion",
       "name": "Rúbrica de evaluación · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: rúbrica de evaluación. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-rubricadeevaluacion-resumen",
       "name": "Rúbrica de evaluación · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: rúbrica de evaluación. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiadelectura-plan",
@@ -2258,28 +2258,28 @@
       "name": "Guía de lectura · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: guía de lectura. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiadelectura-auditoria",
       "name": "Guía de lectura · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: guía de lectura. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiadelectura-comparacion",
       "name": "Guía de lectura · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: guía de lectura. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-guiadelectura-resumen",
       "name": "Guía de lectura · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: guía de lectura. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-explicaciondeconcepto-plan",
@@ -2293,28 +2293,28 @@
       "name": "Explicación de concepto · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: explicación de concepto. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-explicaciondeconcepto-auditoria",
       "name": "Explicación de concepto · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: explicación de concepto. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-explicaciondeconcepto-comparacion",
       "name": "Explicación de concepto · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: explicación de concepto. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-explicaciondeconcepto-resumen",
       "name": "Explicación de concepto · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: explicación de concepto. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-esquemadeclase-plan",
@@ -2328,28 +2328,28 @@
       "name": "Esquema de clase · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: esquema de clase. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-esquemadeclase-auditoria",
       "name": "Esquema de clase · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: esquema de clase. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-esquemadeclase-comparacion",
       "name": "Esquema de clase · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: esquema de clase. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-esquemadeclase-resumen",
       "name": "Esquema de clase · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: esquema de clase. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-proyectoeducativo-plan",
@@ -2363,28 +2363,28 @@
       "name": "Proyecto educativo · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: proyecto educativo. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-proyectoeducativo-auditoria",
       "name": "Proyecto educativo · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: proyecto educativo. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-proyectoeducativo-comparacion",
       "name": "Proyecto educativo · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: proyecto educativo. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-proyectoeducativo-resumen",
       "name": "Proyecto educativo · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: proyecto educativo. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-diariodeaprendizaje-plan",
@@ -2398,28 +2398,28 @@
       "name": "Diario de aprendizaje · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: diario de aprendizaje. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-diariodeaprendizaje-auditoria",
       "name": "Diario de aprendizaje · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: diario de aprendizaje. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-diariodeaprendizaje-comparacion",
       "name": "Diario de aprendizaje · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: diario de aprendizaje. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-diariodeaprendizaje-resumen",
       "name": "Diario de aprendizaje · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: diario de aprendizaje. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-retroalimentaciondeactividad-plan",
@@ -2433,28 +2433,28 @@
       "name": "Retroalimentación de actividad · Plantilla",
       "cat": "Educación visual",
       "prompt": "Encargo: retroalimentación de actividad. Entrega una plantilla reutilizable con campos editables, ejemplo ficticio claramente marcado y validaciones de datos. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-retroalimentaciondeactividad-auditoria",
       "name": "Retroalimentación de actividad · Auditoria",
       "cat": "Educación visual",
       "prompt": "Encargo: retroalimentación de actividad. Revisa el material aportado; identifica errores, riesgos y datos faltantes, ordenados por impacto y acción correctiva. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-retroalimentaciondeactividad-comparacion",
       "name": "Retroalimentación de actividad · Comparacion",
       "cat": "Educación visual",
       "prompt": "Encargo: retroalimentación de actividad. Compara al menos dos alternativas mediante criterios explícitos, supuestos, ventajas, costes o esfuerzos y decisión condicionada. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-retroalimentaciondeactividad-resumen",
       "name": "Retroalimentación de actividad · Resumen",
       "cat": "Educación visual",
       "prompt": "Encargo: retroalimentación de actividad. Produce un resumen ejecutivo con conclusiones sustentadas, próximos pasos y preguntas abiertas, separando hechos de hipótesis. Adapta nivel al estudiante y distingue conocimiento de inferencias. Trabaja con los datos disponibles; no inventes fuentes, métricas o resultados. Señala supuestos, información faltante y cuándo hace falta validación humana.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "nxu-ai-productivity-presupuestodetiempo-plan",

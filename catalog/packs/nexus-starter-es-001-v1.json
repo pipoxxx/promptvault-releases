@@ -32,42 +32,42 @@
       "name": "Premortem de proyecto",
       "cat": "Productividad personal",
       "prompt": "Supón que el proyecto descrito fracasó. Identifica causas plausibles, señales tempranas, medidas preventivas y responsables sugeridos. Distingue hipótesis de hechos y prioriza por impacto y probabilidad.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "constraintplanner",
       "name": "Plan con restricciones",
       "cat": "Productividad personal",
       "prompt": "Diseña un plan para el objetivo indicado respetando presupuesto, plazo y recursos disponibles. Compara dos alternativas, identifica cuellos de botella y ofrece un primer paso ejecutable.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "knowledgehandoff",
       "name": "Traspaso de conocimiento",
       "cat": "Productividad personal",
       "prompt": "Convierte mis notas en una guía de traspaso con contexto, procedimientos, accesos que deben solicitarse, errores frecuentes y lista de comprobación. No incluyas contraseñas ni inventes accesos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "quarterretro",
       "name": "Retrospectiva trimestral",
       "cat": "Productividad personal",
       "prompt": "Analiza los objetivos y resultados proporcionados. Separa logros, desviaciones, causas comprobadas y supuestas; propone tres experimentos medibles para el próximo trimestre.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "readingactionnotes",
       "name": "Lectura a acciones",
       "cat": "Productividad personal",
       "prompt": "Resume las ideas del texto que adjunto y convierte cada idea relevante en una acción o pregunta de reflexión. Diferencia citas de interpretación y no atribuyas al autor ideas ausentes.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "choicetradeoffgrid",
       "name": "Matriz de alternativas",
       "cat": "Productividad personal",
       "prompt": "Compara las opciones que entregue usando criterios y ponderaciones explícitos. Explica cómo cambia la elección al variar los pesos e identifica datos faltantes antes de recomendar.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "personalprocessaudit",
@@ -81,35 +81,35 @@
       "name": "Hipótesis de audiencia",
       "cat": "Marketing estratégico",
       "prompt": "Construye segmentos hipotéticos a partir de mi oferta y datos disponibles. Para cada uno define problema, lenguaje, objeciones y una prueba para validarlo; no inventes investigación de mercado.",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "messagehouse",
       "name": "Casa de mensajes",
       "cat": "Marketing estratégico",
       "prompt": "Define una promesa central, tres pilares de comunicación y evidencias necesarias. Adapta el tono a la audiencia indicada y separa afirmaciones verificadas de aspiracionales.",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "launchchannelmap",
       "name": "Plan de canales de lanzamiento",
       "cat": "Marketing estratégico",
       "prompt": "Crea un plan de lanzamiento por fases con objetivo, pieza, canal, responsable sugerido y métrica. Ajusta a los recursos y no atribuyas alcance o conversiones sin datos.",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "landingfrictionaudit",
       "name": "Auditoría de landing",
       "cat": "Marketing estratégico",
       "prompt": "Evalúa el texto de la página aportada: claridad, objeciones, evidencias, llamadas a la acción y coherencia. Prioriza correcciones y muestra una versión revisada sin inventar testimonios.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "creativebriefab",
       "name": "Brief para prueba A/B",
       "cat": "Marketing estratégico",
       "prompt": "Diseña dos variantes de una pieza publicitaria que cambien una sola variable relevante. Define hipótesis, métrica, criterio de éxito y posibles factores de confusión.",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "customerobjectionmap",
@@ -123,21 +123,21 @@
       "name": "Manual de tono de marca",
       "cat": "Marketing estratégico",
       "prompt": "A partir de muestras de marca define rasgos del tono, palabras preferidas y prohibidas, ejemplos antes y después, y reglas para situaciones sensibles.",
-      "promptType": "review_needed"
+      "promptType": "pending_review"
     },
     {
       "id": "contentrepurposeladder",
       "name": "Reciclaje multiformato",
       "cat": "Marketing estratégico",
       "prompt": "Transforma el contenido original en una publicación breve, guion de video, correo y carrusel. Mantén los hechos y adapta estructura a cada formato sin prometer resultados.",
-      "promptType": "multimodal"
+      "promptType": "text"
     },
     {
       "id": "campaignpostmortem",
       "name": "Análisis de campaña",
       "cat": "Marketing estratégico",
       "prompt": "Evalúa los resultados que entregue frente al objetivo. Distingue métricas de alcance y conversión, explica límites de atribución y propone próximos experimentos.",
-      "promptType": "text"
+      "promptType": "pending_review"
     },
     {
       "id": "productfaqwriter",
@@ -235,7 +235,7 @@
       "name": "Diseño de cohortes",
       "cat": "Análisis de datos",
       "prompt": "Plantea un análisis de cohortes con evento inicial, periodo, unidad de observación, métrica y tratamiento de censura. Si faltan datos no calcules resultados ficticios.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "chartcritique",
@@ -256,21 +256,21 @@
       "name": "Revisión de sesgo muestral",
       "cat": "Análisis de datos",
       "prompt": "Evalúa selección, cobertura, no respuesta, tamaño de muestra y variables de confusión según el estudio descrito. Distingue limitaciones demostradas de posibles riesgos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "forecastassumptionregister",
       "name": "Registro de supuestos de pronóstico",
       "cat": "Análisis de datos",
       "prompt": "Organiza supuestos, fuentes, rango plausible y sensibilidad de un pronóstico. Diseña escenarios y señala qué datos permitirían validarlos; no presentes proyecciones como hechos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "surveycodingframework",
       "name": "Codificación de respuestas abiertas",
       "cat": "Análisis de datos",
       "prompt": "Propón un libro de códigos a partir de las respuestas entregadas, con definición, criterios de inclusión, ejemplos y opción de múltiples etiquetas. Señala ambigüedades y protege datos personales.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "dashboardmetricstory",
@@ -291,21 +291,21 @@
       "name": "Revisión documental de embarque",
       "cat": "Comercio exterior y logística",
       "prompt": "Cruza los documentos aportados por identificación, cantidades, pesos, fechas y partes. Reporta discrepancias en una tabla y marca faltantes; no certifiques cumplimiento legal.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "landedcostmodel",
       "name": "Modelo de costo de importación",
       "cat": "Comercio exterior y logística",
       "prompt": "Organiza precio, transporte, seguro, aranceles, impuestos y gastos locales con moneda y supuestos explícitos. Distingue valores confirmados de estimaciones y no inventes tasas vigentes.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "shipmentexceptionplan",
       "name": "Plan de incidencias logísticas",
       "cat": "Comercio exterior y logística",
       "prompt": "A partir de la incidencia descrita identifica hitos afectados, información que solicitar, opciones de mitigación y responsables sugeridos. No asegures nuevos plazos sin confirmación.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "supplierquotecompare",
@@ -319,7 +319,7 @@
       "name": "Conciliar packing list",
       "cat": "Comercio exterior y logística",
       "prompt": "Compara packing list y factura entregados por SKU, bultos, cantidad y peso. Reporta discrepancias y posibles causas como hipótesis; no corrijas documentos originales.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "customsquestionbrief",
@@ -333,14 +333,14 @@
       "name": "Contingencias de transporte",
       "cat": "Comercio exterior y logística",
       "prompt": "Compara rutas y modos descritos por plazo, costo, transbordos, restricciones y riesgos. Indica evidencia faltante y alternativas de contingencia sin inventar disponibilidad.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "warehousehandoff",
       "name": "Entrega a bodega",
       "cat": "Comercio exterior y logística",
       "prompt": "Genera una lista de recepción con identificación, estado, conteo, temperatura si aplica y registro de incidencias. Asigna responsables sugeridos y conserva trazabilidad.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "tradeemaildraft",
@@ -354,7 +354,7 @@
       "name": "Indicadores logísticos",
       "cat": "Comercio exterior y logística",
       "prompt": "Diseña un diccionario de indicadores de entregas, daños, costos y tiempos, con fórmula, unidad, periodo y exclusiones. No inventes resultados; explica cómo obtener los datos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "rackfocusreveal",
@@ -403,7 +403,7 @@
       "name": "Plan de bloqueo de escena",
       "cat": "Video y animación",
       "prompt": "Diseña un storyboard de posiciones y movimientos de actores para una escena descrita. Marca eje de cámara, entrada, salida y continuidad espacial; no generes diálogos nuevos salvo solicitud.",
-      "promptType": "video"
+      "promptType": "multimodal"
     },
     {
       "id": "shadowtimelapse",
@@ -697,7 +697,7 @@
       "name": "Comparación de fuentes educativas",
       "cat": "Educación visual",
       "prompt": "Contrasta los textos proporcionados por afirmaciones, evidencia, enfoque y lagunas. Señala desacuerdos sin resolverlos por intuición y propone preguntas para discutir.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "assessmentrubricdraft",

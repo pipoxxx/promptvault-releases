@@ -11,14 +11,14 @@
       "name": "Plan · semana laboral",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para semana laboral. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitysemanalaboralrevision",
       "name": "Revisión · semana laboral",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para semana laboral. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitysemanalaboralchecklist",
@@ -32,28 +32,28 @@
       "name": "Simplificación · semana laboral",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para semana laboral. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitysemanalaboralescenarios",
       "name": "Escenarios · semana laboral",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para semana laboral. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityproyectopersonalplan",
       "name": "Plan · proyecto personal",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para proyecto personal. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityproyectopersonalrevision",
       "name": "Revisión · proyecto personal",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para proyecto personal. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityproyectopersonalchecklist",
@@ -67,28 +67,28 @@
       "name": "Simplificación · proyecto personal",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para proyecto personal. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityproyectopersonalescenarios",
       "name": "Escenarios · proyecto personal",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para proyecto personal. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitymudanzaplan",
       "name": "Plan · mudanza",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para mudanza. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitymudanzarevision",
       "name": "Revisión · mudanza",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para mudanza. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitymudanzachecklist",
@@ -102,28 +102,28 @@
       "name": "Simplificación · mudanza",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para mudanza. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitymudanzaescenarios",
       "name": "Escenarios · mudanza",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para mudanza. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityestudiodeidiomaplan",
       "name": "Plan · estudio de idioma",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para estudio de idioma. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityestudiodeidiomarevision",
       "name": "Revisión · estudio de idioma",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para estudio de idioma. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityestudiodeidiomachecklist",
@@ -137,28 +137,28 @@
       "name": "Simplificación · estudio de idioma",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para estudio de idioma. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityestudiodeidiomaescenarios",
       "name": "Escenarios · estudio de idioma",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para estudio de idioma. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitycursoenlineaplan",
       "name": "Plan · curso en línea",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para curso en línea. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitycursoenlinearevision",
       "name": "Revisión · curso en línea",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para curso en línea. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitycursoenlineachecklist",
@@ -172,28 +172,28 @@
       "name": "Simplificación · curso en línea",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para curso en línea. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitycursoenlineaescenarios",
       "name": "Escenarios · curso en línea",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para curso en línea. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityagendafamiliarplan",
       "name": "Plan · agenda familiar",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para agenda familiar. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityagendafamiliarrevision",
       "name": "Revisión · agenda familiar",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para agenda familiar. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityagendafamiliarchecklist",
@@ -207,28 +207,28 @@
       "name": "Simplificación · agenda familiar",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para agenda familiar. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityagendafamiliarescenarios",
       "name": "Escenarios · agenda familiar",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para agenda familiar. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitytramitespendientesplan",
       "name": "Plan · trámites pendientes",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para trámites pendientes. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitytramitespendientesrevision",
       "name": "Revisión · trámites pendientes",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para trámites pendientes. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitytramitespendienteschecklist",
@@ -242,28 +242,28 @@
       "name": "Simplificación · trámites pendientes",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para trámites pendientes. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivitytramitespendientesescenarios",
       "name": "Escenarios · trámites pendientes",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para trámites pendientes. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityrutinadomesticaplan",
       "name": "Plan · rutina doméstica",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para rutina doméstica. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityrutinadomesticarevision",
       "name": "Revisión · rutina doméstica",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para rutina doméstica. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityrutinadomesticachecklist",
@@ -277,28 +277,28 @@
       "name": "Simplificación · rutina doméstica",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para rutina doméstica. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityrutinadomesticaescenarios",
       "name": "Escenarios · rutina doméstica",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para rutina doméstica. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityviajeplanificadoplan",
       "name": "Plan · viaje planificado",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para viaje planificado. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityviajeplanificadorevision",
       "name": "Revisión · viaje planificado",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para viaje planificado. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityviajeplanificadochecklist",
@@ -312,28 +312,28 @@
       "name": "Simplificación · viaje planificado",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para viaje planificado. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityviajeplanificadoescenarios",
       "name": "Escenarios · viaje planificado",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para viaje planificado. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityorganizaciondigitalplan",
       "name": "Plan · organización digital",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para organización digital. Construye un plan realista con prioridades, duración estimada, dependencias y primer paso. Si faltan fechas, deja campos editables. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityorganizaciondigitalrevision",
       "name": "Revisión · organización digital",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para organización digital. Evalúa avances y obstáculos a partir de los datos que te entregue; separa hechos de supuestos y propone ajustes. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityorganizaciondigitalchecklist",
@@ -347,21 +347,21 @@
       "name": "Simplificación · organización digital",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para organización digital. Identifica tareas redundantes, delegables y agrupables; entrega una versión mínima viable. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessproductivityorganizaciondigitalescenarios",
       "name": "Escenarios · organización digital",
       "cat": "Productividad personal",
       "prompt": "Actúa como asistente para organización digital. Compara tres formas de organizar el trabajo según tiempo, energía y recursos; destaca riesgos y condiciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingcafeteriasegmentacion",
       "name": "Segmentación · cafetería",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para cafetería. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingcafeteriacampana",
@@ -375,7 +375,7 @@
       "name": "Oferta · cafetería",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para cafetería. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingcafeteriaauditoria",
@@ -389,14 +389,14 @@
       "name": "Experimentos · cafetería",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para cafetería. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaderopasegmentacion",
       "name": "Segmentación · tienda de ropa",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda de ropa. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaderopacampana",
@@ -410,7 +410,7 @@
       "name": "Oferta · tienda de ropa",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda de ropa. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaderopaauditoria",
@@ -424,14 +424,14 @@
       "name": "Experimentos · tienda de ropa",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda de ropa. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingemprendimientoartesanalsegmentacion",
       "name": "Segmentación · emprendimiento artesanal",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para emprendimiento artesanal. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingemprendimientoartesanalcampana",
@@ -445,7 +445,7 @@
       "name": "Oferta · emprendimiento artesanal",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para emprendimiento artesanal. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingemprendimientoartesanalauditoria",
@@ -459,14 +459,14 @@
       "name": "Experimentos · emprendimiento artesanal",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para emprendimiento artesanal. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingmarcademascotassegmentacion",
       "name": "Segmentación · marca de mascotas",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para marca de mascotas. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingmarcademascotascampana",
@@ -480,7 +480,7 @@
       "name": "Oferta · marca de mascotas",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para marca de mascotas. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingmarcademascotasauditoria",
@@ -494,49 +494,49 @@
       "name": "Experimentos · marca de mascotas",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para marca de mascotas. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingnegociodeimpresion3dsegmentacion",
       "name": "Segmentación · negocio de impresión 3D",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para negocio de impresión 3D. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingnegociodeimpresion3dcampana",
       "name": "Campaña · negocio de impresión 3D",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para negocio de impresión 3D. Propón una campaña de cuatro semanas con objetivo, canal, entregables y métricas; no inventes resultados. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingnegociodeimpresion3doferta",
       "name": "Oferta · negocio de impresión 3D",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para negocio de impresión 3D. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingnegociodeimpresion3dauditoria",
       "name": "Auditoría · negocio de impresión 3D",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para negocio de impresión 3D. Analiza el material comercial aportado, identifica brechas de claridad y prioriza cinco mejoras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingnegociodeimpresion3dexperimentos",
       "name": "Experimentos · negocio de impresión 3D",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para negocio de impresión 3D. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "3d"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingserviciodedisenosegmentacion",
       "name": "Segmentación · servicio de diseño",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para servicio de diseño. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingserviciodedisenocampana",
@@ -550,7 +550,7 @@
       "name": "Oferta · servicio de diseño",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para servicio de diseño. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingserviciodedisenoauditoria",
@@ -564,14 +564,14 @@
       "name": "Experimentos · servicio de diseño",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para servicio de diseño. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaonlinesegmentacion",
       "name": "Segmentación · tienda online",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda online. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaonlinecampana",
@@ -585,7 +585,7 @@
       "name": "Oferta · tienda online",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda online. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingtiendaonlineauditoria",
@@ -599,14 +599,14 @@
       "name": "Experimentos · tienda online",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para tienda online. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingrestaurantesegmentacion",
       "name": "Segmentación · restaurante",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para restaurante. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingrestaurantecampana",
@@ -620,7 +620,7 @@
       "name": "Oferta · restaurante",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para restaurante. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingrestauranteauditoria",
@@ -634,14 +634,14 @@
       "name": "Experimentos · restaurante",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para restaurante. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingacademiasegmentacion",
       "name": "Segmentación · academia",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para academia. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingacademiacampana",
@@ -655,7 +655,7 @@
       "name": "Oferta · academia",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para academia. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingacademiaauditoria",
@@ -669,14 +669,14 @@
       "name": "Experimentos · academia",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para academia. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingaplicacionmovilsegmentacion",
       "name": "Segmentación · aplicación móvil",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para aplicación móvil. Define perfiles de público como hipótesis, necesidades y mensajes diferenciados; incluye cómo validarlos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingaplicacionmovilcampana",
@@ -690,7 +690,7 @@
       "name": "Oferta · aplicación móvil",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para aplicación móvil. Diseña tres propuestas de valor comparables con beneficios, objeciones y límites; evita promesas sin respaldo. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessmarketingaplicacionmovilauditoria",
@@ -704,7 +704,7 @@
       "name": "Experimentos · aplicación móvil",
       "cat": "Marketing estratégico",
       "prompt": "Actúa como asistente para aplicación móvil. Propón tres pruebas A/B con hipótesis, variable única, métrica y criterio de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductopersonalizadodiagnostico",
@@ -725,21 +725,21 @@
       "name": "Seguimiento · producto personalizado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto personalizado. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductopersonalizadoobjeciones",
       "name": "Objeciones · producto personalizado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto personalizado. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductopersonalizadoposventa",
       "name": "Posventa · producto personalizado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto personalizado. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciocreativodiagnostico",
@@ -760,21 +760,21 @@
       "name": "Seguimiento · servicio creativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio creativo. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciocreativoobjeciones",
       "name": "Objeciones · servicio creativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio creativo. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciocreativoposventa",
       "name": "Posventa · servicio creativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio creativo. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalessoftwaredegestiondiagnostico",
@@ -795,21 +795,21 @@
       "name": "Seguimiento · software de gestión",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para software de gestión. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalessoftwaredegestionobjeciones",
       "name": "Objeciones · software de gestión",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para software de gestión. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalessoftwaredegestionposventa",
       "name": "Posventa · software de gestión",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para software de gestión. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalescursodigitaldiagnostico",
@@ -830,21 +830,21 @@
       "name": "Seguimiento · curso digital",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para curso digital. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalescursodigitalobjeciones",
       "name": "Objeciones · curso digital",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para curso digital. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalescursodigitalposventa",
       "name": "Posventa · curso digital",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para curso digital. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesarticulodedecoraciondiagnostico",
@@ -865,21 +865,21 @@
       "name": "Seguimiento · artículo de decoración",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para artículo de decoración. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesarticulodedecoracionobjeciones",
       "name": "Objeciones · artículo de decoración",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para artículo de decoración. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesarticulodedecoracionposventa",
       "name": "Posventa · artículo de decoración",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para artículo de decoración. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesaccesoriodemascotasdiagnostico",
@@ -900,21 +900,21 @@
       "name": "Seguimiento · accesorio de mascotas",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para accesorio de mascotas. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesaccesoriodemascotasobjeciones",
       "name": "Objeciones · accesorio de mascotas",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para accesorio de mascotas. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesaccesoriodemascotasposventa",
       "name": "Posventa · accesorio de mascotas",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para accesorio de mascotas. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciodefotografiadiagnostico",
@@ -935,21 +935,21 @@
       "name": "Seguimiento · servicio de fotografía",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio de fotografía. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciodefotografiaobjeciones",
       "name": "Objeciones · servicio de fotografía",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio de fotografía. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesserviciodefotografiaposventa",
       "name": "Posventa · servicio de fotografía",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para servicio de fotografía. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoimportadodiagnostico",
@@ -970,21 +970,21 @@
       "name": "Seguimiento · producto importado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto importado. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoimportadoobjeciones",
       "name": "Objeciones · producto importado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto importado. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoimportadoposventa",
       "name": "Posventa · producto importado",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto importado. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesregalocorporativodiagnostico",
@@ -1005,21 +1005,21 @@
       "name": "Seguimiento · regalo corporativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para regalo corporativo. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesregalocorporativoobjeciones",
       "name": "Objeciones · regalo corporativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para regalo corporativo. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesregalocorporativoposventa",
       "name": "Posventa · regalo corporativo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para regalo corporativo. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoalimentariodiagnostico",
@@ -1040,42 +1040,42 @@
       "name": "Seguimiento · producto alimentario",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto alimentario. Escribe tres mensajes breves de seguimiento respetuoso, ajustados a etapas distintas de decisión. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoalimentarioobjeciones",
       "name": "Objeciones · producto alimentario",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto alimentario. Organiza objeciones probables y respuestas transparentes basadas solo en características confirmadas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesssalesproductoalimentarioposventa",
       "name": "Posventa · producto alimentario",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para producto alimentario. Diseña un protocolo de entrega, verificación y resolución de incidencias con plazos a completar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataventasmensualescalidad",
       "name": "Calidad · ventas mensuales",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para ventas mensuales. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataventasmensualesindicadores",
       "name": "Indicadores · ventas mensuales",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para ventas mensuales. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataventasmensualesexploracion",
       "name": "Exploración · ventas mensuales",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para ventas mensuales. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataventasmensualesinforme",
@@ -1089,28 +1089,28 @@
       "name": "Automatización · ventas mensuales",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para ventas mensuales. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatainventariocalidad",
       "name": "Calidad · inventario",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para inventario. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatainventarioindicadores",
       "name": "Indicadores · inventario",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para inventario. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatainventarioexploracion",
       "name": "Exploración · inventario",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para inventario. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatainventarioinforme",
@@ -1124,28 +1124,28 @@
       "name": "Automatización · inventario",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para inventario. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatagastosoperativoscalidad",
       "name": "Calidad · gastos operativos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para gastos operativos. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatagastosoperativosindicadores",
       "name": "Indicadores · gastos operativos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para gastos operativos. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatagastosoperativosexploracion",
       "name": "Exploración · gastos operativos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para gastos operativos. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatagastosoperativosinforme",
@@ -1159,28 +1159,28 @@
       "name": "Automatización · gastos operativos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para gastos operativos. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatraficowebcalidad",
       "name": "Calidad · tráfico web",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tráfico web. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatraficowebindicadores",
       "name": "Indicadores · tráfico web",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tráfico web. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatraficowebexploracion",
       "name": "Exploración · tráfico web",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tráfico web. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatraficowebinforme",
@@ -1194,28 +1194,28 @@
       "name": "Automatización · tráfico web",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tráfico web. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataencuestascalidad",
       "name": "Calidad · encuestas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para encuestas. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataencuestasindicadores",
       "name": "Indicadores · encuestas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para encuestas. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataencuestasexploracion",
       "name": "Exploración · encuestas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para encuestas. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataencuestasinforme",
@@ -1229,28 +1229,28 @@
       "name": "Automatización · encuestas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para encuestas. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatiemposdeentregacalidad",
       "name": "Calidad · tiempos de entrega",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tiempos de entrega. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatiemposdeentregaindicadores",
       "name": "Indicadores · tiempos de entrega",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tiempos de entrega. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatiemposdeentregaexploracion",
       "name": "Exploración · tiempos de entrega",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tiempos de entrega. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatatiemposdeentregainforme",
@@ -1264,28 +1264,28 @@
       "name": "Automatización · tiempos de entrega",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tiempos de entrega. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatadevolucionescalidad",
       "name": "Calidad · devoluciones",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para devoluciones. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatadevolucionesindicadores",
       "name": "Indicadores · devoluciones",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para devoluciones. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatadevolucionesexploracion",
       "name": "Exploración · devoluciones",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para devoluciones. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatadevolucionesinforme",
@@ -1299,28 +1299,28 @@
       "name": "Automatización · devoluciones",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para devoluciones. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataasistenciacalidad",
       "name": "Calidad · asistencia",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para asistencia. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataasistenciaindicadores",
       "name": "Indicadores · asistencia",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para asistencia. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataasistenciaexploracion",
       "name": "Exploración · asistencia",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para asistencia. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdataasistenciainforme",
@@ -1334,28 +1334,28 @@
       "name": "Automatización · asistencia",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para asistencia. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatarendimientodeanuncioscalidad",
       "name": "Calidad · rendimiento de anuncios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para rendimiento de anuncios. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatarendimientodeanunciosindicadores",
       "name": "Indicadores · rendimiento de anuncios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para rendimiento de anuncios. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatarendimientodeanunciosexploracion",
       "name": "Exploración · rendimiento de anuncios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para rendimiento de anuncios. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatarendimientodeanunciosinforme",
@@ -1369,28 +1369,28 @@
       "name": "Automatización · rendimiento de anuncios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para rendimiento de anuncios. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatacostosdeproduccioncalidad",
       "name": "Calidad · costos de producción",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para costos de producción. Revisa la tabla aportada: tipos, faltantes, duplicados y valores atípicos; reporta criterios y no elimines datos sin aviso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatacostosdeproduccionindicadores",
       "name": "Indicadores · costos de producción",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para costos de producción. Define cinco indicadores con fórmula, unidad, denominador y limitaciones; no inventes cifras. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatacostosdeproduccionexploracion",
       "name": "Exploración · costos de producción",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para costos de producción. Propón un análisis descriptivo, cortes útiles y visualizaciones apropiadas; separa correlación de causalidad. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessdatacostosdeproduccioninforme",
@@ -1404,7 +1404,7 @@
       "name": "Automatización · costos de producción",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para costos de producción. Diseña pasos reproducibles de limpieza y cálculo, con entradas, salidas y pruebas de consistencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesscodingaplicacionandroidarquitectura",
@@ -1761,7 +1761,7 @@
       "name": "Flujo · cotización de flete",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para cotización de flete. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticscotizaciondefletecosteo",
@@ -1775,7 +1775,7 @@
       "name": "Riesgos · cotización de flete",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para cotización de flete. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticscotizaciondefletecomparacion",
@@ -1796,7 +1796,7 @@
       "name": "Flujo · orden de compra internacional",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para orden de compra internacional. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsordendecomprainternacionalcosteo",
@@ -1810,7 +1810,7 @@
       "name": "Riesgos · orden de compra internacional",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para orden de compra internacional. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsordendecomprainternacionalcomparacion",
@@ -1831,7 +1831,7 @@
       "name": "Flujo · recepción de mercancías",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para recepción de mercancías. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsrecepciondemercanciascosteo",
@@ -1845,7 +1845,7 @@
       "name": "Riesgos · recepción de mercancías",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para recepción de mercancías. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsrecepciondemercanciascomparacion",
@@ -1866,7 +1866,7 @@
       "name": "Flujo · embarque marítimo",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para embarque marítimo. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsembarquemaritimocosteo",
@@ -1880,7 +1880,7 @@
       "name": "Riesgos · embarque marítimo",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para embarque marítimo. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsembarquemaritimocomparacion",
@@ -1901,7 +1901,7 @@
       "name": "Flujo · embarque aéreo",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para embarque aéreo. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsembarqueaereocosteo",
@@ -1915,7 +1915,7 @@
       "name": "Riesgos · embarque aéreo",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para embarque aéreo. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsembarqueaereocomparacion",
@@ -1936,7 +1936,7 @@
       "name": "Flujo · inventario de bodega",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para inventario de bodega. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsinventariodebodegacosteo",
@@ -1950,7 +1950,7 @@
       "name": "Riesgos · inventario de bodega",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para inventario de bodega. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsinventariodebodegacomparacion",
@@ -1971,7 +1971,7 @@
       "name": "Flujo · entrega última milla",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para entrega última milla. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsentregaultimamillacosteo",
@@ -1985,7 +1985,7 @@
       "name": "Riesgos · entrega última milla",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para entrega última milla. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsentregaultimamillacomparacion",
@@ -2006,7 +2006,7 @@
       "name": "Flujo · devolución internacional",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para devolución internacional. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsdevolucioninternacionalcosteo",
@@ -2020,7 +2020,7 @@
       "name": "Riesgos · devolución internacional",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para devolución internacional. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsdevolucioninternacionalcomparacion",
@@ -2041,7 +2041,7 @@
       "name": "Flujo · selección de proveedor",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para selección de proveedor. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsselecciondeproveedorcosteo",
@@ -2055,7 +2055,7 @@
       "name": "Riesgos · selección de proveedor",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para selección de proveedor. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsselecciondeproveedorcomparacion",
@@ -2076,7 +2076,7 @@
       "name": "Flujo · documentación de importación",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para documentación de importación. Dibuja el proceso por etapas con documentos, responsables, dependencias y puntos de control; marca requisitos por confirmar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsdocumentaciondeimportacioncosteo",
@@ -2090,7 +2090,7 @@
       "name": "Riesgos · documentación de importación",
       "cat": "Comercio exterior y logística",
       "prompt": "Actúa como asistente para documentación de importación. Construye una matriz de riesgos con causas, señales tempranas, mitigación y responsable; no inventes normativa. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslogisticsdocumentaciondeimportacioncomparacion",
@@ -2111,350 +2111,350 @@
       "name": "Lección · estadística básica",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para estadística básica. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningestadisticabasicaevaluacion",
       "name": "Evaluación · estadística básica",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para estadística básica. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningestadisticabasicamapa",
       "name": "Mapa · estadística básica",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para estadística básica. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningestadisticabasicaplandeestudio",
       "name": "Plan de estudio · estadística básica",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para estadística básica. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningestadisticabasicatutoria",
       "name": "Tutoría · estadística básica",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para estadística básica. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfotografialeccion",
       "name": "Lección · fotografía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para fotografía. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfotografiaevaluacion",
       "name": "Evaluación · fotografía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para fotografía. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfotografiamapa",
       "name": "Mapa · fotografía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para fotografía. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfotografiaplandeestudio",
       "name": "Plan de estudio · fotografía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para fotografía. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfotografiatutoria",
       "name": "Tutoría · fotografía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para fotografía. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningprogramacionleccion",
       "name": "Lección · programación",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para programación. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningprogramacionevaluacion",
       "name": "Evaluación · programación",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para programación. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningprogramacionmapa",
       "name": "Mapa · programación",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para programación. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningprogramacionplandeestudio",
       "name": "Plan de estudio · programación",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para programación. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningprogramaciontutoria",
       "name": "Tutoría · programación",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para programación. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningdisenograficoleccion",
       "name": "Lección · diseño gráfico",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para diseño gráfico. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningdisenograficoevaluacion",
       "name": "Evaluación · diseño gráfico",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para diseño gráfico. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningdisenograficomapa",
       "name": "Mapa · diseño gráfico",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para diseño gráfico. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningdisenograficoplandeestudio",
       "name": "Plan de estudio · diseño gráfico",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para diseño gráfico. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningdisenograficotutoria",
       "name": "Tutoría · diseño gráfico",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para diseño gráfico. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninggestiondeproyectosleccion",
       "name": "Lección · gestión de proyectos",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para gestión de proyectos. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninggestiondeproyectosevaluacion",
       "name": "Evaluación · gestión de proyectos",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para gestión de proyectos. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninggestiondeproyectosmapa",
       "name": "Mapa · gestión de proyectos",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para gestión de proyectos. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninggestiondeproyectosplandeestudio",
       "name": "Plan de estudio · gestión de proyectos",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para gestión de proyectos. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninggestiondeproyectostutoria",
       "name": "Tutoría · gestión de proyectos",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para gestión de proyectos. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningidiomainglesleccion",
       "name": "Lección · idioma inglés",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para idioma inglés. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningidiomainglesevaluacion",
       "name": "Evaluación · idioma inglés",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para idioma inglés. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningidiomainglesmapa",
       "name": "Mapa · idioma inglés",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para idioma inglés. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningidiomainglesplandeestudio",
       "name": "Plan de estudio · idioma inglés",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para idioma inglés. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningidiomainglestutoria",
       "name": "Tutoría · idioma inglés",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para idioma inglés. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningcomercioexteriorleccion",
       "name": "Lección · comercio exterior",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para comercio exterior. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningcomercioexteriorevaluacion",
       "name": "Evaluación · comercio exterior",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para comercio exterior. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningcomercioexteriormapa",
       "name": "Mapa · comercio exterior",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para comercio exterior. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningcomercioexteriorplandeestudio",
       "name": "Plan de estudio · comercio exterior",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para comercio exterior. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningcomercioexteriortutoria",
       "name": "Tutoría · comercio exterior",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para comercio exterior. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfinanzaspersonalesleccion",
       "name": "Lección · finanzas personales",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para finanzas personales. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfinanzaspersonalesevaluacion",
       "name": "Evaluación · finanzas personales",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para finanzas personales. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfinanzaspersonalesmapa",
       "name": "Mapa · finanzas personales",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para finanzas personales. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfinanzaspersonalesplandeestudio",
       "name": "Plan de estudio · finanzas personales",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para finanzas personales. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningfinanzaspersonalestutoria",
       "name": "Tutoría · finanzas personales",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para finanzas personales. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninghistoriadelarteleccion",
       "name": "Lección · historia del arte",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para historia del arte. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninghistoriadelarteevaluacion",
       "name": "Evaluación · historia del arte",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para historia del arte. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninghistoriadelartemapa",
       "name": "Mapa · historia del arte",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para historia del arte. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninghistoriadelarteplandeestudio",
       "name": "Plan de estudio · historia del arte",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para historia del arte. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearninghistoriadelartetutoria",
       "name": "Tutoría · historia del arte",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para historia del arte. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningastronomialeccion",
       "name": "Lección · astronomía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para astronomía. Explica el tema con objetivos, ejemplo resuelto y ejercicio breve, ajustado al nivel indicado. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningastronomiaevaluacion",
       "name": "Evaluación · astronomía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para astronomía. Genera preguntas de dificultad progresiva, rúbrica y respuestas separadas; verifica coherencia. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningastronomiamapa",
       "name": "Mapa · astronomía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para astronomía. Organiza conceptos en un mapa textual jerárquico con relaciones y ejemplos concretos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningastronomiaplandeestudio",
       "name": "Plan de estudio · astronomía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para astronomía. Propón un calendario de práctica espaciada con sesiones cortas y comprobación de progreso. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesslearningastronomiatutoria",
       "name": "Tutoría · astronomía",
       "cat": "Educación visual",
       "prompt": "Actúa como asistente para astronomía. Guía con preguntas sucesivas y pistas, adapta dificultad a las respuestas y corrige errores con explicación. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptredaccionprofesionalauditoria",
@@ -2475,21 +2475,21 @@
       "name": "Pruebas · redacción profesional",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para redacción profesional. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptredaccionprofesionaladaptacion",
       "name": "Adaptación · redacción profesional",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para redacción profesional. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptredaccionprofesionalcompactacion",
       "name": "Compactación · redacción profesional",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para redacción profesional. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptanalisisdocumentalauditoria",
@@ -2510,21 +2510,21 @@
       "name": "Pruebas · análisis documental",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para análisis documental. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptanalisisdocumentaladaptacion",
       "name": "Adaptación · análisis documental",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para análisis documental. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptanalisisdocumentalcompactacion",
       "name": "Compactación · análisis documental",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para análisis documental. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptgeneraciondeimagenesauditoria",
@@ -2545,21 +2545,21 @@
       "name": "Pruebas · generación de imágenes",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para generación de imágenes. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptgeneraciondeimagenesadaptacion",
       "name": "Adaptación · generación de imágenes",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para generación de imágenes. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptgeneraciondeimagenescompactacion",
       "name": "Compactación · generación de imágenes",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para generación de imágenes. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptedicionfotograficaauditoria",
@@ -2580,56 +2580,56 @@
       "name": "Pruebas · edición fotográfica",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para edición fotográfica. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptedicionfotograficaadaptacion",
       "name": "Adaptación · edición fotográfica",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para edición fotográfica. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptedicionfotograficacompactacion",
       "name": "Compactación · edición fotográfica",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para edición fotográfica. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptcreaciondevideoauditoria",
       "name": "Auditoría · creación de video",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para creación de video. Revisa el prompt aportado, identifica ambigüedad, supuestos y contradicciones; entrega una versión corregida y explica cambios. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptcreaciondevideovariables",
       "name": "Variables · creación de video",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para creación de video. Convierte el encargo en plantilla reutilizable con campos editables, valores permitidos y salida esperada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptcreaciondevideopruebas",
       "name": "Pruebas · creación de video",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para creación de video. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptcreaciondevideoadaptacion",
       "name": "Adaptación · creación de video",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para creación de video. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptcreaciondevideocompactacion",
       "name": "Compactación · creación de video",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para creación de video. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "video"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptprogramacionauditoria",
@@ -2650,21 +2650,21 @@
       "name": "Pruebas · programación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para programación. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptprogramacionadaptacion",
       "name": "Adaptación · programación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para programación. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptprogramacioncompactacion",
       "name": "Compactación · programación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para programación. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptinvestigacionwebauditoria",
@@ -2685,21 +2685,21 @@
       "name": "Pruebas · investigación web",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para investigación web. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptinvestigacionwebadaptacion",
       "name": "Adaptación · investigación web",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para investigación web. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptinvestigacionwebcompactacion",
       "name": "Compactación · investigación web",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para investigación web. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptextracciondedatosauditoria",
@@ -2720,21 +2720,21 @@
       "name": "Pruebas · extracción de datos",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para extracción de datos. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptextracciondedatosadaptacion",
       "name": "Adaptación · extracción de datos",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para extracción de datos. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptextracciondedatoscompactacion",
       "name": "Compactación · extracción de datos",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para extracción de datos. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptplanificacionauditoria",
@@ -2755,21 +2755,21 @@
       "name": "Pruebas · planificación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para planificación. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptplanificacionadaptacion",
       "name": "Adaptación · planificación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para planificación. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptplanificacioncompactacion",
       "name": "Compactación · planificación",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para planificación. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptdisenodeinterfacesauditoria",
@@ -2790,371 +2790,371 @@
       "name": "Pruebas · diseño de interfaces",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para diseño de interfaces. Diseña cinco casos de prueba del prompt con entradas representativas, fallos y criterios de éxito. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptdisenodeinterfacesadaptacion",
       "name": "Adaptación · diseño de interfaces",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para diseño de interfaces. Adapta la instrucción al modelo indicado, separando capacidades confirmadas de las que requieren verificar. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesspromptdisenodeinterfacescompactacion",
       "name": "Compactación · diseño de interfaces",
       "cat": "Prompt Engineering",
       "prompt": "Actúa como asistente para diseño de interfaces. Reduce redundancia manteniendo restricciones esenciales, formato y objetivo; compara versión original y revisada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcompetidorespreguntas",
       "name": "Preguntas · competidores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para competidores. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcompetidoresfuentes",
       "name": "Fuentes · competidores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para competidores. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcompetidoressintesis",
       "name": "Síntesis · competidores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para competidores. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcompetidorescontraste",
       "name": "Contraste · competidores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para competidores. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcompetidoresdecision",
       "name": "Decisión · competidores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para competidores. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchopinionesdeclientespreguntas",
       "name": "Preguntas · opiniones de clientes",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para opiniones de clientes. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchopinionesdeclientesfuentes",
       "name": "Fuentes · opiniones de clientes",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para opiniones de clientes. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchopinionesdeclientessintesis",
       "name": "Síntesis · opiniones de clientes",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para opiniones de clientes. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchopinionesdeclientescontraste",
       "name": "Contraste · opiniones de clientes",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para opiniones de clientes. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchopinionesdeclientesdecision",
       "name": "Decisión · opiniones de clientes",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para opiniones de clientes. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchproveedorespreguntas",
       "name": "Preguntas · proveedores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para proveedores. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchproveedoresfuentes",
       "name": "Fuentes · proveedores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para proveedores. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchproveedoressintesis",
       "name": "Síntesis · proveedores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para proveedores. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchproveedorescontraste",
       "name": "Contraste · proveedores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para proveedores. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchproveedoresdecision",
       "name": "Decisión · proveedores",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para proveedores. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchherramientasdesoftwarepreguntas",
       "name": "Preguntas · herramientas de software",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para herramientas de software. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchherramientasdesoftwarefuentes",
       "name": "Fuentes · herramientas de software",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para herramientas de software. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchherramientasdesoftwaresintesis",
       "name": "Síntesis · herramientas de software",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para herramientas de software. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchherramientasdesoftwarecontraste",
       "name": "Contraste · herramientas de software",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para herramientas de software. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchherramientasdesoftwaredecision",
       "name": "Decisión · herramientas de software",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para herramientas de software. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmercadolocalpreguntas",
       "name": "Preguntas · mercado local",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para mercado local. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmercadolocalfuentes",
       "name": "Fuentes · mercado local",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para mercado local. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmercadolocalsintesis",
       "name": "Síntesis · mercado local",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para mercado local. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmercadolocalcontraste",
       "name": "Contraste · mercado local",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para mercado local. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmercadolocaldecision",
       "name": "Decisión · mercado local",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para mercado local. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchtendenciascreativaspreguntas",
       "name": "Preguntas · tendencias creativas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tendencias creativas. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchtendenciascreativasfuentes",
       "name": "Fuentes · tendencias creativas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tendencias creativas. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchtendenciascreativassintesis",
       "name": "Síntesis · tendencias creativas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tendencias creativas. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchtendenciascreativascontraste",
       "name": "Contraste · tendencias creativas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tendencias creativas. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchtendenciascreativasdecision",
       "name": "Decisión · tendencias creativas",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para tendencias creativas. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmaterialesdefabricacionpreguntas",
       "name": "Preguntas · materiales de fabricación",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para materiales de fabricación. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmaterialesdefabricacionfuentes",
       "name": "Fuentes · materiales de fabricación",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para materiales de fabricación. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmaterialesdefabricacionsintesis",
       "name": "Síntesis · materiales de fabricación",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para materiales de fabricación. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmaterialesdefabricacioncontraste",
       "name": "Contraste · materiales de fabricación",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para materiales de fabricación. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchmaterialesdefabricaciondecision",
       "name": "Decisión · materiales de fabricación",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para materiales de fabricación. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcanalesdeventapreguntas",
       "name": "Preguntas · canales de venta",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para canales de venta. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcanalesdeventafuentes",
       "name": "Fuentes · canales de venta",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para canales de venta. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcanalesdeventasintesis",
       "name": "Síntesis · canales de venta",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para canales de venta. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcanalesdeventacontraste",
       "name": "Contraste · canales de venta",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para canales de venta. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchcanalesdeventadecision",
       "name": "Decisión · canales de venta",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para canales de venta. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchprocesosinternospreguntas",
       "name": "Preguntas · procesos internos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para procesos internos. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchprocesosinternosfuentes",
       "name": "Fuentes · procesos internos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para procesos internos. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchprocesosinternossintesis",
       "name": "Síntesis · procesos internos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para procesos internos. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchprocesosinternoscontraste",
       "name": "Contraste · procesos internos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para procesos internos. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchprocesosinternosdecision",
       "name": "Decisión · procesos internos",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para procesos internos. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchnecesidadesdeusuariospreguntas",
       "name": "Preguntas · necesidades de usuarios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para necesidades de usuarios. Formula preguntas investigables, define alcance, criterios de inclusión y evidencia mínima requerida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchnecesidadesdeusuariosfuentes",
       "name": "Fuentes · necesidades de usuarios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para necesidades de usuarios. Propón fuentes primarias y secundarias pertinentes; distingue datos verificados, estimaciones y vacíos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchnecesidadesdeusuariossintesis",
       "name": "Síntesis · necesidades de usuarios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para necesidades de usuarios. Sintetiza las fuentes entregadas en una tabla de hallazgos, evidencia, fecha y limitaciones. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchnecesidadesdeusuarioscontraste",
       "name": "Contraste · necesidades de usuarios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para necesidades de usuarios. Compara afirmaciones contradictorias y explica qué evidencia permitiría resolverlas. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinessresearchnecesidadesdeusuariosdecision",
       "name": "Decisión · necesidades de usuarios",
       "cat": "Análisis de datos",
       "prompt": "Actúa como asistente para necesidades de usuarios. Construye una matriz de decisión con criterios ponderables, justificación y análisis de sensibilidad sin inventar datos. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingsolicituddeinformacionbreve",
@@ -3182,14 +3182,14 @@
       "name": "FAQ · solicitud de información",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para solicitud de información. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingsolicituddeinformacionrevision",
       "name": "Revisión · solicitud de información",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para solicitud de información. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingpresentaciondeproductobreve",
@@ -3217,14 +3217,14 @@
       "name": "FAQ · presentación de producto",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para presentación de producto. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingpresentaciondeproductorevision",
       "name": "Revisión · presentación de producto",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para presentación de producto. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingactualizaciondeproyectobreve",
@@ -3252,14 +3252,14 @@
       "name": "FAQ · actualización de proyecto",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para actualización de proyecto. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingactualizaciondeproyectorevision",
       "name": "Revisión · actualización de proyecto",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para actualización de proyecto. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingrespuestaareclamobreve",
@@ -3287,14 +3287,14 @@
       "name": "FAQ · respuesta a reclamo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para respuesta a reclamo. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingrespuestaareclamorevision",
       "name": "Revisión · respuesta a reclamo",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para respuesta a reclamo. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingpropuestacomercialbreve",
@@ -3357,14 +3357,14 @@
       "name": "FAQ · aviso de mantenimiento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para aviso de mantenimiento. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingavisodemantenimientorevision",
       "name": "Revisión · aviso de mantenimiento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para aviso de mantenimiento. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritinginvitacionaeventobreve",
@@ -3392,14 +3392,14 @@
       "name": "FAQ · invitación a evento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para invitación a evento. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritinginvitacionaeventorevision",
       "name": "Revisión · invitación a evento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para invitación a evento. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritinginformedeavancebreve",
@@ -3462,14 +3462,14 @@
       "name": "FAQ · solicitud de reunión",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para solicitud de reunión. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritingsolicituddereunionrevision",
       "name": "Revisión · solicitud de reunión",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para solicitud de reunión. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritinganunciodelanzamientobreve",
@@ -3497,14 +3497,14 @@
       "name": "FAQ · anuncio de lanzamiento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para anuncio de lanzamiento. Genera preguntas frecuentes y respuestas basadas exclusivamente en información facilitada. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     },
     {
       "id": "nxproductivitybusinesswritinganunciodelanzamientorevision",
       "name": "Revisión · anuncio de lanzamiento",
       "cat": "Redes sociales y negocios",
       "prompt": "Actúa como asistente para anuncio de lanzamiento. Revisa el borrador por tono, claridad, precisión y posibles malentendidos; ofrece versión corregida. Usa solo los datos aportados o verificados; indica faltantes y supuestos.",
-      "promptType": "review_needed"
+      "promptType": "text"
     }
   ]
 }

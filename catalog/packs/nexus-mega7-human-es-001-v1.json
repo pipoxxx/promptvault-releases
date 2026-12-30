@@ -74,7 +74,7 @@
       "name": "Rostro adulto con poros, líneas finas y textura natural · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro adulto con poros, líneas finas y textura natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0201",
@@ -144,7 +144,7 @@
       "name": "Manos de una persona artesana trabajando · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos de una persona artesana trabajando. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0301",
@@ -214,7 +214,7 @@
       "name": "Ojos con reflejos ambientales físicamente coherentes · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de ojos con reflejos ambientales físicamente coherentes. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0401",
@@ -284,7 +284,7 @@
       "name": "Cabello rizado con mechones y volumen individual · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de cabello rizado con mechones y volumen individual. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0501",
@@ -354,7 +354,7 @@
       "name": "Piel madura con pliegues naturales · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de piel madura con pliegues naturales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0601",
@@ -424,7 +424,7 @@
       "name": "Barba corta con variación de densidad · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de barba corta con variación de densidad. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0701",
@@ -494,7 +494,7 @@
       "name": "Oreja en primer plano con textura cutánea · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de oreja en primer plano con textura cutánea. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0801",
@@ -564,7 +564,7 @@
       "name": "Perfil facial con transición tonal realista · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de perfil facial con transición tonal realista. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma0901",
@@ -634,7 +634,7 @@
       "name": "Manos sosteniendo una herramienta pequeña · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos sosteniendo una herramienta pequeña. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1001",
@@ -704,7 +704,7 @@
       "name": "Persona caminando con ropa en movimiento · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona caminando con ropa en movimiento. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1101",
@@ -774,7 +774,7 @@
       "name": "Rostro bajo luz lateral que revela relieve · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro bajo luz lateral que revela relieve. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1201",
@@ -844,7 +844,7 @@
       "name": "Piel con pecas y variación cromática natural · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de piel con pecas y variación cromática natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1301",
@@ -914,7 +914,7 @@
       "name": "Manos envejecidas con venas y pliegues · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos envejecidas con venas y pliegues. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1401",
@@ -984,7 +984,7 @@
       "name": "Persona con gafas y reflejos controlados · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona con gafas y reflejos controlados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1501",
@@ -1054,7 +1054,7 @@
       "name": "Cabello húmedo con mechones agrupados · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de cabello húmedo con mechones agrupados. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1601",
@@ -1124,7 +1124,7 @@
       "name": "Retrato de cuerpo entero con proporciones naturales · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de retrato de cuerpo entero con proporciones naturales. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1701",
@@ -1194,7 +1194,7 @@
       "name": "Cuello y hombros con anatomía plausible · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de cuello y hombros con anatomía plausible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1801",
@@ -1264,7 +1264,7 @@
       "name": "Sonrisa espontánea sin simetría artificial · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de sonrisa espontánea sin simetría artificial. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma1901",
@@ -1334,7 +1334,7 @@
       "name": "Persona sentada con postura relajada · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona sentada con postura relajada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2001",
@@ -1404,7 +1404,7 @@
       "name": "Manos sujetando una taza caliente · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos sujetando una taza caliente. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2101",
@@ -1474,7 +1474,7 @@
       "name": "Retrato con maquillaje discreto y textura visible · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de retrato con maquillaje discreto y textura visible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2201",
@@ -1544,7 +1544,7 @@
       "name": "Persona con gorro y cabello parcialmente oculto · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona con gorro y cabello parcialmente oculto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2301",
@@ -1614,7 +1614,7 @@
       "name": "Piel bajo luz de ventana y rebote suave · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de piel bajo luz de ventana y rebote suave. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2401",
@@ -1684,7 +1684,7 @@
       "name": "Dedos manipulando una pieza mecánica · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de dedos manipulando una pieza mecánica. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2501",
@@ -1754,7 +1754,7 @@
       "name": "Persona de espaldas con ropa texturizada · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona de espaldas con ropa texturizada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2601",
@@ -1824,7 +1824,7 @@
       "name": "Rostro en sombra parcial sin perder detalle · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro en sombra parcial sin perder detalle. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2701",
@@ -1894,7 +1894,7 @@
       "name": "Persona corriendo con tensión muscular plausible · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona corriendo con tensión muscular plausible. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2801",
@@ -1964,7 +1964,7 @@
       "name": "Brazos y manos en gesto cotidiano · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de brazos y manos en gesto cotidiano. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma2901",
@@ -2034,7 +2034,7 @@
       "name": "Retrato de perfil con profundidad de campo · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de retrato de perfil con profundidad de campo. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3001",
@@ -2104,7 +2104,7 @@
       "name": "Persona mayor leyendo un documento · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona mayor leyendo un documento. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3101",
@@ -2174,7 +2174,7 @@
       "name": "Manos de cocinero preparando ingredientes · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos de cocinero preparando ingredientes. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3201",
@@ -2244,7 +2244,7 @@
       "name": "Persona ajustando una cámara fotográfica · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona ajustando una cámara fotográfica. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3301",
@@ -2314,7 +2314,7 @@
       "name": "Rostro con gotas de lluvia pequeñas · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro con gotas de lluvia pequeñas. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3401",
@@ -2384,7 +2384,7 @@
       "name": "Piel con brillo natural de actividad física · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de piel con brillo natural de actividad física. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3501",
@@ -2454,7 +2454,7 @@
       "name": "Persona con ropa de lana y fibras visibles · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona con ropa de lana y fibras visibles. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3601",
@@ -2524,7 +2524,7 @@
       "name": "Manos sujetando una flor delicada · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos sujetando una flor delicada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3701",
@@ -2594,7 +2594,7 @@
       "name": "Retrato ambiental en un taller · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de retrato ambiental en un taller. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3801",
@@ -2664,7 +2664,7 @@
       "name": "Persona con cabello canoso y textura fina · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona con cabello canoso y textura fina. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma3901",
@@ -2734,7 +2734,7 @@
       "name": "Gesto facial de concentración · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de gesto facial de concentración. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4001",
@@ -2804,7 +2804,7 @@
       "name": "Persona usando herramientas de jardinería · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona usando herramientas de jardinería. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4101",
@@ -2874,7 +2874,7 @@
       "name": "Manos escribiendo con lápiz sobre papel · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos escribiendo con lápiz sobre papel. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4201",
@@ -2944,7 +2944,7 @@
       "name": "Rostro con luz de pantalla tenue · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro con luz de pantalla tenue. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4301",
@@ -3014,7 +3014,7 @@
       "name": "Persona levantando una caja con esfuerzo moderado · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona levantando una caja con esfuerzo moderado. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4401",
@@ -3084,7 +3084,7 @@
       "name": "Anatomía de dedos sosteniendo un objeto · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de anatomía de dedos sosteniendo un objeto. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4501",
@@ -3154,7 +3154,7 @@
       "name": "Persona con chaqueta de cuero usada · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona con chaqueta de cuero usada. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4601",
@@ -3224,7 +3224,7 @@
       "name": "Retrato con viento suave en el cabello · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de retrato con viento suave en el cabello. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4701",
@@ -3294,7 +3294,7 @@
       "name": "Persona en bicicleta con postura funcional · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona en bicicleta con postura funcional. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4801",
@@ -3364,7 +3364,7 @@
       "name": "Manos ajustando un instrumento musical · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de manos ajustando un instrumento musical. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma4901",
@@ -3434,7 +3434,7 @@
       "name": "Rostro con expresión neutral y natural · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de rostro con expresión neutral y natural. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nx7huma5001",
@@ -3504,7 +3504,7 @@
       "name": "Persona de pie con peso distribuido de forma creíble · Entrega",
       "cat": "Anatomía y detalle humano",
       "prompt": "Desarrolla una imagen de persona de pie con peso distribuido de forma creíble. Redacta un prompt final accionable con sujeto, contexto, cámara, iluminación, materialidad, composición, restricciones y criterios de aceptación. Adapta las decisiones a la especialidad «Anatomía y detalle humano» y al propósito concreto de la escena. Describe materiales y superficies con propiedades observables, no con adjetivos vacíos. Mantén proporciones, escala, perspectiva y relación entre luz y materia físicamente plausibles. Evita el aspecto sintético: no suavices en exceso, no añadas microtexturas aleatorias, no dupliques detalles ni introduzcas reflejos incompatibles. Entrega una instrucción original, específica y lista para usar; si falta una referencia necesaria, indícala en vez de inventarla.",
-      "promptType": "image"
+      "promptType": "text"
     }
   ]
 }

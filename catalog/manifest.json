@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-catalog-v1",
-  "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-30T16:37:25.985Z",
+  "catalogVersion": "1.0.1",
+  "updatedAt": "2026-12-30T17:18:12.466Z",
   "downloadBaseUrl": "https://raw.githubusercontent.com/pipoxxx/promptvault-releases/main/catalog/",
   "totalCollections": 145,
   "totalPrompts": 48132,
@@ -311,15 +311,16 @@
       "name": "Nexus 3D Production Engineering Lab V3 · Acabado, control y fabricación",
       "version": 3,
       "count": 64,
-      "size": 101130,
-      "sha256": "ad49f7de92e451ce28d889ca2648a7af4b1397afbb85b49090e8f56208c518e4",
+      "size": 101132,
+      "sha256": "223f4bd8046c4168f264bd5b50c8fc76f448ab967ef931126eaa21154714eaf3",
       "theme": "3d",
       "categories": [
         "Impresión 3D · Producción y control de calidad"
       ],
       "source": "Colección original especializada en producción FDM, acabados, ensamblaje y control de calidad.",
       "promptTypes": [
-        "3d"
+        "3d",
+        "text"
       ]
     },
     {
@@ -343,15 +344,16 @@
       "name": "Nexus 3D Professional Lab V2 · Ingeniería, modelado y fabricación",
       "version": 2,
       "count": 63,
-      "size": 93905,
-      "sha256": "7690a66ca2424fd9003bb60f23171ba4d2549db0870c9a704d5f249c94c5bdbc",
+      "size": 93909,
+      "sha256": "2802cf3b7ac3c818812fbc7b4ed556cd2ebc5c117842decaa71ddd33dab14109",
       "theme": "3d",
       "categories": [
         "Impresión 3D profesional"
       ],
       "source": "Colección técnica original V2 para fabricación aditiva FDM.",
       "promptTypes": [
-        "3d"
+        "3d",
+        "text"
       ]
     },
     {
@@ -423,8 +425,8 @@
       "name": "Nexus Adventure Story Universe · Historias e historietas para humanos y mascotas",
       "version": 1,
       "count": 50,
-      "size": 117720,
-      "sha256": "f00f56491340b931864860d448f082bbd0e1cc61eec7584a5e1b4fc612cd114d",
+      "size": 117870,
+      "sha256": "1b8df6133fd6c85018fa07020b3fb2c5aac5dbc70588ddb665323705c91193dd",
       "theme": "illustration",
       "categories": [
         "Nexus Adventure Story Universe · Adventure Design",
@@ -435,8 +437,7 @@
       ],
       "source": "Colección original para crear aventuras ficticias, historias por capítulos e historietas ilustradas protagonizadas por humanos, animales o grupos mixtos, con continuidad individual de identidad y estilos visuales seleccionables.",
       "promptTypes": [
-        "multimodal",
-        "video"
+        "multimodal"
       ]
     },
     {
@@ -444,15 +445,16 @@
       "name": "Nexus Advertising & Marketing Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 22096,
-      "sha256": "1973d917b8258bd7fc82d3da458533d4982a199645c6ee80372c4093943b894c",
+      "size": 21923,
+      "sha256": "01bec5d77be3bed832b3c664ee93ee179c8eadf70644d27657b95dade03f187f",
       "theme": "marketing",
       "categories": [
         "Publicidad y marketing"
       ],
       "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
       "promptTypes": [
-        "multimodal"
+        "graphic_design",
+        "image"
       ]
     },
     {
@@ -460,8 +462,8 @@
       "name": "Nexus AI Productivity · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 299532,
-      "sha256": "88fd7e3299ac0fb0511f946dd6123d49e5b657314cbca000e024017369413455",
+      "size": 299882,
+      "sha256": "742c1f58f92252477a35a2ad5d09d523bd097d9765eacd39161c2313acd04e3f",
       "theme": "other",
       "categories": [
         "Análisis de datos",
@@ -476,6 +478,8 @@
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
         "code",
+        "image",
+        "pending_review",
         "text"
       ]
     },
@@ -484,16 +488,15 @@
       "name": "Nexus AI Workflow Studio · Productividad y asistentes",
       "version": 1,
       "count": 30,
-      "size": 48845,
-      "sha256": "8b323126931d84fdc8031508797d91c20fef0a19fba539bb039f70d5b5ebc088",
+      "size": 48653,
+      "sha256": "7dd5403ddb52d269ba555a2a40ab404b09ed8e970308ef29e943e7f755afdb29",
       "theme": "other",
       "categories": [
         "IA y productividad"
       ],
       "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
       "promptTypes": [
-        "multimodal",
-        "review_needed",
+        "image",
         "text"
       ]
     },
@@ -600,14 +603,17 @@
       "name": "Nexus Cinema & Motion Lab · Cine, VFX y video",
       "version": 1,
       "count": 30,
-      "size": 48121,
-      "sha256": "2959dacbb571dba153284a25b65dc27fb7e542e08e9a29f69c70c39797044ef4",
+      "size": 48129,
+      "sha256": "7cf4c7304d02f5d9017d4750aa26d4380542b0236c2e7fac75ff58a1f268412b",
       "theme": "cinematic",
       "categories": [
         "Cine y audiovisual"
       ],
       "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
       "promptTypes": [
+        "graphic_design",
+        "image",
+        "text",
         "video"
       ]
     },
@@ -616,8 +622,8 @@
       "name": "Nexus Cinema & Visual Effects · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 296810,
-      "sha256": "128a08d60b3ef5d642d448215b2c6853096208d28bdbdcff04a2dabc2aaa46e5",
+      "size": 295782,
+      "sha256": "593ab44e02701d0c0b3e86da98b679c7bd67a3eaa99a24cd3fd80c90291b68a5",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine",
@@ -627,8 +633,9 @@
       ],
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
-        "multimodal",
-        "video"
+        "graphic_design",
+        "image",
+        "text"
       ]
     },
     {
@@ -652,8 +659,8 @@
       "name": "Nexus Core Base 1/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 211793,
-      "sha256": "1da37727406e92c42351e05eb3ee9fcd8f33ad75a7e8babe10b81a299df47d48",
+      "size": 211693,
+      "sha256": "d1186958362cd3f40b550859c36b3911e60585cfe6e9b16cbc8797d59da4284a",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -683,10 +690,7 @@
         "3d",
         "graphic_design",
         "image",
-        "image_edit",
-        "review_needed",
-        "text",
-        "video"
+        "image_edit"
       ]
     },
     {
@@ -694,8 +698,8 @@
       "name": "Nexus Core Base 2/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 305021,
-      "sha256": "cda48501ff74f91dba3fb377993f785a2d78e9f01b238256b084fd1efd4fbd66",
+      "size": 305058,
+      "sha256": "d3cfbd7e5f1212dd59f3933232ffc2280931c9d4e758002f83fc426b95e03120",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -730,8 +734,7 @@
         "graphic_design",
         "image",
         "image_edit",
-        "text",
-        "video"
+        "pending_review"
       ]
     },
     {
@@ -739,8 +742,8 @@
       "name": "Nexus Core Base 3/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 432048,
-      "sha256": "e54f55c7299ae0a8fc0730781c8d4bb27ec3aaeba8d67bd941f307ed922ae102",
+      "size": 432039,
+      "sha256": "0c009c746298d8cf84262220a3fc44c3e993595af9a468010ed3486aa9ace7ae",
       "theme": "humans",
       "categories": [
         "Carteles y diseño impreso",
@@ -772,8 +775,8 @@
       "name": "Nexus Core Base 4/4 · 425 en español",
       "version": 1,
       "count": 425,
-      "size": 202121,
-      "sha256": "dbf6e7d6753fec5fe4d125e1b66a2eccf6c7edaca9d607a4cbc5c2d8e599eb3b",
+      "size": 201945,
+      "sha256": "f9f34358a805ee9c95baadc12d306a8f4f9987551c7fe66133130ac599674e33",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -820,8 +823,8 @@
         "graphic_design",
         "image",
         "image_edit",
+        "pending_review",
         "presentation",
-        "review_needed",
         "text",
         "video"
       ]
@@ -848,8 +851,8 @@
       "name": "Nexus Creative Experimental · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 292490,
-      "sha256": "fb3b2dd111d4164b80ce4267375cf5fa414045a72028c762ecda8f7c4da9ac93",
+      "size": 292309,
+      "sha256": "8b0356c53d3d0d1aa9c0805f06fbd787ac504ce1014b333b5e8e9ffc2b5059cb",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -876,8 +879,8 @@
       "name": "Nexus Creative Images · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 213726,
-      "sha256": "e871b411651475fa302ded500e48aa7a718769cfa417675d3e7b019a13b7bccb",
+      "size": 213816,
+      "sha256": "5941bbd3aef07fb65afdfa75163cd8429cbe562a236551e0c45499f3d726ba15",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -904,8 +907,8 @@
       "name": "Nexus Creative Photography Vol. 2 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 270121,
-      "sha256": "72765c6e0be8545b6a21760852fe8137471428e4d93194c7538f246c59b06aa6",
+      "size": 270431,
+      "sha256": "b08c2c4f89cae2eb9860ddf015ec3531b39bd414b6498cbd27fec005a3a1846b",
       "theme": "photography",
       "categories": [
         "Comida y bebidas",
@@ -922,6 +925,8 @@
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
         "image",
+        "multimodal",
+        "pending_review",
         "text"
       ]
     },
@@ -1291,8 +1296,8 @@
       "name": "Nexus Fantasy & World Builder · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 278453,
-      "sha256": "5c08892b2dc8dc251461295a65489b501f11977d02371096575a1f060c48be8d",
+      "size": 278603,
+      "sha256": "c5075a97208f5cc491e26bde17c748a0453e2fae0431a70557a41c78d6079628",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -1309,7 +1314,8 @@
         "3d",
         "graphic_design",
         "image",
-        "review_needed"
+        "pending_review",
+        "text"
       ]
     },
     {
@@ -1834,15 +1840,14 @@
       "version": 1,
       "count": 500,
       "size": 244524,
-      "sha256": "188bb2f69650271bb3ad140e7ba1ceaacefff4879cc6a53b7bba77b799967450",
+      "sha256": "65f22b4fbcd32e49f65f3f5ccc78c0a14c3b8a949e48b428621f42504b85b14b",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
       "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
       "promptTypes": [
-        "image",
-        "video"
+        "image"
       ]
     },
     {
@@ -1899,8 +1904,8 @@
       "name": "Nexus Architecture Engineering · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 526666,
-      "sha256": "b7b10c8cb01f1f6e2a102d27e2b2b1f3c2a222b9ed56ddd62c505cb8f09cebe5",
+      "size": 526470,
+      "sha256": "9a05de9a7a4cdaa085e8818ffe906ed00d89cbce93ae8297751efc72268579eb",
       "theme": "other",
       "categories": [
         "Arquitectura e ingeniería"
@@ -1916,8 +1921,8 @@
       "name": "Nexus Automotive Universe · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 523271,
-      "sha256": "b806dbaa6c38e34f75873651da7dac43f1d8bbbc25c352114fe8ca3cc992885a",
+      "size": 523075,
+      "sha256": "f2e1c8cc71cb056399e1c70e91f70bf97b9f3d477279dbe54e4aade6b7a1556b",
       "theme": "product",
       "categories": [
         "Diseño automotriz"
@@ -1933,8 +1938,8 @@
       "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 522530,
-      "sha256": "28336c9baa0be2fd15d493a7b8394a7ce0c9e1f3d4a2c91a0acdbc8d6bddd0c9",
+      "size": 522282,
+      "sha256": "fd698b3d8abd9bcd376e59e68262b45f41e3582e9370f599a5b004c7c0a43473",
       "theme": "other",
       "categories": [
         "Eventos y escenografía"
@@ -1952,8 +1957,8 @@
       "name": "Nexus Fashion Atelier · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 521399,
-      "sha256": "10d9b0da0373a14611c3593f22e22e0e5ee64b89b35a499460dd7c09969b3f52",
+      "size": 521145,
+      "sha256": "35291f667d1df9e45a8601e8725283a050f56c00e46f74f33271e890d30d01e2",
       "theme": "humans",
       "categories": [
         "Moda y diseño textil"
@@ -1961,7 +1966,8 @@
       "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
       "promptTypes": [
         "graphic_design",
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -1969,8 +1975,8 @@
       "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 536363,
-      "sha256": "4640fecd4082089efd965ea824693129701298c344193855130d1bde7390602a",
+      "size": 536155,
+      "sha256": "84aa7100bbcc6e54c309286e518ce3776244be800e111743f07caa9f121940e0",
       "theme": "other",
       "categories": [
         "Tecnología futura"
@@ -1988,16 +1994,16 @@
       "name": "Nexus Maps & Cartography · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 524694,
-      "sha256": "00d6b31ea54716728eed475d76949db369878fe03a6b46bf5b7b529497d6997e",
+      "size": 523994,
+      "sha256": "7956aee676a3dfddb1c160874419eaad5958860935b65950d8ac9d08e2c6becf",
       "theme": "other",
       "categories": [
         "Cartografía y geografía"
       ],
       "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
       "promptTypes": [
-        "image",
-        "review_needed"
+        "pending_review",
+        "text"
       ]
     },
     {
@@ -2005,15 +2011,16 @@
       "name": "Nexus Nature & Ecosystems · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 528927,
-      "sha256": "32957a720d89386250161a7169f24e451eee7f9630c2943bb1a5580c6c79eca6",
+      "size": 528727,
+      "sha256": "7f8eba7ce0b4379ed2f624764ad34f4e5cf4db6ede401e19b144f014c52f0b01",
       "theme": "photography",
       "categories": [
         "Naturaleza y ecosistemas"
       ],
       "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2021,15 +2028,16 @@
       "name": "Nexus Scientific Visualization · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 530523,
-      "sha256": "183c501710c6b1524d3be6ac784cfc64164a42251bdc683613c5af2133bea46a",
+      "size": 530323,
+      "sha256": "0647daf1200890a38792af0b9edcb6808e1347a5391386bbf27b0d5a72ce6c80",
       "theme": "other",
       "categories": [
         "Visualización científica"
       ],
       "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2037,8 +2045,8 @@
       "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 523530,
-      "sha256": "b482b068d4e04061c9bbc5501476e3f4d6d67848ef283e39d9731ea3639b2162",
+      "size": 523312,
+      "sha256": "a5ab217f9dcf29ea269257ed7d9cd8bad8b6fdb19f7cf8a4770beea6ebfcdf0b",
       "theme": "other",
       "categories": [
         "Deporte y biomecánica"
@@ -2047,7 +2055,7 @@
       "promptTypes": [
         "graphic_design",
         "image",
-        "video"
+        "text"
       ]
     },
     {
@@ -2055,15 +2063,16 @@
       "name": "Nexus UI & Interface Lab · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 521542,
-      "sha256": "a21f8d04460c5df5f8138d264832a43d0e4efc74eea6bb8ede40a4bfc5280bd8",
+      "size": 519512,
+      "sha256": "b76d11f62001d8267f16357c536b14a18849c19ce5250f0dec9f732b7e5e933a",
       "theme": "other",
       "categories": [
         "Diseño UX/UI"
       ],
       "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
       "promptTypes": [
-        "graphic_design"
+        "graphic_design",
+        "text"
       ]
     },
     {
@@ -2071,8 +2080,8 @@
       "name": "Nexus Realistic Commercial · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 489520,
-      "sha256": "674893058c52a56ba57823dffdd8483401d7e29ea7650f4323b11cdef3e0bf6b",
+      "size": 489425,
+      "sha256": "24ad9e4a5e7863c5c224f418f435acd8c85b89357874159d279ba043daafe0ed",
       "theme": "marketing",
       "categories": [
         "Realismo comercial"
@@ -2080,7 +2089,8 @@
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
         "graphic_design",
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2088,15 +2098,16 @@
       "name": "Nexus Real Environments · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 490389,
-      "sha256": "d012ce07fd61d97bf6198b04e482dc61e7b1b390d979a6d6019cf88f1169d689",
+      "size": 490339,
+      "sha256": "ad1b313798aa0e8916827bb110f145b7cda419526bdb455f3611823a2e7a973d",
       "theme": "other",
       "categories": [
         "Escenarios realistas"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2104,15 +2115,16 @@
       "name": "Nexus Human Detail Realism · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 498465,
-      "sha256": "534f37a9f6670c27ae8c535e2db920cd481d8e7ff63591af711cd5ebebda5ccb",
+      "size": 498415,
+      "sha256": "e6ba343e0df95d585b41bd744a3cdc4f7a4439fb7d826f990f492f712ca9102d",
       "theme": "humans",
       "categories": [
         "Anatomía y detalle humano"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2120,15 +2132,16 @@
       "name": "Nexus Hyperrealism Ultra · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 482630,
-      "sha256": "b506f649721d0971b9051046b8ae936610b855eeb5b94cdc6fd43cde74112bdc",
+      "size": 482580,
+      "sha256": "df2deda0d2c7b7fa48191e1fa41b201782e677643502758d67e32500751fd99a",
       "theme": "other",
       "categories": [
         "Hiperrealismo"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2136,8 +2149,8 @@
       "name": "Nexus Photometric Lighting · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 492258,
-      "sha256": "e42164d90f227ad0c188f76c803cf7ba880fad54f5ce78c08cc9a3229e6bf3d5",
+      "size": 492199,
+      "sha256": "38a652523ad640a21ea37aa44c9664c103f235198d5fe176c80c51021e584777",
       "theme": "photography",
       "categories": [
         "Iluminación física"
@@ -2145,7 +2158,8 @@
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
         "graphic_design",
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2153,15 +2167,16 @@
       "name": "Nexus Macro Precision Studio · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 483027,
-      "sha256": "5d8c114f37a35d911f44c6a8c68d05674488c2bc7ca80f5d0701d40c00a4193b",
+      "size": 482977,
+      "sha256": "a98791c6cbe2a3fb48c35ff0bdc02afbc657726c1ffa8a2aaa2b335d94f05c6e",
       "theme": "photography",
       "categories": [
         "Fotografía macro"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2169,15 +2184,16 @@
       "name": "Nexus Material Fidelity PRO · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 487510,
-      "sha256": "283ae16cfd5ee1ed3db5a9ad56b7b316bc2eee8da41a55bc40251c0febf30a98",
+      "size": 487460,
+      "sha256": "57784909374c4b7938f2cccff774f20284ee90c0c6d55b21330e8344daed4df7",
       "theme": "other",
       "categories": [
         "Materiales y texturas"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2185,8 +2201,8 @@
       "name": "Nexus Microdetail Lab · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 493836,
-      "sha256": "5fee9b648d4c007d0e2ec97006bf8a1361189e43552f98506374b3585dc7e5f8",
+      "size": 493777,
+      "sha256": "b1c958e428462ddbd499ab34713facd6c3001dbb56f5192e38d657a0af0e7b67",
       "theme": "other",
       "categories": [
         "Microdetalles y superficies"
@@ -2194,7 +2210,8 @@
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
         "graphic_design",
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2202,8 +2219,8 @@
       "name": "Nexus Optical Science · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 486761,
-      "sha256": "0df47cf648f60e37e8c39c220c53baeba9b2cf426499619a431df4c5da9628d1",
+      "size": 486711,
+      "sha256": "a10d523e2cf924b290176f74d6b7eee4ba01785e0ea8bd644ef6c5f6c10e78a3",
       "theme": "other",
       "categories": [
         "Óptica y lentes"
@@ -2211,6 +2228,7 @@
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
         "image",
+        "text",
         "video"
       ]
     },
@@ -2219,15 +2237,16 @@
       "name": "Nexus Photoreal Rendering · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 499188,
-      "sha256": "606dfe26feff6422446838e50372ced5903ff5ac254cb12e4c594fad86dae9d6",
+      "size": 499138,
+      "sha256": "8809f9df7dbd679355768959807b1adeba5956d719903b9dfc79a82b237d5f93",
       "theme": "other",
       "categories": [
         "Renderizado fotorrealista"
       ],
       "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
       "promptTypes": [
-        "image"
+        "image",
+        "text"
       ]
     },
     {
@@ -2334,8 +2353,8 @@
       "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
       "version": 1,
       "count": 30,
-      "size": 55869,
-      "sha256": "9347b3abe363dc211f065ea554d8bef8fc6697b6640850eb8ca22499cb0280fb",
+      "size": 55887,
+      "sha256": "cfd5cd5ee57bbaf999e801d4e249359be29fa0f66e69008dcb69b12f3ad66a42",
       "theme": "animals",
       "categories": [
         "Pet Story Studio · Continuidad visual",
@@ -2344,8 +2363,10 @@
       ],
       "source": "Colección original especializada en narración documental de mascotas, continuidad de identidad y producción audiovisual por episodios. 30 comandos estructurados en tres subcategorías.",
       "promptTypes": [
+        "graphic_design",
+        "image",
         "multimodal",
-        "video"
+        "text"
       ]
     },
     {
@@ -2399,8 +2420,8 @@
       "name": "Nexus Precision Editing · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 307363,
-      "sha256": "4d6dd6e3f31a7fa38d9b5861cb7886f77f11a165dab85f60081d4c411f8cafbe",
+      "size": 306763,
+      "sha256": "e61d7f542d4b82c7bb873ca61ea8e0e1c6ed598a7820eda903691c5887f007ce",
       "theme": "photography",
       "categories": [
         "Edición de precisión",
@@ -2409,7 +2430,8 @@
       ],
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
-        "image_edit"
+        "image_edit",
+        "text"
       ]
     },
     {
@@ -2417,8 +2439,8 @@
       "name": "Nexus Productivity & Business · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 225249,
-      "sha256": "07b9c5b8d588e0c00528759f9349a31900ea57d519155bef88e2ef993c078822",
+      "size": 222554,
+      "sha256": "c6b84b9635ded1af90c36ebca0107b892514088f60d747b4dceca4942008540d",
       "theme": "marketing",
       "categories": [
         "Análisis de datos",
@@ -2432,11 +2454,8 @@
       ],
       "source": "Original: 100 encargos temáticos × 5 enfoques.",
       "promptTypes": [
-        "3d",
         "code",
-        "review_needed",
-        "text",
-        "video"
+        "text"
       ]
     },
     {
@@ -2444,8 +2463,8 @@
       "name": "Nexus Professional Design · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 298103,
-      "sha256": "5cd99ecead95d3a6fe1306cd3289d26dac1388a2ed1b05514a4fbc5cdb0f2420",
+      "size": 297767,
+      "sha256": "2824d45fc5f71893c1835e5be518cdea047b5b55ba964a62ad9c57eb2ac19d2c",
       "theme": "other",
       "categories": [
         "Carteles y diseño impreso",
@@ -2462,9 +2481,7 @@
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
         "graphic_design",
-        "image",
-        "text",
-        "video"
+        "image"
       ]
     },
     {
@@ -2489,8 +2506,8 @@
       "name": "Nexus Prompt Engineering PRO · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 316327,
-      "sha256": "fa014b39eb3bce8b1b6b147018a1d74609aaedf9beaf38e531eda723913b48e4",
+      "size": 313911,
+      "sha256": "3e8cde8b028ae796653d1d9f26894dff91715afd01d9704aab7ea612f70f0521",
       "theme": "other",
       "categories": [
         "Prompt Engineering",
@@ -2498,10 +2515,7 @@
       ],
       "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
       "promptTypes": [
-        "graphic_design",
-        "review_needed",
-        "text",
-        "video"
+        "text"
       ]
     },
     {
@@ -2541,8 +2555,8 @@
       "name": "Nexus Social Media Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 21227,
-      "sha256": "1af6727f353e618a051a67411fd3dfce565704aacdb446ee69973e1def22b4ce",
+      "size": 21236,
+      "sha256": "1cb99e248ce24e54a288976e1d7a8d5f57802140c690d2b1cf4d7369000abc96",
       "theme": "social-media",
       "categories": [
         "Redes sociales"
@@ -2550,8 +2564,7 @@
       "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
       "promptTypes": [
         "graphic_design",
-        "image",
-        "video"
+        "image"
       ]
     },
     {
@@ -2559,8 +2572,8 @@
       "name": "Nexus Social Storytelling Lab · Contenido para redes",
       "version": 1,
       "count": 30,
-      "size": 48472,
-      "sha256": "02624a35ad90b381d1daa98ba1be3963549db3f49f5f7d579b8acb90b712786d",
+      "size": 48481,
+      "sha256": "95272db9196c672d3e196bb0a57700e7349ca5e196fe49dae1ffeee4316ae0d6",
       "theme": "social-media",
       "categories": [
         "Redes sociales y contenido"
@@ -2568,8 +2581,7 @@
       "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
       "promptTypes": [
         "graphic_design",
-        "image",
-        "video"
+        "image"
       ]
     },
     {
@@ -2577,8 +2589,8 @@
       "name": "Nexus Starter · 100 en español",
       "version": 1,
       "count": 100,
-      "size": 36459,
-      "sha256": "da2efa568c1858e38bd3736b376a14ce95d3f71d000dc3cc153665e90e76b480",
+      "size": 36331,
+      "sha256": "25e56b7b1068a256b50db7173fdf6dd16b16f6419891e2939f13d92f6b3198f0",
       "theme": "other",
       "categories": [
         "Análisis de datos",
@@ -2599,7 +2611,7 @@
         "image",
         "image_edit",
         "multimodal",
-        "review_needed",
+        "pending_review",
         "text",
         "video"
       ]
@@ -2641,15 +2653,18 @@
       "name": "Nexus Video Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 214934,
-      "sha256": "916071fd3d0e7469ce09856279afa3d09906abda0edd4081e34f9465d3709de0",
+      "size": 212570,
+      "sha256": "9cab350efad37df4c4f1e9018bf3b9a3636845b04e0c20022549476c349d22ce",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
       ],
       "source": "Original: 100 encargos temáticos × 5 enfoques.",
       "promptTypes": [
-        "multimodal"
+        "graphic_design",
+        "image",
+        "multimodal",
+        "video"
       ]
     },
     {
@@ -2657,8 +2672,8 @@
       "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
       "version": 1,
       "count": 194,
-      "size": 282255,
-      "sha256": "5735dcc86ec39c165b46eaf876214b66771fb8947dc17e57982ddeb944ede36d",
+      "size": 282232,
+      "sha256": "6d28fb9b32736481c9a52b7c983741e3bff4abc2a28f878f14da9d081b33ce42",
       "theme": "social-media",
       "categories": [
         "Cinematografía social",
@@ -2677,9 +2692,7 @@
       "source": "Prompts originales inspirados en estilos y formatos visuales contemporáneos; no son copias literales de publicaciones de terceros.",
       "promptTypes": [
         "graphic_design",
-        "image",
-        "multimodal",
-        "video"
+        "image"
       ]
     },
     {
@@ -2687,15 +2700,15 @@
       "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
       "version": 2,
       "count": 60,
-      "size": 126651,
-      "sha256": "c7966c15dbade60414c31d717d578de46db056bec3e381c0799e5663137dca36",
+      "size": 126636,
+      "sha256": "86cea2f56bb350372763c7e6dda8c9bab50a7f1cb9ba7555def5271b2a7deeff",
       "theme": "social-media",
       "categories": [
         "Tendencias virales V2"
       ],
       "source": "Colección original V2 basada en tendencias visuales y formatos sociales observados en diciembre de 2026; ampliación sin reemplazar la colección V1.",
       "promptTypes": [
-        "multimodal",
+        "image",
         "video"
       ]
     },
@@ -2720,17 +2733,17 @@
     {
       "id": "image",
       "label": "Imagen",
-      "prompts": 29539
+      "prompts": 28090
     },
     {
       "id": "image_edit",
       "label": "Edición de imagen",
-      "prompts": 4165
+      "prompts": 4080
     },
     {
       "id": "video",
       "label": "Video",
-      "prompts": 2256
+      "prompts": 2055
     },
     {
       "id": "video_edit",
@@ -2745,12 +2758,12 @@
     {
       "id": "text",
       "label": "Texto",
-      "prompts": 903
+      "prompts": 4265
     },
     {
       "id": "3d",
       "label": "3D",
-      "prompts": 6883
+      "prompts": 6862
     },
     {
       "id": "code",
@@ -2765,17 +2778,17 @@
     {
       "id": "graphic_design",
       "label": "Diseño gráfico",
-      "prompts": 2352
+      "prompts": 2163
     },
     {
       "id": "multimodal",
       "label": "Multimodal",
-      "prompts": 777
+      "prompts": 94
     },
     {
-      "id": "review_needed",
-      "label": "Pendiente de revisión (ambiguo)",
-      "prompts": 1134
+      "id": "pending_review",
+      "label": "Pendiente de revisión",
+      "prompts": 400
     }
   ]
 }

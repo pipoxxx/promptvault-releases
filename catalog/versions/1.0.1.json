@@ -1,0 +1,29 @@
+{
+  "catalogVersion": "1.0.1",
+  "previousVersion": "1.0.0",
+  "appCompatibilityMin": "6.20.0",
+  "releasedAt": "2026-12-30T17:18:12.466Z",
+  "manifestSha256": "c3e4285e8e33abbf75f479ce726fa08676a19b61a70c77bd7491c450bca16792",
+  "totalCollections": 145,
+  "totalPrompts": 48132,
+  "changes": [
+    "Clasificación semántica por finalidad/resultado esperado en 48.132 prompts.",
+    "Corrección de fotogramas cinematográficos, planes de rodaje/análisis de video y presentaciones.",
+    "Estandarización del marcador de revisión a pending_review."
+  ],
+  "promptTypesDistribution": {
+    "image": 28090,
+    "image_edit": 4080,
+    "video": 2055,
+    "video_edit": 0,
+    "audio": 9,
+    "text": 4265,
+    "3d": 6862,
+    "code": 111,
+    "presentation": 3,
+    "graphic_design": 2163,
+    "multimodal": 94,
+    "pending_review": 400
+  },
+  "pendingReviewCount": 400
+}

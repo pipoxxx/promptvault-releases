@@ -2118,28 +2118,28 @@
       "name": "Retrato de artesano · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de artesano. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeartesano-macro",
       "name": "Retrato de artesano · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de artesano. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeartesano-serie",
       "name": "Retrato de artesano · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de artesano. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeartesano-brief",
       "name": "Retrato de artesano · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de artesano. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodelibrero-documental",
@@ -2153,28 +2153,28 @@
       "name": "Retrato de librero · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de librero. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodelibrero-macro",
       "name": "Retrato de librero · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de librero. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodelibrero-serie",
       "name": "Retrato de librero · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de librero. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodelibrero-brief",
       "name": "Retrato de librero · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de librero. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodecocinero-documental",
@@ -2188,28 +2188,28 @@
       "name": "Retrato de cocinero · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de cocinero. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodecocinero-macro",
       "name": "Retrato de cocinero · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de cocinero. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodecocinero-serie",
       "name": "Retrato de cocinero · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de cocinero. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodecocinero-brief",
       "name": "Retrato de cocinero · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de cocinero. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeciclista-documental",
@@ -2223,28 +2223,28 @@
       "name": "Retrato de ciclista · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ciclista. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeciclista-macro",
       "name": "Retrato de ciclista · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ciclista. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeciclista-serie",
       "name": "Retrato de ciclista · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ciclista. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeciclista-brief",
       "name": "Retrato de ciclista · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ciclista. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodejardinera-documental",
@@ -2258,28 +2258,28 @@
       "name": "Retrato de jardinera · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de jardinera. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodejardinera-macro",
       "name": "Retrato de jardinera · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de jardinera. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodejardinera-serie",
       "name": "Retrato de jardinera · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de jardinera. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodejardinera-brief",
       "name": "Retrato de jardinera · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de jardinera. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedisenador-documental",
@@ -2293,28 +2293,28 @@
       "name": "Retrato de diseñador · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de diseñador. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedisenador-macro",
       "name": "Retrato de diseñador · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de diseñador. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedisenador-serie",
       "name": "Retrato de diseñador · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de diseñador. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedisenador-brief",
       "name": "Retrato de diseñador · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de diseñador. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedocente-documental",
@@ -2328,28 +2328,28 @@
       "name": "Retrato de docente · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de docente. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedocente-macro",
       "name": "Retrato de docente · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de docente. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedocente-serie",
       "name": "Retrato de docente · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de docente. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodedocente-brief",
       "name": "Retrato de docente · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de docente. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodemusico-documental",
@@ -2363,28 +2363,28 @@
       "name": "Retrato de músico · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de músico. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodemusico-macro",
       "name": "Retrato de músico · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de músico. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodemusico-serie",
       "name": "Retrato de músico · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de músico. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodemusico-brief",
       "name": "Retrato de músico · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de músico. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeviajero-documental",
@@ -2398,28 +2398,28 @@
       "name": "Retrato de viajero · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de viajero. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeviajero-macro",
       "name": "Retrato de viajero · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de viajero. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeviajero-serie",
       "name": "Retrato de viajero · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de viajero. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeviajero-brief",
       "name": "Retrato de viajero · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de viajero. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeceramista-documental",
@@ -2433,28 +2433,28 @@
       "name": "Retrato de ceramista · Estudio",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ceramista. Propón una toma controlada con iluminación principal, relleno y fondo definidos; deja el sujeto claramente legible. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeceramista-macro",
       "name": "Retrato de ceramista · Macro",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ceramista. Diseña un detalle cercano que destaque superficie, textura o gesto, con enfoque selectivo y escala coherente. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeceramista-serie",
       "name": "Retrato de ceramista · Serie",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ceramista. Genera una serie coherente de tres fotografías: contexto, sujeto y detalle, con tratamiento cromático uniforme. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "nxu-creative-photo-v2-retratodeceramista-brief",
       "name": "Retrato de ceramista · Brief",
       "cat": "Retratos y selfis",
       "prompt": "Encargo: retrato de ceramista. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Conserva identidad y expresión natural. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "text"
     },
     {
       "id": "nxu-creative-photo-v2-desayunofamiliar-documental",
@@ -3189,7 +3189,7 @@
       "name": "Vidrio soplado · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: vidrio soplado. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-papelreciclado-documental",
@@ -3224,7 +3224,7 @@
       "name": "Papel reciclado · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: papel reciclado. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-cuerogranulado-documental",
@@ -3259,7 +3259,7 @@
       "name": "Cuero granulado · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: cuero granulado. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-acerosatinado-documental",
@@ -3294,7 +3294,7 @@
       "name": "Acero satinado · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: acero satinado. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-lanatejida-documental",
@@ -3329,7 +3329,7 @@
       "name": "Lana tejida · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: lana tejida. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-cementopulido-documental",
@@ -3364,7 +3364,7 @@
       "name": "Cemento pulido · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: cemento pulido. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-barrococido-documental",
@@ -3399,7 +3399,7 @@
       "name": "Barro cocido · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: barro cocido. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-corchonatural-documental",
@@ -3434,7 +3434,7 @@
       "name": "Corcho natural · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: corcho natural. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-piedraarenisca-documental",
@@ -3469,7 +3469,7 @@
       "name": "Piedra arenisca · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: piedra arenisca. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     },
     {
       "id": "nxu-creative-photo-v2-algodoncrudo-documental",
@@ -3504,7 +3504,7 @@
       "name": "Algodón crudo · Brief",
       "cat": "Materiales y texturas",
       "prompt": "Encargo: algodón crudo. Redacta un encargo fotográfico realizable con lista de tomas, preparación, criterios de calidad y alternativa con equipo básico. Ilustra la materialidad sin confundir acabados. No cambies el producto ni el sujeto de referencia salvo petición expresa. No atribuyas metadatos, marcas o localizaciones reales sin evidencia.",
-      "promptType": "image"
+      "promptType": "multimodal"
     }
   ]
 }

@@ -116,105 +116,105 @@
       "name": "Personaje LEGO",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una minifigura de bloques de plástico, con articulaciones y rasgos reconocibles. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "funko",
       "name": "Figura Funko Pop",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una figura de vinilo coleccionable de cabeza grande y ojos estilizados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "pixar",
       "name": "Personaje animado 3D",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje de película de animación 3D, expresivo y de acabado cinematográfico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "video"
+      "promptType": "image_edit"
     },
     {
       "id": "disney",
       "name": "Animación clásica",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje de animación clásica, expresivo, de líneas limpias y colores cálidos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "video"
+      "promptType": "image_edit"
     },
     {
       "id": "ghibli",
       "name": "Ilustración Ghibli",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una ilustración de animación japonesa artesanal, con fondos pintados y luz suave. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "video"
+      "promptType": "image_edit"
     },
     {
       "id": "anime",
       "name": "Anime",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una ilustración anime con líneas definidas y sombreado expresivo. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "manga",
       "name": "Manga",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una viñeta manga con tinta, tramas y contraste. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "simpsons",
       "name": "Los Simpson",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje de comedia animada de piel amarilla, contornos negros y colores planos. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "southpark",
       "name": "South Park",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje de animación de recortes de papel con formas simples. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "video"
+      "promptType": "image_edit"
     },
     {
       "id": "gta6",
       "name": "Póster GTA",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una ilustración promocional de videojuego de acción urbana tropical, con paleta cinematográfica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "graphic_design"
+      "promptType": "image_edit"
     },
     {
       "id": "marvel",
       "name": "Superhéroe de cómic",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un superhéroe de cómic con vestuario original y composición dinámica. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "cyberpunk",
       "name": "Cyberpunk",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje futurista con luces de neón y ambiente urbano tecnológico. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "caricature",
       "name": "Caricatura",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en una caricatura simpática con rasgos expresivos exagerados. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "claymation",
       "name": "Plastilina",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en un personaje de plastilina artesanal con textura de stop motion. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "pixelart",
       "name": "Pixel art",
       "cat": "Arte y personajes",
       "prompt": "Transforma la imagen de referencia en arte pixelado retro de píxeles nítidos y paleta limitada. Mantén los rasgos identificables, la composición esencial y los detalles relevantes del sujeto.",
-      "promptType": "image"
+      "promptType": "image_edit"
     },
     {
       "id": "3dfigure",
@@ -1012,7 +1012,7 @@
       "name": "Comparación visual de productos",
       "cat": "Publicidad",
       "prompt": "Coloca los productos suministrados lado a lado bajo luz y escala equivalentes, sin inventar ventajas ni datos.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "socialad",
@@ -1264,7 +1264,7 @@
       "name": "Retrato de portada de moda",
       "cat": "Moda y estilo editorial",
       "prompt": "Crea un retrato protagonista con espacio editorial para titulares. Usa la referencia o descripción del sujeto. Conserva su identidad y rasgos; evita cambios no solicitados, manos deformes y marcas inventadas.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "stylestudio",
@@ -2650,63 +2650,63 @@
       "name": "Plano técnico conceptual",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea una lámina visual de vistas técnicas y cotas solo aportadas; no es plano de fabricación. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "floorplan",
       "name": "Planta arquitectónica conceptual",
       "cat": "Planos y gráficos de juego",
       "prompt": "Organiza espacios en vista superior con medidas únicamente suministradas; no es plano constructivo. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "schematic",
       "name": "Esquema técnico conceptual",
       "cat": "Planos y gráficos de juego",
       "prompt": "Representa componentes y conexiones descritas mediante símbolos claros, sin inventar especificaciones. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "gameui",
       "name": "Interfaz de juego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una maqueta visual de indicadores y controles con jerarquía clara. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "gameasset",
       "name": "Elemento de juego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea una lámina conceptual de un recurso visual para videojuego. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "sprite",
       "name": "Hoja de sprites",
       "cat": "Planos y gráficos de juego",
       "prompt": "Organiza estados del personaje en celdas iguales con escala y posición coherentes. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "gamecharacter",
       "name": "Personaje de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un personaje original con silueta, vestuario y detalles coherentes. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "gameenvironment",
       "name": "Entorno de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea arte de entorno con profundidad y lenguaje visual coherente. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "levelmap",
       "name": "Mapa de nivel",
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una vista conceptual de recorridos, zonas y puntos de interés de un juego ficticio. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "weaponconcept",
@@ -2720,14 +2720,14 @@
       "name": "Vehículo de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea un diseño conceptual de vehículo ficticio con silueta clara. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "uiconcept",
       "name": "Concepto de interfaz",
       "cat": "Planos y gráficos de juego",
       "prompt": "Organiza una maqueta visual de interfaz con jerarquía y estados visibles. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "texturemap",
@@ -2741,14 +2741,14 @@
       "name": "Presentación de modelo 3D",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea una lámina visual de un modelo con varias vistas y materiales; no genera una malla editable. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "3d"
+      "promptType": "image"
     },
     {
       "id": "turnaround",
       "name": "Hoja de vistas de personaje",
       "cat": "Planos y gráficos de juego",
       "prompt": "Muestra vistas frontal, lateral, posterior y tres cuartos con escala coherente. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "conceptart",
@@ -2762,56 +2762,56 @@
       "name": "Visualización high poly",
       "cat": "Planos y gráficos de juego",
       "prompt": "Representa superficies tridimensionales de gran detalle visual. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "gameposter",
       "name": "Cartel de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Compón una pieza promocional con protagonista y título aportado. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "graphic_design"
+      "promptType": "image"
     },
     {
       "id": "gameicon",
       "name": "Icono de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea un icono legible a tamaño pequeño con silueta clara. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "environment",
       "name": "Paisaje de videojuego",
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña un paisaje ficticio con capas de profundidad y puntos focales. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "battlemap",
       "name": "Mapa de estrategia ficticio",
       "cat": "Planos y gráficos de juego",
       "prompt": "Crea un mapa de tablero ficticio visto desde arriba con cuadrícula opcional. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "itemicon",
       "name": "Icono de objeto",
       "cat": "Planos y gráficos de juego",
       "prompt": "Representa un objeto de juego en un icono claro y consistente. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "skillicon",
       "name": "Icono de habilidad",
       "cat": "Planos y gráficos de juego",
       "prompt": "Representa una habilidad ficticia mediante un símbolo visual legible. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "loadingscreen",
       "name": "Pantalla de carga",
       "cat": "Planos y gráficos de juego",
       "prompt": "Diseña una maqueta de pantalla de carga con arte protagonista y zona de progreso. Usa la referencia o descripción proporcionada. Mantén textos, marcas y datos suministrados; no inventes información. Entrega una referencia visual; verifica textos, dimensiones y requisitos técnicos antes de producirla.",
-      "promptType": "review_needed"
+      "promptType": "image"
     },
     {
       "id": "toyphoto",

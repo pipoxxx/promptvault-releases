@@ -25,14 +25,14 @@
       "name": "Portada de Reel con titular breve y alto contraste",
       "cat": "Redes sociales y contenido",
       "prompt": "Desarrolla una propuesta completa para: portada de reel con titular breve y alto contraste.\n\nDIRECCIÓN CREATIVA:\nDefine objetivo, audiencia, mensaje principal, estilo visual y emoción buscada. Construye una composición intencional: sujeto, jerarquía, encuadre, perspectiva, paleta, iluminación, materiales, fondo y profundidad. Evita adornos genéricos y prioriza una idea visual clara, reconocible y adecuada al contexto.\n\nFIDELIDAD Y CALIDAD:\n- Si se proporciona una referencia, respeta los elementos que el usuario indique conservar.\n- En personas y mascotas, preserva identidad, anatomía, proporciones y rasgos distintivos.\n- No inventes marcas, cifras, testimonios, textos legales ni datos comerciales.\n- Mantén textos breves, legibles y correctamente escritos; deja campos editables cuando falten datos.\n- Evita resultados excesivamente pulidos o artificiales: incorpora textura, imperfecciones naturales y coherencia material cuando corresponda.\n- No agregues marcas de agua, logotipos ajenos ni elementos no solicitados.\n\nENTREGA:\nProduce el resultado en el formato adecuado para el objetivo. Indica proporción y adaptaciones para móvil cuando sean relevantes. Si faltan datos esenciales, usa marcadores [EDITAR] en vez de inventarlos. Ofrece una versión principal coherente y señala qué elementos pueden personalizarse sin rehacer todo el trabajo.",
-      "promptType": "video"
+      "promptType": "graphic_design"
     },
     {
       "id": "nexus-social-storytelling-lab_004",
       "name": "Miniatura de video con composición legible en móvil",
       "cat": "Redes sociales y contenido",
       "prompt": "Desarrolla una propuesta completa para: miniatura de video con composición legible en móvil.\n\nDIRECCIÓN CREATIVA:\nDefine objetivo, audiencia, mensaje principal, estilo visual y emoción buscada. Construye una composición intencional: sujeto, jerarquía, encuadre, perspectiva, paleta, iluminación, materiales, fondo y profundidad. Evita adornos genéricos y prioriza una idea visual clara, reconocible y adecuada al contexto.\n\nFIDELIDAD Y CALIDAD:\n- Si se proporciona una referencia, respeta los elementos que el usuario indique conservar.\n- En personas y mascotas, preserva identidad, anatomía, proporciones y rasgos distintivos.\n- No inventes marcas, cifras, testimonios, textos legales ni datos comerciales.\n- Mantén textos breves, legibles y correctamente escritos; deja campos editables cuando falten datos.\n- Evita resultados excesivamente pulidos o artificiales: incorpora textura, imperfecciones naturales y coherencia material cuando corresponda.\n- No agregues marcas de agua, logotipos ajenos ni elementos no solicitados.\n\nENTREGA:\nProduce el resultado en el formato adecuado para el objetivo. Indica proporción y adaptaciones para móvil cuando sean relevantes. Si faltan datos esenciales, usa marcadores [EDITAR] en vez de inventarlos. Ofrece una versión principal coherente y señala qué elementos pueden personalizarse sin rehacer todo el trabajo.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nexus-social-storytelling-lab_005",
@@ -207,7 +207,7 @@
       "name": "Reel de transformación de espacio en tres escenas",
       "cat": "Redes sociales y contenido",
       "prompt": "Desarrolla una propuesta completa para: reel de transformación de espacio en tres escenas.\n\nDIRECCIÓN CREATIVA:\nDefine objetivo, audiencia, mensaje principal, estilo visual y emoción buscada. Construye una composición intencional: sujeto, jerarquía, encuadre, perspectiva, paleta, iluminación, materiales, fondo y profundidad. Evita adornos genéricos y prioriza una idea visual clara, reconocible y adecuada al contexto.\n\nFIDELIDAD Y CALIDAD:\n- Si se proporciona una referencia, respeta los elementos que el usuario indique conservar.\n- En personas y mascotas, preserva identidad, anatomía, proporciones y rasgos distintivos.\n- No inventes marcas, cifras, testimonios, textos legales ni datos comerciales.\n- Mantén textos breves, legibles y correctamente escritos; deja campos editables cuando falten datos.\n- Evita resultados excesivamente pulidos o artificiales: incorpora textura, imperfecciones naturales y coherencia material cuando corresponda.\n- No agregues marcas de agua, logotipos ajenos ni elementos no solicitados.\n\nENTREGA:\nProduce el resultado en el formato adecuado para el objetivo. Indica proporción y adaptaciones para móvil cuando sean relevantes. Si faltan datos esenciales, usa marcadores [EDITAR] en vez de inventarlos. Ofrece una versión principal coherente y señala qué elementos pueden personalizarse sin rehacer todo el trabajo.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "nexus-social-storytelling-lab_030",

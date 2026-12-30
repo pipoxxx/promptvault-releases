@@ -39,7 +39,7 @@
       "name": "Color de una pared · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: color de una pared. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchadeunapared-local",
@@ -74,7 +74,7 @@
       "name": "Mancha de una pared · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha de una pared. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-marcodeventana-local",
@@ -109,7 +109,7 @@
       "name": "Marco de ventana · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: marco de ventana. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-tiradordepuerta-local",
@@ -144,7 +144,7 @@
       "name": "Tirador de puerta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: tirador de puerta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-frentedecajon-local",
@@ -179,7 +179,7 @@
       "name": "Frente de cajón · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: frente de cajón. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-azulejovisible-local",
@@ -214,7 +214,7 @@
       "name": "Azulejo visible · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: azulejo visible. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-alfombra-local",
@@ -249,7 +249,7 @@
       "name": "Alfombra · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: alfombra. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cojindecorativo-local",
@@ -284,7 +284,7 @@
       "name": "Cojín decorativo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: cojín decorativo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pantalladelampara-local",
@@ -319,7 +319,7 @@
       "name": "Pantalla de lámpara · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pantalla de lámpara. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-macetero-local",
@@ -354,7 +354,7 @@
       "name": "Macetero · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: macetero. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén geometría, sombras y perspectiva original. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-colordechaqueta-local",
@@ -389,7 +389,7 @@
       "name": "Color de chaqueta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: color de chaqueta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-colordecamisa-local",
@@ -424,7 +424,7 @@
       "name": "Color de camisa · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: color de camisa. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-estampadodebufanda-local",
@@ -459,7 +459,7 @@
       "name": "Estampado de bufanda · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: estampado de bufanda. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cordonesdezapato-local",
@@ -494,7 +494,7 @@
       "name": "Cordones de zapato · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: cordones de zapato. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-botondeabrigo-local",
@@ -529,7 +529,7 @@
       "name": "Botón de abrigo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: botón de abrigo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-bolsillodecamisa-local",
@@ -564,7 +564,7 @@
       "name": "Bolsillo de camisa · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: bolsillo de camisa. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchaderopa-local",
@@ -599,7 +599,7 @@
       "name": "Mancha de ropa · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha de ropa. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-arrugadetela-local",
@@ -634,7 +634,7 @@
       "name": "Arruga de tela · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: arruga de tela. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-dobladillo-local",
@@ -669,7 +669,7 @@
       "name": "Dobladillo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: dobladillo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cremallera-local",
@@ -704,7 +704,7 @@
       "name": "Cremallera · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: cremallera. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No sustituyas la identidad de la persona. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejodegafas-local",
@@ -739,7 +739,7 @@
       "name": "Reflejo de gafas · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: reflejo de gafas. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-brillolocalizado-local",
@@ -774,7 +774,7 @@
       "name": "Brillo localizado · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: brillo localizado. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-maquillajedelabios-local",
@@ -809,7 +809,7 @@
       "name": "Maquillaje de labios · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: maquillaje de labios. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-sombradeparpado-local",
@@ -844,7 +844,7 @@
       "name": "Sombra de párpado · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: sombra de párpado. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cabellosuelto-local",
@@ -879,7 +879,7 @@
       "name": "Cabello suelto · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: cabello suelto. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejoenpupila-local",
@@ -914,7 +914,7 @@
       "name": "Reflejo en pupila · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: reflejo en pupila. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-sombradesombrero-local",
@@ -949,7 +949,7 @@
       "name": "Sombra de sombrero · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: sombra de sombrero. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchadelente-local",
@@ -984,7 +984,7 @@
       "name": "Mancha de lente · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha de lente. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pelusaencuello-local",
@@ -1019,7 +1019,7 @@
       "name": "Pelusa en cuello · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pelusa en cuello. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-accesoriodecabello-local",
@@ -1054,7 +1054,7 @@
       "name": "Accesorio de cabello · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: accesorio de cabello. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No elimines marcas personales salvo instrucción explícita. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-polvodeescaneo-local",
@@ -1089,7 +1089,7 @@
       "name": "Polvo de escaneo · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: polvo de escaneo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-rasgunodelborde-local",
@@ -1124,7 +1124,7 @@
       "name": "Rasguño del borde · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: rasguño del borde. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-doblezdeesquina-local",
@@ -1159,7 +1159,7 @@
       "name": "Doblez de esquina · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: doblez de esquina. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchadehumedad-local",
@@ -1194,7 +1194,7 @@
       "name": "Mancha de humedad · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: mancha de humedad. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-desvanecimientocromatico-local",
@@ -1229,7 +1229,7 @@
       "name": "Desvanecimiento cromático · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: desvanecimiento cromático. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-ruidodeescaneo-local",
@@ -1264,7 +1264,7 @@
       "name": "Ruido de escaneo · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: ruido de escaneo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-dominanteamarilla-local",
@@ -1299,7 +1299,7 @@
       "name": "Dominante amarilla · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: dominante amarilla. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-franjadeluz-local",
@@ -1334,7 +1334,7 @@
       "name": "Franja de luz · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: franja de luz. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pequenaroturadepapel-local",
@@ -1369,7 +1369,7 @@
       "name": "Pequeña rotura de papel · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: pequeña rotura de papel. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-vineteadonodeseado-local",
@@ -1404,7 +1404,7 @@
       "name": "Viñeteado no deseado · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: viñeteado no deseado. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No reconstruyas rostros o texto inexistentes como si fueran originales. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejoenbotella-local",
@@ -1439,7 +1439,7 @@
       "name": "Reflejo en botella · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: reflejo en botella. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-sombradeproducto-local",
@@ -1474,7 +1474,7 @@
       "name": "Sombra de producto · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: sombra de producto. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-fondodecatalogo-local",
@@ -1509,7 +1509,7 @@
       "name": "Fondo de catálogo · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: fondo de catálogo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-polvodeenvase-local",
@@ -1544,7 +1544,7 @@
       "name": "Polvo de envase · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: polvo de envase. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-huellaenmetal-local",
@@ -1579,7 +1579,7 @@
       "name": "Huella en metal · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: huella en metal. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-brillodeplastico-local",
@@ -1614,7 +1614,7 @@
       "name": "Brillo de plástico · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: brillo de plástico. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchaenmesa-local",
@@ -1649,7 +1649,7 @@
       "name": "Mancha en mesa · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: mancha en mesa. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-arrugadefondo-local",
@@ -1684,7 +1684,7 @@
       "name": "Arruga de fondo · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: arruga de fondo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejodevitrina-local",
@@ -1719,7 +1719,7 @@
       "name": "Reflejo de vitrina · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: reflejo de vitrina. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-colordelsoporte-local",
@@ -1754,7 +1754,7 @@
       "name": "Color del soporte · Auditoria",
       "cat": "Fotografía de producto",
       "prompt": "Encargo: color del soporte. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Conserva forma real y etiquetas. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-fondoderetratodeperro-local",
@@ -1789,7 +1789,7 @@
       "name": "Fondo de retrato de perro · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: fondo de retrato de perro. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-fondoderetratodegato-local",
@@ -1824,7 +1824,7 @@
       "name": "Fondo de retrato de gato · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: fondo de retrato de gato. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-collarvisible-local",
@@ -1859,7 +1859,7 @@
       "name": "Collar visible · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: collar visible. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-correavisible-local",
@@ -1894,7 +1894,7 @@
       "name": "Correa visible · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: correa visible. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pelusademanta-local",
@@ -1929,7 +1929,7 @@
       "name": "Pelusa de manta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pelusa de manta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchaensuelo-local",
@@ -1964,7 +1964,7 @@
       "name": "Mancha en suelo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha en suelo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejoenplaca-local",
@@ -1999,7 +1999,7 @@
       "name": "Reflejo en placa · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: reflejo en placa. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-objetodistractorcercano-local",
@@ -2034,7 +2034,7 @@
       "name": "Objeto distractor cercano · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: objeto distractor cercano. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-sombradecuidador-local",
@@ -2069,7 +2069,7 @@
       "name": "Sombra de cuidador · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: sombra de cuidador. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-brillodeventanajuntoamascota-local",
@@ -2104,7 +2104,7 @@
       "name": "Brillo de ventana junto a mascota · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: brillo de ventana junto a mascota. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No alteres especies ni marcas de pelaje. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-espaciadodetitulo-local",
@@ -2139,7 +2139,7 @@
       "name": "Espaciado de título · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: espaciado de título. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-alineaciondesubtitulo-local",
@@ -2174,7 +2174,7 @@
       "name": "Alineación de subtítulo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: alineación de subtítulo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-colordeunicono-local",
@@ -2209,7 +2209,7 @@
       "name": "Color de un icono · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: color de un icono. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-contrastedetexto-local",
@@ -2244,7 +2244,7 @@
       "name": "Contraste de texto · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: contraste de texto. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-bordedetarjeta-local",
@@ -2279,7 +2279,7 @@
       "name": "Borde de tarjeta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: borde de tarjeta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-fondodebanner-local",
@@ -2314,7 +2314,7 @@
       "name": "Fondo de banner · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: fondo de banner. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-posiciondeetiqueta-local",
@@ -2349,7 +2349,7 @@
       "name": "Posición de etiqueta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: posición de etiqueta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-alturadeseparador-local",
@@ -2384,7 +2384,7 @@
       "name": "Altura de separador · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: altura de separador. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-tamanodesimbolo-local",
@@ -2419,7 +2419,7 @@
       "name": "Tamaño de símbolo · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: tamaño de símbolo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-marcodeimagen-local",
@@ -2454,7 +2454,7 @@
       "name": "Marco de imagen · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: marco de imagen. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Respeta textos y logotipos aportados. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pequenagrietadeceramica-local",
@@ -2489,7 +2489,7 @@
       "name": "Pequeña grieta de cerámica · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pequeña grieta de cerámica. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchaenmadera-local",
@@ -2524,7 +2524,7 @@
       "name": "Mancha en madera · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha en madera. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejoenvidrio-local",
@@ -2559,7 +2559,7 @@
       "name": "Reflejo en vidrio · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: reflejo en vidrio. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-desgastedepintura-local",
@@ -2594,7 +2594,7 @@
       "name": "Desgaste de pintura · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: desgaste de pintura. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-rasgunodeplastico-local",
@@ -2629,7 +2629,7 @@
       "name": "Rasguño de plástico · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: rasguño de plástico. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-polvodeestante-local",
@@ -2664,7 +2664,7 @@
       "name": "Polvo de estante · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: polvo de estante. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-arrugadepapel-local",
@@ -2699,7 +2699,7 @@
       "name": "Arruga de papel · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: arruga de papel. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-plieguedecarton-local",
@@ -2734,7 +2734,7 @@
       "name": "Pliegue de cartón · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pliegue de cartón. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchadetejido-local",
@@ -2769,7 +2769,7 @@
       "name": "Mancha de tejido · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: mancha de tejido. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-tonodesuperficiemetalica-local",
@@ -2804,7 +2804,7 @@
       "name": "Tono de superficie metálica · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: tono de superficie metálica. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Preserva textura natural sin inventar dimensiones. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cielosobrepaisaje-local",
@@ -2839,7 +2839,7 @@
       "name": "Cielo sobre paisaje · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: cielo sobre paisaje. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-objetoenhorizonte-local",
@@ -2874,7 +2874,7 @@
       "name": "Objeto en horizonte · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: objeto en horizonte. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-cableenfondo-local",
@@ -2909,7 +2909,7 @@
       "name": "Cable en fondo · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: cable en fondo. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-reflejodeescaparate-local",
@@ -2944,7 +2944,7 @@
       "name": "Reflejo de escaparate · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: reflejo de escaparate. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-papelenacera-local",
@@ -2979,7 +2979,7 @@
       "name": "Papel en acera · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: papel en acera. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-sombradeposte-local",
@@ -3014,7 +3014,7 @@
       "name": "Sombra de poste · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: sombra de poste. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-manchadesensor-local",
@@ -3049,7 +3049,7 @@
       "name": "Mancha de sensor · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: mancha de sensor. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-excesodeneblina-local",
@@ -3084,7 +3084,7 @@
       "name": "Exceso de neblina · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: exceso de neblina. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-brilloenagua-local",
@@ -3119,7 +3119,7 @@
       "name": "Brillo en agua · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: brillo en agua. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-distractorenmargen-local",
@@ -3154,7 +3154,7 @@
       "name": "Distractor en margen · Auditoria",
       "cat": "Edición y restauración",
       "prompt": "Encargo: distractor en margen. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. No presentes una composición editada como evidencia documental. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-bordederecorte-local",
@@ -3189,7 +3189,7 @@
       "name": "Borde de recorte · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: borde de recorte. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-zonadedesenfoque-local",
@@ -3224,7 +3224,7 @@
       "name": "Zona de desenfoque · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: zona de desenfoque. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-transiciondemascara-local",
@@ -3259,7 +3259,7 @@
       "name": "Transición de máscara · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: transición de máscara. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-contornodesilueta-local",
@@ -3294,7 +3294,7 @@
       "name": "Contorno de silueta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: contorno de silueta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-detalledetextura-local",
@@ -3329,7 +3329,7 @@
       "name": "Detalle de textura · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: detalle de textura. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-areasobreexpuesta-local",
@@ -3364,7 +3364,7 @@
       "name": "Área sobreexpuesta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: área sobreexpuesta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-areasubexpuesta-local",
@@ -3399,7 +3399,7 @@
       "name": "Área subexpuesta · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: área subexpuesta. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-dominantedecolorlocal-local",
@@ -3434,7 +3434,7 @@
       "name": "Dominante de color local · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: dominante de color local. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-separaciondeplanos-local",
@@ -3469,7 +3469,7 @@
       "name": "Separación de planos · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: separación de planos. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     },
     {
       "id": "nxu-precision-edit-pequenoelementoduplicado-local",
@@ -3504,7 +3504,7 @@
       "name": "Pequeño elemento duplicado · Auditoria",
       "cat": "Edición de precisión",
       "prompt": "Encargo: pequeño elemento duplicado. Compara antes y después y señala cambios no deseados; devuelve un prompt correctivo que limite la edición a la zona objetivo. Mantén límites, márgenes y formato del lienzo. No modifiques documentos oficiales, pruebas ni imágenes íntimas sin autorización. La edición generativa no garantiza preservación exacta de píxeles; verifica visualmente el resultado.",
-      "promptType": "image_edit"
+      "promptType": "text"
     }
   ]
 }

@@ -32,7 +32,7 @@
       "name": "Mapa visual · biblioteca encantada",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: biblioteca encantada. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasybibliotecaencantadaminiatura",
@@ -67,7 +67,7 @@
       "name": "Mapa visual · ciudad sobre nubes",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: ciudad sobre nubes. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasyciudadsobrenubesminiatura",
@@ -102,7 +102,7 @@
       "name": "Mapa visual · bosque de cristales",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: bosque de cristales. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasybosquedecristalesminiatura",
@@ -137,7 +137,7 @@
       "name": "Mapa visual · castillo sumergido",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: castillo sumergido. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasycastillosumergidominiatura",
@@ -172,7 +172,7 @@
       "name": "Mapa visual · mercado de alquimistas",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: mercado de alquimistas. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasymercadodealquimistasminiatura",
@@ -207,7 +207,7 @@
       "name": "Mapa visual · puente de raíces gigantes",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: puente de raíces gigantes. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasypuentederaicesgigantesminiatura",
@@ -242,7 +242,7 @@
       "name": "Mapa visual · templo lunar",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: templo lunar. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasytemplolunarminiatura",
@@ -277,7 +277,7 @@
       "name": "Mapa visual · refugio de dragones",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: refugio de dragones. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasyrefugiodedragonesminiatura",
@@ -312,7 +312,7 @@
       "name": "Mapa visual · portal de piedra",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: portal de piedra. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasyportaldepiedraminiatura",
@@ -347,7 +347,7 @@
       "name": "Mapa visual · observatorio de hechiceros",
       "cat": "Fantasía e historia",
       "prompt": "Objetivo: observatorio de hechiceros. Representa el lugar como mapa ilustrado con rutas, entradas y referencias visuales, sin inventar texto. Si hay referencia, respeta sus rasgos y elementos no solicitados. Evita artefactos y marcas de agua.",
-      "promptType": "image"
+      "promptType": "graphic_design"
     },
     {
       "id": "nxcreativeimagesfantasyobservatoriodehechicerosminiatura",

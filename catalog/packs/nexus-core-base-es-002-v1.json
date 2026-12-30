@@ -235,7 +235,7 @@
       "name": "Ilustración anime",
       "cat": "Ilustración y arte digital",
       "prompt": "Crea o transforma la imagen utilizando la referencia o descripción proporcionada. Objetivo: Ilustración anime. Tratamiento visual: Contornos definidos y color de animación. Conserva los elementos esenciales de la referencia salvo cambios explícitos. Cuida la composición, la coherencia de la perspectiva y los detalles del efecto. Evita texto, marcas o elementos no solicitados. Entrega una imagen de referencia, no un archivo técnico editable.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "chibiart",
@@ -606,7 +606,7 @@
       "name": "Portada de Reel",
       "cat": "Redes sociales y negocios",
       "prompt": "Diseña una referencia visual a partir de la descripción, texto o imágenes proporcionadas. Objetivo: Portada de Reel. Tratamiento: Portada vertical con texto centrado en zona segura. Mantén los datos, marcas y textos aportados; no inventes precios, cifras, testimonios ni credenciales. Prioriza jerarquía, contraste y legibilidad. El resultado es una maqueta visual; comprueba las medidas y requisitos antes de producir o publicar.",
-      "promptType": "video"
+      "promptType": "graphic_design"
     },
     {
       "id": "youtubethumb",
@@ -718,7 +718,7 @@
       "name": "Caso de estudio visual",
       "cat": "Redes sociales y negocios",
       "prompt": "Diseña una referencia visual a partir de la descripción, texto o imágenes proporcionadas. Objetivo: Caso de estudio visual. Tratamiento: Resumen de resultados proporcionados, sin inventar métricas. Mantén los datos, marcas y textos aportados; no inventes precios, cifras, testimonios ni credenciales. Prioriza jerarquía, contraste y legibilidad. El resultado es una maqueta visual; comprueba las medidas y requisitos antes de producir o publicar.",
-      "promptType": "text"
+      "promptType": "image"
     },
     {
       "id": "posterbiz",
@@ -823,7 +823,7 @@
       "name": "Animación 3D expresiva",
       "cat": "Arte y personajes",
       "prompt": "Crea o transforma la imagen utilizando la referencia o descripción proporcionada. Objetivo: Animación 3D expresiva. Tratamiento visual: Personaje estilizado con expresividad y luz de película animada. Conserva los elementos esenciales de la referencia salvo cambios explícitos. Cuida la composición, la coherencia de la perspectiva y los detalles del efecto. Evita texto, marcas o elementos no solicitados. Entrega una imagen de referencia, no un archivo técnico editable.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "noir",
@@ -2090,7 +2090,7 @@
       "name": "Mirada hacia atrás",
       "cat": "Retratos y selfis",
       "prompt": "Utiliza la imagen de referencia o la descripción del usuario. Coloca al sujeto mirando hacia la cámara mientras gira la cabeza hacia atrás, con hombros y torso orientados en otra dirección. Mantén una torsión corporal cómoda y natural. Conserva la identidad y los rasgos de las personas de referencia, si aparecen, salvo cambios expresamente solicitados. Cuida la coherencia visual.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "overtheshoulder",
@@ -2104,7 +2104,7 @@
       "name": "Pose con manos en los bolsillos",
       "cat": "Retratos y selfis",
       "prompt": "Utiliza la imagen de referencia o la descripción del usuario. Crea una pose casual de pie, manos dentro de los bolsillos de la prenda, hombros relajados y peso equilibrado. Si la ropa de referencia no tiene bolsillos, solicita aclaración o adapta la pose sin inventar bolsillos visibles. Conserva la identidad y los rasgos de las personas de referencia, si aparecen, salvo cambios expresamente solicitados. Cuida la coherencia visual.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "topdown",
@@ -2146,7 +2146,7 @@
       "name": "Selfie con flash directo",
       "cat": "Retratos y selfis",
       "prompt": "Utiliza la imagen de referencia o la descripción del usuario. Simula una selfie nocturna con flash frontal, sombras marcadas, contraste entre sujeto y fondo y reflejos controlados. Mantén la piel y rasgos naturales. Conserva la identidad y los rasgos de las personas de referencia, si aparecen, salvo cambios expresamente solicitados. Cuida la coherencia visual.",
-      "promptType": "image"
+      "promptType": "pending_review"
     },
     {
       "id": "motionblur",

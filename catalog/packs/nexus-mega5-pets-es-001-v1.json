@@ -711,350 +711,350 @@
       "name": "Animación 3d · astronauta · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: astronauta. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonastronautvertical",
       "name": "Animación 3d · astronauta · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: astronauta. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonastronautsquare",
       "name": "Animación 3d · astronauta · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: astronauta. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonastronautdetail",
       "name": "Animación 3d · astronauta · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: astronauta. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonastronautsequence",
       "name": "Animación 3d · astronauta · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: astronauta. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonchefwide",
       "name": "Animación 3d · cocinero · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: cocinero. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonchefvertical",
       "name": "Animación 3d · cocinero · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: cocinero. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonchefsquare",
       "name": "Animación 3d · cocinero · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: cocinero. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonchefdetail",
       "name": "Animación 3d · cocinero · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: cocinero. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonchefsequence",
       "name": "Animación 3d · cocinero · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: cocinero. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonexplorerwide",
       "name": "Animación 3d · explorador · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: explorador. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonexplorervertical",
       "name": "Animación 3d · explorador · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: explorador. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonexplorersquare",
       "name": "Animación 3d · explorador · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: explorador. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonexplorerdetail",
       "name": "Animación 3d · explorador · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: explorador. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonexplorersequence",
       "name": "Animación 3d · explorador · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: explorador. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoondetectivewide",
       "name": "Animación 3d · detective · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: detective. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoondetectivevertical",
       "name": "Animación 3d · detective · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: detective. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoondetectivesquare",
       "name": "Animación 3d · detective · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: detective. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoondetectivedetail",
       "name": "Animación 3d · detective · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: detective. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoondetectivesequence",
       "name": "Animación 3d · detective · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: detective. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoongardenerwide",
       "name": "Animación 3d · jardinero · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: jardinero. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoongardenervertical",
       "name": "Animación 3d · jardinero · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: jardinero. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoongardenersquare",
       "name": "Animación 3d · jardinero · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: jardinero. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoongardenerdetail",
       "name": "Animación 3d · jardinero · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: jardinero. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoongardenersequence",
       "name": "Animación 3d · jardinero · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: jardinero. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonpilotwide",
       "name": "Animación 3d · piloto · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: piloto. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonpilotvertical",
       "name": "Animación 3d · piloto · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: piloto. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonpilotsquare",
       "name": "Animación 3d · piloto · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: piloto. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonpilotdetail",
       "name": "Animación 3d · piloto · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: piloto. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonpilotsequence",
       "name": "Animación 3d · piloto · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: piloto. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonartistwide",
       "name": "Animación 3d · artista · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: artista. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonartistvertical",
       "name": "Animación 3d · artista · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: artista. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonartistsquare",
       "name": "Animación 3d · artista · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: artista. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonartistdetail",
       "name": "Animación 3d · artista · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: artista. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonartistsequence",
       "name": "Animación 3d · artista · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: artista. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonsailorwide",
       "name": "Animación 3d · marinero · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: marinero. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonsailorvertical",
       "name": "Animación 3d · marinero · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: marinero. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonsailorsquare",
       "name": "Animación 3d · marinero · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: marinero. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonsailordetail",
       "name": "Animación 3d · marinero · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: marinero. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonsailorsequence",
       "name": "Animación 3d · marinero · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: marinero. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonmusicianwide",
       "name": "Animación 3d · músico · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: músico. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonmusicianvertical",
       "name": "Animación 3d · músico · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: músico. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonmusiciansquare",
       "name": "Animación 3d · músico · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: músico. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonmusiciandetail",
       "name": "Animación 3d · músico · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: músico. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonmusiciansequence",
       "name": "Animación 3d · músico · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: músico. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonscientistwide",
       "name": "Animación 3d · científico · panorámico",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: científico. Formato 16:9, lectura espacial amplia y sujeto claramente localizado. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonscientistvertical",
       "name": "Animación 3d · científico · vertical",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: científico. Formato 9:16, jerarquía vertical y márgenes seguros. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonscientistsquare",
       "name": "Animación 3d · científico · cuadrado",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: científico. Formato 1:1, composición equilibrada y foco central. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonscientistdetail",
       "name": "Animación 3d · científico · detalle",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: científico. Encuadre cerrado sobre el mecanismo visual, sin perder su legibilidad. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetstoonscientistsequence",
       "name": "Animación 3d · científico · secuencia",
       "cat": "Pet Studio · Mascotas",
       "prompt": "Usa formas expresivas y sombreado suave. Contexto: científico. Presenta tres paneles coherentes que expliquen el resultado, sin texto añadido. Si hay foto de mascota, conserva patrón de pelaje, hocico, orejas y proporciones reconocibles. Integra el rol mediante accesorios seguros y legibles.",
-      "promptType": "video"
+      "promptType": "image"
     },
     {
       "id": "elitepetspaperastronautwide",
