@@ -1,0 +1,81 @@
+{
+  "catalogVersion": "1.0.0",
+  "appCompatibilityMin": "6.20.0",
+  "appVersionAtRelease": "6.23.0",
+  "releasedAt": "2026-12-30T16:26:48.612Z",
+  "manifestSha256": "c5bb8b6dd8b0602f261c82eb8e9f522f6ce41fd5b773ebe484ead30d0a90d503",
+  "totalCollections": 145,
+  "totalPrompts": 48132,
+  "templatesCount": 8,
+  "consolidationSummary": {
+    "removedDuplicateFile": "already removed",
+    "pv58StarterVerifiedDuplicateOf": "nexus-starter-es-001-v1.json (100/100 exact match)",
+    "coreBaseMigrated": [
+      {
+        "id": "nexus-core-base-es-001",
+        "count": 500,
+        "file": "nexus-core-base-es-001-v1.json"
+      },
+      {
+        "id": "nexus-core-base-es-002",
+        "count": 500,
+        "file": "nexus-core-base-es-002-v1.json"
+      },
+      {
+        "id": "nexus-core-base-es-003",
+        "count": 500,
+        "file": "nexus-core-base-es-003-v1.json"
+      },
+      {
+        "id": "nexus-core-base-es-004",
+        "count": 425,
+        "file": "nexus-core-base-es-004-v1.json"
+      }
+    ],
+    "universalizedTotal": 335,
+    "universalizedPacks": [
+      {
+        "id": "nexus-creative-images-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 5
+      },
+      {
+        "id": "nexus-expansion-pets-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 100
+      },
+      {
+        "id": "nexus-mega3-pet-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 150
+      },
+      {
+        "id": "nexus-mega4-pets-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 50
+      },
+      {
+        "id": "nexus-pet-ultimate-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 25
+      },
+      {
+        "id": "nexus-photography-pro-es-001",
+        "fromVersion": 1,
+        "toVersion": 2,
+        "totalPrompts": 500,
+        "universalized": 5
+      }
+    ]
+  }
+}

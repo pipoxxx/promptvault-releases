@@ -1,0 +1,65 @@
+{
+  "schema": "promptvault-templates-v1",
+  "catalogVersion": "1.0.0",
+  "updatedAt": "2026-12-30T16:26:48.612Z",
+  "source": "promptvault-android/index.html#templatePresets",
+  "count": 8,
+  "templates": [
+    {
+      "id": "preset-portrait",
+      "name": "Retrato profesional",
+      "cat": "Retratos",
+      "body": "Crea un retrato fotográfico de {{personaje}} con vestimenta {{vestimenta}}, fondo {{fondo}} e iluminación {{iluminacion}}. Usa encuadre {{encuadre}}. Conserva los rasgos reconocibles de la referencia y evita filtros de belleza.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-cinema",
+      "name": "Escena cinematográfica",
+      "cat": "Cine",
+      "body": "Crea una escena cinematográfica de {{personaje}} en {{lugar}}, realizando {{accion}}. Usa ambiente {{ambiente}}, iluminación {{iluminacion}} y formato {{formato}}. Mantén composición coherente y anatomía natural.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-product",
+      "name": "Fotografía de producto",
+      "cat": "Publicidad",
+      "body": "Crea una fotografía comercial de {{producto}} sobre {{fondo}}, con iluminación {{iluminacion}} y estilo {{estilo}}. Conserva forma, proporciones, logotipo y detalles reales de la referencia. Formato {{formato}}. No añadas texto ni marcas inventadas.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-keychain",
+      "name": "Llavero multicolor",
+      "cat": "Impresión 3D",
+      "body": "Convierte {{diseno}} en un diseño gráfico frontal, plano y limpio, preparado para vectorización. Utiliza únicamente {{colores}} como colores sólidos, sin degradados, texturas ni sombras. Contornos nítidos, formas cerradas, fondo transparente y detalles legibles. Conserva los textos y proporciones de la referencia. Entrega una imagen PNG, no un modelo 3D.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-figure",
+      "name": "Figura coleccionable",
+      "cat": "Impresión 3D",
+      "body": "Representa {{personaje}} como una figura coleccionable de estilo {{estilo}}, en pose {{postura}}, con acabado {{material}} y base {{base}}. Presenta una vista frontal completa, proporciones coherentes y detalles adecuados como referencia visual para modelado 3D. No entregues la imagen como si fuera un archivo imprimible.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-poster",
+      "name": "Cartel personalizado",
+      "cat": "Diseño",
+      "body": "Diseña un cartel sobre {{tema}} con el título exacto «{{titulo}}», estilo {{estilo}}, paleta {{colores}} y formato {{formato}}. Prioriza jerarquía visual, legibilidad y composición equilibrada. No inventes datos ni texto adicional.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-pet",
+      "name": "Retrato de mascota",
+      "cat": "Mascotas",
+      "body": "Crea un retrato de {{mascota}} en {{escenario}}, estilo {{estilo}} e iluminación {{iluminacion}}. Conserva sus rasgos, marcas del pelaje y proporciones reconocibles. Formato {{formato}}.",
+      "sourceId": null
+    },
+    {
+      "id": "preset-card",
+      "name": "Tarjeta personalizada",
+      "cat": "Celebraciones",
+      "body": "Diseña una tarjeta de {{ocasion}} con el mensaje exacto «{{mensaje}}», protagonizada por {{personaje}}, estilo {{estilo}} y colores {{colores}}. Mantén una composición clara, el texto legible y los rasgos de la imagen de referencia.",
+      "sourceId": null
+    }
+  ]
+}
