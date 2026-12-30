@@ -3,7 +3,7 @@
   "appCompatibilityMin": "6.20.0",
   "appVersionAtRelease": "6.23.0",
   "releasedAt": "2026-12-30T16:26:48.612Z",
-  "manifestSha256": "c5bb8b6dd8b0602f261c82eb8e9f522f6ce41fd5b773ebe484ead30d0a90d503",
+  "manifestSha256": "f86ea53b6e76fb5cd4a36c85ac0925f5bb1529917cbd9c99776e129849ddfd04",
   "totalCollections": 145,
   "totalPrompts": 48132,
   "templatesCount": 8,
@@ -77,5 +77,21 @@
         "universalized": 5
       }
     ]
-  }
+  },
+  "updatedAt": "2026-12-30T16:37:25.985Z",
+  "promptTypesDistribution": {
+    "image": 29539,
+    "image_edit": 4165,
+    "video": 2256,
+    "video_edit": 0,
+    "audio": 9,
+    "text": 903,
+    "3d": 6883,
+    "code": 111,
+    "presentation": 3,
+    "graphic_design": 2352,
+    "multimodal": 777,
+    "review_needed": 1134
+  },
+  "promptTypesReviewNeeded": 1134
 }

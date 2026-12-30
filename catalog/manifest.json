@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-catalog-v1",
   "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-30T16:26:48.612Z",
+  "updatedAt": "2026-12-30T16:37:25.985Z",
   "downloadBaseUrl": "https://raw.githubusercontent.com/pipoxxx/promptvault-releases/main/catalog/",
   "totalCollections": 145,
   "totalPrompts": 48132,
@@ -78,8 +78,8 @@
       "name": "Mascotas creativas · 31 en español",
       "version": 3,
       "count": 31,
-      "size": 15151,
-      "sha256": "85b26e42de025f7f6c0964bba286ee808769e888bf04e68a5b1e6a93d2be8f1f",
+      "size": 16075,
+      "sha256": "b91a8cac2df7fe696a21f06a6f07ecbf9496af577135a070d12f1511c932fb67",
       "theme": "animals",
       "categories": [
         "Anime y estilos artísticos",
@@ -101,106 +101,133 @@
         "Personas y mascotas",
         "Publicidad y mascotas"
       ],
-      "source": "Colección original de prompts en español"
+      "source": "Colección original de prompts en español",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-3d-bambu-slicer-lab-es-001",
       "name": "Nexus 3D Bambu Studio Expert Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94359,
-      "sha256": "a4b8740c5d22589c4b7e636a0b6d466a6a8ddcddb5c32229b31bf885038a1832",
+      "size": 96960,
+      "sha256": "ee83fff7bb431b4dd95ed09cd2d3c6f9ce2fffc6c0f6ebbb51f3eb23b3af0e47",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-bust-portrait-lab-es-001",
       "name": "Nexus 3D Bust & Portrait Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94736,
-      "sha256": "f876b111c82fd5dad4322a904c6abd655e0f4b6591024d542dd4da82e6133433",
+      "size": 97337,
+      "sha256": "4e44005fb21a7d656dcbb593a6472532660d1fad9201e280a80741e3d2cde4e7",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-fabrication-es-001",
       "name": "Nexus 3D Fabrication & Print Engineering",
       "version": 1,
       "count": 40,
-      "size": 26718,
-      "sha256": "e58fae7c86bc39d928d805bb3a6a721eb9534a5f1c1ad28af871d46c26122829",
+      "size": 27758,
+      "sha256": "0c79f937cb3195b9958e4f728b525d2a96198b2529d92d712a78830993516f1c",
       "theme": "3d",
       "categories": [
         "Ingeniería de impresión 3D"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-figures-collectibles-es-001",
       "name": "Nexus 3D Figures & Collectibles · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 20285,
-      "sha256": "783d4bc9a9740e41293b4f8837b112beee67027b889486e5b8b0e3b973c5e1b7",
+      "size": 21325,
+      "sha256": "018acec12747d700d45d4a59f6d07ef2bd5336930020d4ae3c494f81ce3fd74b",
       "theme": "3d",
       "categories": [
         "Figuras 3D y coleccionables"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-functional-accessories-lab-es-001",
       "name": "Nexus 3D Functional Accessories Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 97552,
-      "sha256": "35722825f62789845b206cfcd002180cee5e4beb2bfdc209dd7cfa3160a16955",
+      "size": 100153,
+      "sha256": "38d7d39c197471cc33ab9c493ee7587162db265d9772cbabd57fc5d97da6338c",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-keychain-lab-es-001",
       "name": "Nexus 3D Keychain Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 93604,
-      "sha256": "1c5d273b812404083495acaaed3a925121fa4fd8c760fbcbdaa40951ab981bbd",
+      "size": 96205,
+      "sha256": "e9432c7345755a4cab5eb45e8822e8cf1c888aad022dbdedbbc43a33a4c6a2f6",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-lithophane-photo-lab-es-001",
       "name": "Nexus 3D Lithophane & Photo Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94842,
-      "sha256": "df35fdf9914610fc738d3df6ce95a5d0c411b65717e91f999c9d0a3c6bfff821",
+      "size": 97443,
+      "sha256": "84b913a2e4365c4eb092953ccc2d54e82a17b1144c3c46c5357f6dc61e29d25b",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-maker-es-001",
       "name": "Nexus 3D Maker Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 262757,
-      "sha256": "6ebb5350660a7224d9603dffc8a8d247381f024a51134f0c6a8ebae982dd073c",
+      "size": 296790,
+      "sha256": "342e648330da611626e011c2b09a21c1892d9c68d78311548d668e6f49467794",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo",
@@ -210,158 +237,194 @@
         "Manualidades y técnicas",
         "Visualización técnica"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-mechanical-design-lab-es-001",
       "name": "Nexus 3D Mechanical Design Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94642,
-      "sha256": "93247e42b6e5c61093b1b933cde5a1ba03015fdc11d8047fcfe0ded2d4b8ff09",
+      "size": 97243,
+      "sha256": "c9894bd59733aa5eaa2a6a9a638d47ba06ecf03e8dd5b12ef4aeb1bfb93bbb08",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-miniatures-diorama-lab-es-001",
       "name": "Nexus 3D Miniatures & Diorama Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94506,
-      "sha256": "617f2ec178e91308843577f18e17c39d5683d0b0352d7efabe4e69d4e5ad57ac",
+      "size": 97107,
+      "sha256": "2d63b6430eee83377ce7a403a52993617866ed46fe63c5d1e0ae4ac907a58924",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-multicolor-ams-lab-es-001",
       "name": "Nexus 3D Multicolor & AMS Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94858,
-      "sha256": "209a3da5e9769abd36eb09b0cb453bc7d32c0f6eec0e4f2105e132b340f12324",
+      "size": 97459,
+      "sha256": "33eef80763270286ca64e04478466a2e824956341ea3a7e285d5efc5a3b9b96c",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-pet-sculpture-lab-es-001",
       "name": "Nexus 3D Pet Sculpture Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 95974,
-      "sha256": "4f8a21368d067ff1934dc53c30767e4f37a7f39d1cb1aedd69cc8281aad787ec",
+      "size": 98575,
+      "sha256": "2658a3de160c021757111de928bc2cfa3adc76356177374fa6a6233450dbdb61",
       "theme": "animals",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-production-engineering-lab-v3-es-001",
       "name": "Nexus 3D Production Engineering Lab V3 · Acabado, control y fabricación",
       "version": 3,
       "count": 64,
-      "size": 99465,
-      "sha256": "3f7d75c3d247ef65b8057c2f40be91d071fd658fec455d861b1a4869fd820c2b",
+      "size": 101130,
+      "sha256": "ad49f7de92e451ce28d889ca2648a7af4b1397afbb85b49090e8f56208c518e4",
       "theme": "3d",
       "categories": [
         "Impresión 3D · Producción y control de calidad"
       ],
-      "source": "Colección original especializada en producción FDM, acabados, ensamblaje y control de calidad."
+      "source": "Colección original especializada en producción FDM, acabados, ensamblaje y control de calidad.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-professional-lab-es-001",
       "name": "Nexus 3D Professional Lab · Modelado, STL, 3MF y laminado",
       "version": 1,
       "count": 60,
-      "size": 74728,
-      "sha256": "955fd37276d4beb82694aeae4d4e240c26d34e12b264496fb689a96dfc3784c2",
+      "size": 76289,
+      "sha256": "b4df58744b9bf344108b15b564d147f387ef5d89587e43f5472a48539c692357",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Colección original especializada para PromptVault Nexus."
+      "source": "Colección original especializada para PromptVault Nexus.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-professional-lab-v2-es-001",
       "name": "Nexus 3D Professional Lab V2 · Ingeniería, modelado y fabricación",
       "version": 2,
       "count": 63,
-      "size": 92266,
-      "sha256": "124ef829e9ed4fcf16b8abbfd78666b47267114b2fc9e0d143f235529a759763",
+      "size": 93905,
+      "sha256": "7690a66ca2424fd9003bb60f23171ba4d2549db0870c9a704d5f249c94c5bdbc",
       "theme": "3d",
       "categories": [
         "Impresión 3D profesional"
       ],
-      "source": "Colección técnica original V2 para fabricación aditiva FDM."
+      "source": "Colección técnica original V2 para fabricación aditiva FDM.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-reverse-engineering-lab-es-001",
       "name": "Nexus 3D Scan-to-CAD & Reverse Engineering Lab · Escaneo, CAD y reconstrucción",
       "version": 1,
       "count": 10,
-      "size": 9308,
-      "sha256": "555dbae3b5415f9d2ae75eb4246018e4956bf29a5c2b0b452d8b75438021e967",
+      "size": 9569,
+      "sha256": "4f2f839ebbbd15b9339c90682dcf85e07a09321684f0b59ad93bc57d5c8e9f8e",
       "theme": "3d",
       "categories": [
         "Impresión 3D · Escaneo e ingeniería inversa"
       ],
-      "source": "Colección original PIPOX.LAB · workflows de escaneo, ingeniería inversa y fabricación aditiva"
+      "source": "Colección original PIPOX.LAB · workflows de escaneo, ingeniería inversa y fabricación aditiva",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-statue-sculpture-lab-es-001",
       "name": "Nexus 3D Statue & Sculpture Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 94202,
-      "sha256": "ef07e10bd50e825fde8e64852933ae0c64ced7f441956f9ed372cece4e930421",
+      "size": 96803,
+      "sha256": "932b20d1628053f4c8b3994959c269b094dbc945a22701d502e11f5d76d98d6d",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-stl-3mf-engineering-lab-es-001",
       "name": "Nexus 3D STL & 3MF Engineering Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 97008,
-      "sha256": "95212bbe3314505411fb50e95943e53b3299c8407f7e995f23e4b963d25c99f9",
+      "size": 99609,
+      "sha256": "5a44bd0f1e6f930aff838e23830c185d2f04959bfb02b096bdbf0a6623c370b4",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-3d-vinyl-figure-lab-es-001",
       "name": "Nexus 3D Vinyl Figure Lab · 100 comandos",
       "version": 1,
       "count": 100,
-      "size": 95652,
-      "sha256": "d9d9984fb4061ce34b1f019f40da015620a7fd2c873d1194c0989cb53c1c0c03",
+      "size": 98253,
+      "sha256": "e7d84a3546932e34f75e4f5f6d2eeb5125fd55523f1a5929cb852cfe99ed4182",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "NEXUS 3D PRINT LAB"
+      "source": "NEXUS 3D PRINT LAB",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-adventure-story-universe-es-001",
       "name": "Nexus Adventure Story Universe · Historias e historietas para humanos y mascotas",
       "version": 1,
       "count": 50,
-      "size": 116170,
-      "sha256": "bae71f024b3f0a49d058c53388f59e77ee0fd5a7fa34116ad1f067a3d95b34d9",
+      "size": 117720,
+      "sha256": "f00f56491340b931864860d448f082bbd0e1cc61eec7584a5e1b4fc612cd114d",
       "theme": "illustration",
       "categories": [
         "Nexus Adventure Story Universe · Adventure Design",
@@ -370,28 +433,35 @@
         "Nexus Adventure Story Universe · Production and Continuity",
         "Nexus Adventure Story Universe · Story and Chapters"
       ],
-      "source": "Colección original para crear aventuras ficticias, historias por capítulos e historietas ilustradas protagonizadas por humanos, animales o grupos mixtos, con continuidad individual de identidad y estilos visuales seleccionables."
+      "source": "Colección original para crear aventuras ficticias, historias por capítulos e historietas ilustradas protagonizadas por humanos, animales o grupos mixtos, con continuidad individual de identidad y estilos visuales seleccionables.",
+      "promptTypes": [
+        "multimodal",
+        "video"
+      ]
     },
     {
       "id": "nexus-advertising-marketing-es-001",
       "name": "Nexus Advertising & Marketing Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 20736,
-      "sha256": "7350e01f8c1e2279e98466e454e622231e26e8b190fabb29240f051651375567",
+      "size": 22096,
+      "sha256": "1973d917b8258bd7fc82d3da458533d4982a199645c6ee80372c4093943b894c",
       "theme": "marketing",
       "categories": [
         "Publicidad y marketing"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "multimodal"
+      ]
     },
     {
       "id": "nexus-ai-productivity-es-001",
       "name": "Nexus AI Productivity · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 264499,
-      "sha256": "7d398c2e23df04aa5b36379545004dd974a1fc106ca519fb1f30327493a5c234",
+      "size": 299532,
+      "sha256": "88fd7e3299ac0fb0511f946dd6123d49e5b657314cbca000e024017369413455",
       "theme": "other",
       "categories": [
         "Análisis de datos",
@@ -403,119 +473,151 @@
         "Prompt Engineering",
         "Redes sociales y negocios"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "code",
+        "text"
+      ]
     },
     {
       "id": "nexus-ai-workflow-studio-es-001",
       "name": "Nexus AI Workflow Studio · Productividad y asistentes",
       "version": 1,
       "count": 30,
-      "size": 47791,
-      "sha256": "a79a03041a71373b6cb24b9fa4adf98eac5f87e1d468c11669a35d1cd8f3dd3c",
+      "size": 48845,
+      "sha256": "8b323126931d84fdc8031508797d91c20fef0a19fba539bb039f70d5b5ebc088",
       "theme": "other",
       "categories": [
         "IA y productividad"
       ],
-      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores."
+      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
+      "promptTypes": [
+        "multimodal",
+        "review_needed",
+        "text"
+      ]
     },
     {
       "id": "nexus-anime-art-styles-es-001",
       "name": "Nexus Anime & Artistic Styles · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 19306,
-      "sha256": "b0e37f4dfa13f28e91d8c16adb9f91f6e9fd5dc621bd5ccd409faced691dcef0",
+      "size": 20502,
+      "sha256": "c321f84e7bbb6dc5203dbd6487392b9d23c922dc4bc482e166abea5e07a1b4ec",
       "theme": "illustration",
       "categories": [
         "Anime y estilos artísticos"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-architecture-design-es-001",
       "name": "Nexus Architecture & Design Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 21094,
-      "sha256": "71c8e5a3dc716038625e2cbddbbcdde3e7c4ae76bd991e8d23936d50f50a270f",
+      "size": 22254,
+      "sha256": "b60a849c95a50aae00db2ed67d1c1b61a1e147d55a7746b135ee950db3e3cfdc",
       "theme": "other",
       "categories": [
         "Arquitectura y diseño"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-architecture-interior-ai-es-001",
       "name": "Nexus Architecture & Interior AI · Arquitectura e interiores",
       "version": 1,
       "count": 30,
-      "size": 38136,
-      "sha256": "d5ea9b24651383dab134fa232e9f9529d585a0171de288a843ab2e1cd456b815",
+      "size": 38917,
+      "sha256": "fc535873d46abf4a0a3abd17132ef28743961c7b7e4c9a7e888cab18f4154406",
       "theme": "architecture",
       "categories": [
         "Arquitectura e interiores"
       ],
-      "source": "Colección original especializada para PromptVault Nexus."
+      "source": "Colección original especializada para PromptVault Nexus.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-authentic-editorial-lab-es-001",
       "name": "Nexus Authentic Editorial Lab · Retrato y fotografía humana",
       "version": 1,
       "count": 30,
-      "size": 47371,
-      "sha256": "3a4d4cab3f8e018ad6485aaa6e5112be69a6e6f7f6626ef5df6f23d92448d15b",
+      "size": 48242,
+      "sha256": "893dff65d6f89315660917c31d97a086ad05673c1bdf3cbd785856639f8f29f3",
       "theme": "photography",
       "categories": [
         "Fotografía profesional"
       ],
-      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores."
+      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-brand-design-lab-es-001",
       "name": "Nexus Brand & Design Lab · Identidad y publicidad",
       "version": 1,
       "count": 30,
-      "size": 46979,
-      "sha256": "8c167076843c66985adca53c51613a5c24e435c18e9860391aa177399fbaf7ec",
+      "size": 48120,
+      "sha256": "14c8b705bbdf413f39c55d93e86af3d659494f70eeb1cc8fbe4db0f467dbe74b",
       "theme": "marketing",
       "categories": [
         "Diseño y marca"
       ],
-      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores."
+      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
+      "promptTypes": [
+        "graphic_design"
+      ]
     },
     {
       "id": "nexus-branding-business-es-001",
       "name": "Nexus Branding & Business Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 19986,
-      "sha256": "f6a6dc440afaf2897fe75a79d8893feade8b1b96d9eee0032a7e32f400d935c3",
+      "size": 21502,
+      "sha256": "77a990b0b1baa3dbf5b0b12f890a46bc6f029e36ee53e8006fa86d87febae075",
       "theme": "marketing",
       "categories": [
         "Branding y creatividad empresarial"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "graphic_design",
+        "presentation"
+      ]
     },
     {
       "id": "nexus-cinema-motion-lab-es-001",
       "name": "Nexus Cinema & Motion Lab · Cine, VFX y video",
       "version": 1,
       "count": 30,
-      "size": 47250,
-      "sha256": "c38073b7b511390901140c7dc760ae72fcc2d23e275cc8b2cce98ee71a1e4648",
+      "size": 48121,
+      "sha256": "2959dacbb571dba153284a25b65dc27fb7e542e08e9a29f69c70c39797044ef4",
       "theme": "cinematic",
       "categories": [
         "Cine y audiovisual"
       ],
-      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores."
+      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
+      "promptTypes": [
+        "video"
+      ]
     },
     {
       "id": "nexus-cinema-vfx-es-001",
       "name": "Nexus Cinema & Visual Effects · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 260277,
-      "sha256": "599da273faa64187218d7ec4c6649a978d525e5ca6c7d8de9da244496b571cb4",
+      "size": 296810,
+      "sha256": "128a08d60b3ef5d642d448215b2c6853096208d28bdbdcff04a2dabc2aaa46e5",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine",
@@ -523,28 +625,35 @@
         "Perspectivas imposibles y efectos ópticos",
         "Video y animación"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "multimodal",
+        "video"
+      ]
     },
     {
       "id": "nexus-commercial-product-photo-es-001",
       "name": "Nexus Commercial Product Photo · Catálogo y fotografía comercial",
       "version": 1,
       "count": 30,
-      "size": 37812,
-      "sha256": "3f4f1c5225ab690c85f59c69064c7377c8472985354ba51dfd180e3fc52b0224",
+      "size": 38593,
+      "sha256": "0f48c72fe56cee7114a11d765a5e57b2ef8853012ec3fc9bce0fa4b3ba00945f",
       "theme": "product",
       "categories": [
         "Fotografía comercial"
       ],
-      "source": "Colección original especializada para PromptVault Nexus."
+      "source": "Colección original especializada para PromptVault Nexus.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-core-base-es-001",
       "name": "Nexus Core Base 1/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 196371,
-      "sha256": "715e67a8c5bbdc92ad818e0322a8648cfae54c2fab970b4c2cfcb3e0c2c36704",
+      "size": 211793,
+      "sha256": "1da37727406e92c42351e05eb3ee9fcd8f33ad75a7e8babe10b81a299df47d48",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -569,15 +678,24 @@
         "Transferencias",
         "Ángulos de cámara"
       ],
-      "source": "promptvault-android/data/catalog-base.js"
+      "source": "promptvault-android/data/catalog-base.js",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "image_edit",
+        "review_needed",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-core-base-es-002",
       "name": "Nexus Core Base 2/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 289316,
-      "sha256": "7acde65e400422a1c9ce915fcb822e0ac9f384ea033a9fa6644c30a61de07c70",
+      "size": 305021,
+      "sha256": "cda48501ff74f91dba3fb377993f785a2d78e9f01b238256b084fd1efd4fbd66",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -606,15 +724,23 @@
         "Transferencias",
         "Ángulos de cámara"
       ],
-      "source": "promptvault-android/data/catalog-base.js"
+      "source": "promptvault-android/data/catalog-base.js",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "image_edit",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-core-base-es-003",
       "name": "Nexus Core Base 3/4 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 417296,
-      "sha256": "92c0b980939bc10def5f2a782cba2e8fe8126e40686bb9d7985a22eb531c1e05",
+      "size": 432048,
+      "sha256": "e54f55c7299ae0a8fc0730781c8d4bb27ec3aaeba8d67bd941f307ed922ae102",
       "theme": "humans",
       "categories": [
         "Carteles y diseño impreso",
@@ -634,15 +760,20 @@
         "Visualización técnica",
         "Ángulos de cámara"
       ],
-      "source": "promptvault-android/data/catalog-base.js"
+      "source": "promptvault-android/data/catalog-base.js",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-core-base-es-004",
       "name": "Nexus Core Base 4/4 · 425 en español",
       "version": 1,
       "count": 425,
-      "size": 188812,
-      "sha256": "6ecae9cc08f10991f60b315865f2ef9688ab2a7860f9e4101fec3603ffed13d4",
+      "size": 202121,
+      "sha256": "dbf6e7d6753fec5fe4d125e1b66a2eccf6c7edaca9d607a4cbc5c2d8e599eb3b",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -683,28 +814,42 @@
         "Video y animación",
         "Ángulos de cámara"
       ],
-      "source": "promptvault-android/data/catalog-base.js"
+      "source": "promptvault-android/data/catalog-base.js",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "image_edit",
+        "presentation",
+        "review_needed",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-couple-emotional-photo-es-001",
       "name": "Nexus Couple & Emotional Photography · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 19693,
-      "sha256": "efeca5b7164e2b7a2af8b0a1c32e7ef920a936169f316038a22a2a4040e799f0",
+      "size": 20862,
+      "sha256": "297e70271b7d103a25f9286a88c4c91307e8c27a18c0125a4ab932d17c9885c7",
       "theme": "mixed",
       "categories": [
         "Parejas y fotografía emocional"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-creative-experimental-es-001",
       "name": "Nexus Creative Experimental · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 256276,
-      "sha256": "7e89d131245b10dee10618c5d82dde4b3620f82179a7b5464c9024c564587390",
+      "size": 292490,
+      "sha256": "fb3b2dd111d4164b80ce4267375cf5fa414045a72028c762ecda8f7c4da9ac93",
       "theme": "other",
       "categories": [
         "3D, CGI y surrealismo",
@@ -718,15 +863,21 @@
         "Pintura y estilos artísticos",
         "Tipografía y efectos de texto"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-creative-images-es-001",
       "name": "Nexus Creative Images · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 198676,
-      "sha256": "b708481ef39c98e1dd1a58f5d8d8e46c1571621122bd454a280720c3aa4e55ac",
+      "size": 213726,
+      "sha256": "e871b411651475fa302ded500e48aa7a718769cfa417675d3e7b019a13b7bccb",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -740,15 +891,21 @@
         "Mapas y cartografía creativa",
         "Pet Studio · Mascotas"
       ],
-      "source": "Original: 100 encargos temáticos × 5 enfoques."
+      "source": "Original: 100 encargos temáticos × 5 enfoques.",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-creative-photo-v2-es-001",
       "name": "Nexus Creative Photography Vol. 2 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 234668,
-      "sha256": "119234cd0efc83289ac03f4fea884a4412b2f55f5de38948005ebe336179f00a",
+      "size": 270121,
+      "sha256": "72765c6e0be8545b6a21760852fe8137471428e4d93194c7538f246c59b06aa6",
       "theme": "photography",
       "categories": [
         "Comida y bebidas",
@@ -762,15 +919,19 @@
         "Retratos y selfis",
         "Vehículos y personalización"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-design-3d-es-001",
       "name": "Nexus Design & 3D · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 192780,
-      "sha256": "9ac066ef81aac6d41ba6b5c4d4b029eec6f22f08b8798ea6bf302c13448a0a62",
+      "size": 205780,
+      "sha256": "7ad1b178e91f0be888aaa5848be07ee9eace8958517c4a75e670a147ef6c21b3",
       "theme": "3d",
       "categories": [
         "Carteles y diseño impreso",
@@ -784,288 +945,354 @@
         "Tipografía y efectos de texto",
         "Visualización técnica"
       ],
-      "source": "Original: 100 encargos temáticos × 5 enfoques."
+      "source": "Original: 100 encargos temáticos × 5 enfoques.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-expansion-cinema-es-001",
       "name": "Nexus Expansion · Escenas de cine · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 249024,
-      "sha256": "c7fb4a2d4ad5787e9c0bc2b4e327a71faba63858e77af0109766a6f5fe1ee876",
+      "size": 263524,
+      "sha256": "51b252ae03162acf46c1312a406c86e47d688587d84598674c294ba7b724cead",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-couple-es-001",
       "name": "Nexus Expansion · Familia y recuerdos · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 259928,
-      "sha256": "9bd4a5c6b8320407e7cab82bf1e7b773cba2d481b5b93178488dbb8e57dbac91",
+      "size": 274428,
+      "sha256": "e4686725515967a2b59e79b64a49c93009e880476363c4cb6cfde14155637c6d",
       "theme": "mixed",
       "categories": [
         "Familia y recuerdos"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-design-es-001",
       "name": "Nexus Expansion · Impresión 3D · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 288622,
-      "sha256": "f12881fc2afea1f1f128a7fe26eb8c00680c3ec6d0f80a93b29cb88a7204a5a8",
+      "size": 301622,
+      "sha256": "ab54d40552043cdf0fd7bb4e647fbd80fc2362d7cece55ed740c8b261d532dcc",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-expansion-fantasy-es-001",
       "name": "Nexus Expansion · Fantasía e historia · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 268030,
-      "sha256": "f270c4424bb03f3f14c125cce08a22d80735c7771a72aa9c3a835cf860ce6095",
+      "size": 282530,
+      "sha256": "a956e6414b94c08a37478f2f6c4444c2e631bb919611f49d71d972e9ab11b133",
       "theme": "illustration",
       "categories": [
         "Fantasía e historia"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-future-es-001",
       "name": "Nexus Expansion · Ciencia ficción y tecnología · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 267439,
-      "sha256": "116dde4b062075e1af7017e6a62fa08822b634dd83d56a97f182d0268b07404e",
+      "size": 281939,
+      "sha256": "40425a91cb216ded8fec037235eb1af16c925ebc9459ab320f12d851066b21fe",
       "theme": "other",
       "categories": [
         "Ciencia ficción y tecnología"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-optics-es-001",
       "name": "Nexus Expansion · Perspectivas imposibles y efectos ópticos · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 264951,
-      "sha256": "47003cbaf7a38453e292a2e179255f1df5cd563b18c6d3316c276dabcf70d3ff",
+      "size": 279451,
+      "sha256": "fd73416f719de9645e2e7e78a6aefcbe69c44e21e1e5d30ecb1f0fd8fa528da2",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-pets-es-001",
       "name": "Nexus Expansion · Pet Studio · Mascotas · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 272717,
-      "sha256": "2dba464174b55c8e4e8c758b04d6e286fc3a07e0d87359322a38efb2acd222f8",
+      "size": 287217,
+      "sha256": "86a147c7632af3dd0063a315372756dd75c006f6c65cd971b19500065df87be5",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-photo-es-001",
       "name": "Nexus Expansion · Fotografía · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 230519,
-      "sha256": "5e201de9f1ae813870c5d84cae8e4b3152413bc06625edca7030575dd9a393f2",
+      "size": 245019,
+      "sha256": "69aedc96bf45efe68292f0ffdcf7f61347523178f6561c5667341ec1bb6aacd7",
       "theme": "photography",
       "categories": [
         "Fotografía"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-portrait-es-001",
       "name": "Nexus Expansion · Retratos y selfis · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 260828,
-      "sha256": "86735cf9cbe59b922213cc0f54e8d76f8f5ffba5c27625850925002b1407083b",
+      "size": 275328,
+      "sha256": "a67e4ba73bb586ce658d4a298ead1e0aca10247162afdf6ad50f1bd8b13ca39a",
       "theme": "humans",
       "categories": [
         "Retratos y selfis"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion-product-es-001",
       "name": "Nexus Expansion · Fotografía de producto · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 266833,
-      "sha256": "a47be89c50394bc1de265e032ff4bfc08d376897be9310209955e564a6a5ffd8",
+      "size": 281333,
+      "sha256": "c792fc900984d176e018d0fd444c81f2027a918d47cf680bc90d79312f26c981",
       "theme": "product",
       "categories": [
         "Fotografía de producto"
       ],
-      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos."
+      "source": "Generación combinatoria original: 10 temas × 10 contextos × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion2-camera-es-001",
       "name": "Nexus Expansion II · Movimiento de cámara · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 245882,
-      "sha256": "1aace3cfbc81e340732b4bd52b04885b88876b892059f6ab2e2484bcb8c9a8b3",
+      "size": 260383,
+      "sha256": "abe2faee4151fe57bfefdd4d87698ece2fd1550855d96ff0dbc87fdb92be3591",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "video"
+      ]
     },
     {
       "id": "nexus-expansion2-maker-es-001",
       "name": "Nexus Expansion II · Diseño para fabricación · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 241685,
-      "sha256": "3e0a6e51c79d7b9288be087586e223a0d5123d2fd54cb5e3744f56a4e718bdc4",
+      "size": 254686,
+      "sha256": "9e52aa91ba61590501739a2f0828b2129cf7cae49f63f3209f6b437a021bc16a",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-expansion2-optics-es-001",
       "name": "Nexus Expansion II · Óptica experimental · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 228381,
-      "sha256": "29990938fcfeb62d318b4268d04e503836f4a6851c42b988698f335056e22c13",
+      "size": 242882,
+      "sha256": "7b9f98117f5cd23d8bfefcf5aebe7cb21cc58da5665f617e4fe1c84a5adeffb6",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion2-photo-es-001",
       "name": "Nexus Expansion II · Fotografía avanzada · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 211780,
-      "sha256": "d7f41ddde5e98a1c4ae9496ac34ce7e3553ce0169f9d40692e1b7f4c031f66b4",
+      "size": 226281,
+      "sha256": "787a6c17f030969f0d40f08462c854227fc17b579bd92a5dd8e14de979d2e4f4",
       "theme": "photography",
       "categories": [
         "Fotografía"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion2-references-es-001",
       "name": "Nexus Expansion II · Referencias múltiples · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 264887,
-      "sha256": "7a6b757ced618685c298beee281157e269aa15a8436d942ecf5d82c5ce385ef6",
+      "size": 281888,
+      "sha256": "f2a34a868cb95ee31906becc679d95744f5c55c0c86abafa2138990186d408ac",
       "theme": "photography",
       "categories": [
         "Edición de precisión"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-expansion2-restore-es-001",
       "name": "Nexus Expansion II · Restauración · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 253625,
-      "sha256": "584040592df85012de09321ddf192eab7ec431139f1ad8fd3de855287d632f8f",
+      "size": 270626,
+      "sha256": "fb02772beb61574008e3104d430ef6c26a255c54c0ce1702e24b551c2b63e4d3",
       "theme": "photography",
       "categories": [
         "Edición y restauración"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-expansion2-surreal-es-001",
       "name": "Nexus Expansion II · Composición surrealista · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 224436,
-      "sha256": "2e8fb5f3de6a08a74914feb7210c6ad1f5ff7a656a7d7dfca366bfb55cb2ec40",
+      "size": 237437,
+      "sha256": "10f4072aba6e0d3ed94f1f4448ab3b234895d96342ce4748767d289a22507423",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-expansion2-transfer-es-001",
       "name": "Nexus Expansion II · Transferencia visual · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 261983,
-      "sha256": "f2e54f286d8bcf1e35369c2b255ad2b768ac538eccfca5a3ff201573db42fa01",
+      "size": 278984,
+      "sha256": "870c77656d718b158398d08e2115d6395069b9dd39487a8e445d0af1ba5b6499",
       "theme": "photography",
       "categories": [
         "Transferencias"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-expansion2-vfx-es-001",
       "name": "Nexus Expansion II · Efectos cinematográficos · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 240283,
-      "sha256": "b9e54b82f917e04ae08a6f9459f78d69c8e78646acf5757c90d6c76bc07717fe",
+      "size": 254784,
+      "sha256": "222d62e457b7d27fdef957191aeba216ba90a43f91e807bb66d8359bfb521b97",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-expansion2-video-es-001",
       "name": "Nexus Expansion II · Video narrativo · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 240125,
-      "sha256": "4b9d84638109dbebc0c7fa7a48a5288b07a0b56b4c56b5820290e19c669e82b7",
+      "size": 254626,
+      "sha256": "0f52f4076f6e900a7582a1071e19592dab5daeefd1b8a6b92bdab44616c07051",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
       ],
-      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos."
+      "source": "Colección original combinatoria: 10 técnicas × 10 temas × 5 tratamientos.",
+      "promptTypes": [
+        "video"
+      ]
     },
     {
       "id": "nexus-fantasy-cinematic-worlds-es-001",
       "name": "Nexus Fantasy & Cinematic Worlds · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 20065,
-      "sha256": "74a8aeb3cd3b8cdd054ec3fcec71bbb3bd3bbaafeda7e5c1add06d11fe1d7761",
+      "size": 21225,
+      "sha256": "60c996f7c874ca52bb6be16c71c255c3df8611dd2fb16352e7d49814d78903a3",
       "theme": "illustration",
       "categories": [
         "Fantasía y mundos cinematográficos"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-fantasy-world-es-001",
       "name": "Nexus Fantasy & World Builder · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 241980,
-      "sha256": "b5ec4100d24d7322b85a1b88b220e079e122bde92b1e8ba975bab96de97563fa",
+      "size": 278453,
+      "sha256": "5c08892b2dc8dc251461295a65489b501f11977d02371096575a1f060c48be8d",
       "theme": "illustration",
       "categories": [
         "3D, CGI y surrealismo",
@@ -1077,851 +1304,1073 @@
         "Naturaleza y espacio",
         "Planos y gráficos de juego"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "review_needed"
+      ]
     },
     {
       "id": "nexus-gastronomy-es-001",
       "name": "Nexus Food & Gastronomy Studio",
       "version": 1,
       "count": 40,
-      "size": 28260,
-      "sha256": "0adaeea039eac611cdf1448a892c72d94d5c8c9e85b9ca0540af07a5ba0c8785",
+      "size": 29420,
+      "sha256": "598e909de078184a50a7ad66043d5a557f2ba270f352fdaa25aca03c2b100a14",
       "theme": "photography",
       "categories": [
         "Gastronomía y fotografía culinaria"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-group-composition-studio-es-001",
       "name": "Nexus Group Composition Studio · Personas y mascotas",
       "version": 1,
       "count": 50,
-      "size": 113959,
-      "sha256": "945d5542d3d8b774fb30354a9a3b8b79e20662e4e5a21d72bf858ab9c173078b",
+      "size": 115409,
+      "sha256": "a6f9490a2c63329d02cf6efe25fe55082930f67cc992c697099e9e64d927f2d1",
       "theme": "mixed",
       "categories": [
         "Composición grupal · Personas y mascotas"
       ],
-      "source": "Prompt original desarrollado para PromptVault."
+      "source": "Prompt original desarrollado para PromptVault.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-human-identity-studio-es-001",
       "name": "Nexus Human Identity Studio · Identidad facial y composición grupal",
       "version": 1,
       "count": 40,
-      "size": 50185,
-      "sha256": "b6cb7fa1f7d718c9b3cf7b4ed2e4272dfa0517664bdae60c577135c42f950eaa",
+      "size": 51226,
+      "sha256": "59d378f60e0da5e4027985d3b80ce4e3833e061eb60c4c2c001f1280c09561b0",
       "theme": "humans",
       "categories": [
         "Personas e identidad"
       ],
-      "source": "Colección original especializada para PromptVault Nexus."
+      "source": "Colección original especializada para PromptVault Nexus.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-human-identity-studio-v2-es-001",
       "name": "Nexus Human Identity Studio V2 · Retrato, identidad y composición",
       "version": 2,
       "count": 64,
-      "size": 106045,
-      "sha256": "945b4f9f9a1e2c1104d7605cb3a8684d6d5bb009e3893a233fccb4ae17b2d4c3",
+      "size": 108474,
+      "sha256": "3a014f02ddd42ecd5475f9200042f90afc1dd90ea4f730a6e8b9c0d8ce197700",
       "theme": "humans",
       "categories": [
         "Identidad humana · Retrato y composición"
       ],
-      "source": "Colección original especializada en identidad humana, retrato y composición grupal."
+      "source": "Colección original especializada en identidad humana, retrato y composición grupal.",
+      "promptTypes": [
+        "graphic_design",
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-identity-transfer-es-001",
       "name": "Nexus Identity & Transfer Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 289562,
-      "sha256": "9adfcc4b2675f1756884e000b993225bfdac2a9dc761f86b97eb18a176f7649e",
+      "size": 327595,
+      "sha256": "9790dae6abceb04f4134a5f7ea6a925ea9c8c8e0a087155a7f89f408d0364946",
       "theme": "photography",
       "categories": [
         "Continuidad e identidad",
         "Edición de precisión",
         "Transferencias"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-jewelry-es-001",
       "name": "Nexus Jewelry & Luxury Objects Studio",
       "version": 1,
       "count": 40,
-      "size": 23900,
-      "sha256": "2bb58ecdabce1f655337cc9c71d760b814aed5157c54d391ef6623e4cbe08e30",
+      "size": 25060,
+      "sha256": "b449e5ee9c63515312bc7fc9000db2c5be4839ec1fcf4359a6e6df76941c9473",
       "theme": "product",
       "categories": [
         "Joyería y objetos de lujo"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-character-es-001",
       "name": "Nexus Character · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 278825,
-      "sha256": "530e2b14a76ca7f4fa4a3917e69401c8f9c571198025821a580f06db2b9eaab9",
+      "size": 293326,
+      "sha256": "6bf25f3acfbae4162a9c53b85d9f4797dc6250febb14027fa17f21957e1a33ab",
       "theme": "humans",
       "categories": [
         "Continuidad e identidad"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-cinematic-es-001",
       "name": "Nexus Cinematic · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 271894,
-      "sha256": "98f195f04b01ade4d6b953c56005d6f818f9780836b497bf7189d291820e5516",
+      "size": 286395,
+      "sha256": "6e66c8094c45c58de0c1f3234bdd52ea1a2deb0b285d0017601a6a3a87004b2f",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-edit-es-001",
       "name": "Nexus Master Edit · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 323747,
-      "sha256": "63bafd3c592b3ff4168b3ff955138df9cbe56c722ad86271503a1e706c66b57b",
+      "size": 340748,
+      "sha256": "7461ef9bc462c93951601bceb06dd0d9633118ad40aac882719acd5839e5561c",
       "theme": "photography",
       "categories": [
         "Edición de precisión"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-mega3-experimental-es-001",
       "name": "Nexus Experimental · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 269681,
-      "sha256": "2f93e80e500b2cb53be82ac522bcb259b7f75dd031d92f0e2a0351133efc8489",
+      "size": 284182,
+      "sha256": "8443321afb3b8a45feb1672796a3de296eefa72cbf7a87ca7f50bcf59e7591bb",
       "theme": "illustration",
       "categories": [
         "Ilustración y arte digital"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-fusion-es-001",
       "name": "Nexus Fusion · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 271944,
-      "sha256": "503750c62b6ee8bb44058ac15c242f8e5cbd0a90a735f64c0acb5b57d1610c36",
+      "size": 284945,
+      "sha256": "fbef8f11d94f61ed1cca269d5109c33a4e4e07de664bbb09e0bd90b3771808ff",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-mega3-impossible-es-001",
       "name": "Nexus Impossible · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 280677,
-      "sha256": "fa95c8f1c444101016868acafa8d331cf768af1a9c22cb02bd96d04bdfcab6b1",
+      "size": 295178,
+      "sha256": "7dc6d1088e8313006a2dba3c5b25269fb7c3d716e78aa6c509aaf037a1863c07",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-pet-es-001",
       "name": "Nexus Pet Universe · Vol. 3",
       "version": 2,
       "count": 500,
-      "size": 308581,
-      "sha256": "2492c6bcb973f0a58eda993455f2f8adef0e611b03dcc8119fa20380faf3d326",
+      "size": 323981,
+      "sha256": "5ea925ba065f0b53165763ad84c2f8d26b955ada6336b584ad8ffa85a5e72cfb",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-print-es-001",
       "name": "Nexus 3D Lab · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 294868,
-      "sha256": "327bc7724c3ca2d84c68a0f49295bd8309a86e8aaf0329a619bbee3b0dd8b7d4",
+      "size": 307869,
+      "sha256": "ab5026b856671989f1213d4ca51ae75992df95b1348a3bb9c424508b1297c738",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-mega3-pro-es-001",
       "name": "Nexus Professional · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 275197,
-      "sha256": "ca8eca4fee1a6e8c6fe05e9c510152ecce57fc0bbdc4e19891b65fc2de30ba52",
+      "size": 289698,
+      "sha256": "6cf617585155e9db19d92d8585fbafc1d58ae58814eab146ad8137f75e1cbd5b",
       "theme": "marketing",
       "categories": [
         "Publicidad"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega3-viral-es-001",
       "name": "Nexus Viral · Vol. 3",
       "version": 1,
       "count": 500,
-      "size": 270042,
-      "sha256": "0712baa66fe82a8551a10c195565a8872447156115e3f74437f6812334e64720",
+      "size": 284543,
+      "sha256": "d370ec6469a2ca0667dcc11b4ad30dbb5cba47cf783a12d727f028652b9a3239",
       "theme": "social-media",
       "categories": [
         "Redes sociales y negocios"
       ],
-      "source": "Combinaciones originales de temas, técnicas y tratamientos"
+      "source": "Combinaciones originales de temas, técnicas y tratamientos",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-advertising-es-001",
       "name": "Nexus Premium Advertising · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 243286,
-      "sha256": "806dda3d80a569ca4754b6e4f6d5cf8c14b84b8a7906fad346aa0d04011ea82f",
+      "size": 262286,
+      "sha256": "b156e248524c73a11ac73fabf769f64eb288dea172375df64b63f2fb77d8a402",
       "theme": "product",
       "categories": [
         "Fotografía de producto"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "graphic_design"
+      ]
     },
     {
       "id": "nexus-mega4-collectibles-es-001",
       "name": "Nexus 3D Collectibles · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 270683,
-      "sha256": "2ac2e6e5b7d48b7f4101bb1209be47358344d6c9c45bc8d3989af8424bd43e41",
+      "size": 283683,
+      "sha256": "fc2186b59855678e52317d4929bf52db0694da1838e7e5ad020bb2f226954f21",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-mega4-experiments-es-001",
       "name": "Nexus Visual Experiments · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 237935,
-      "sha256": "4350b46e4bc044ca9bfcba13bb9015ce90697627e50040d4e883ec9342584224",
+      "size": 252435,
+      "sha256": "6e7e1d9f24bfa807678b4ef54c931d81d06dd476d2639f08aa997aaff639611b",
       "theme": "photography",
       "categories": [
         "Iluminación y efectos"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-hyperrealism-es-001",
       "name": "Nexus Hyperrealism · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 224830,
-      "sha256": "8392c138ac197aa4554a53f300665d7201baa9baac7834073b695e2b2a4ca951",
+      "size": 239330,
+      "sha256": "e1dab6f0309d05f7d842137c239e19873567f7c98d4ad91235e439f7a5a92d41",
       "theme": "photography",
       "categories": [
         "Fotografía"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-identity-es-001",
       "name": "Nexus Identity Lock PRO · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 274681,
-      "sha256": "4dbc569c3c950989afe0eed01a3c0ea3e04c0ede3a4311acdd405600f284cd95",
+      "size": 289181,
+      "sha256": "f920c84d9279dfa8fe3b2820bfea3b476c5afec426f0937265aa03a461894995",
       "theme": "humans",
       "categories": [
         "Continuidad e identidad"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-multiverse-es-001",
       "name": "Nexus Multiverse · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 248776,
-      "sha256": "d57ea21d080e51a8841ece736687780bc729cea1074adf494931d986b5c9110e",
+      "size": 263276,
+      "sha256": "d838892b13806d3cd2362a11d2482336ff1f0e3d5d7c451f3ee36b7c0a00a572",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-pets-es-001",
       "name": "Nexus Pet Adventures · Vol. 4",
       "version": 2,
       "count": 500,
-      "size": 248211,
-      "sha256": "7c3683f05b76abb03491c3bff1aa0e206a9899698e81da4b9312069b53823516",
+      "size": 262711,
+      "sha256": "1833a857e0c65f41d77c04beebd645c539d68bfacbba6180b5f74c36a736bf6f",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega4-transformation-es-001",
       "name": "Nexus Transformation · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 233834,
-      "sha256": "ead7bc871c0125003d7b16953eb012aa77a8cb00c0b27735f8db4a1910f74d68",
+      "size": 250834,
+      "sha256": "ea874288a184135a5ecd54d81a30ea41d1978b298363f92c216e7f9249a59314",
       "theme": "other",
       "categories": [
         "Transferencias"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-mega4-video-es-001",
       "name": "Nexus Cinematic Video · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 244226,
-      "sha256": "08892c3694cea9ccb7164457d4c158f64308de7ccec91e253b089b37abe095b4",
+      "size": 258726,
+      "sha256": "ad26d09fe59bc574f2bc23a3128ea1d254f50e760fe1f644e93ce18db9b4a304",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "video"
+      ]
     },
     {
       "id": "nexus-mega4-viral-es-001",
       "name": "Nexus Viral Photography · Vol. 4",
       "version": 1,
       "count": 500,
-      "size": 236613,
-      "sha256": "9860dd2323702c34bbc31d63f70b94a3210ed571f4a08af837d3e70b181d1b76",
+      "size": 251113,
+      "sha256": "41dc5df97b4eab244f71963eba1c29b62dd33d90f64f1e2f255ad97ede8cb959",
       "theme": "social-media",
       "categories": [
         "Redes sociales y negocios"
       ],
-      "source": "Combinaciones temáticas con instrucciones especializadas"
+      "source": "Combinaciones temáticas con instrucciones especializadas",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-3d-es-001",
       "name": "Nexus Advanced 3D · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 259419,
-      "sha256": "50c56d60cf520354e36e30b275ba6b90cdc69cce5fabd88bf93ff672451804e2",
+      "size": 272420,
+      "sha256": "f647a1f3cc0480a03b4149a607ba6e757c04d3d2651cb9802fcb2b6e887042a0",
       "theme": "3d",
       "categories": [
         "Impresión 3D"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-mega5-art-es-001",
       "name": "Nexus Artistic Transformations · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 230483,
-      "sha256": "eaca8a90ea2c7db66b197e738ad131677ba2e744e31fc9a4e7aa1b675ee20c7f",
+      "size": 244984,
+      "sha256": "fc4832a8c1febe721899cb7b6053c78982121854b13280bc4c5d29374c0f1041",
       "theme": "illustration",
       "categories": [
         "Pintura y estilos artísticos"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-cinematic-es-001",
       "name": "Nexus Cinematic FX · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 230177,
-      "sha256": "3110be7b1525baa8a4247b5315d63923e2fe5cb4dd2833c9156544fa1185d15d",
+      "size": 244678,
+      "sha256": "fdf009d11127caaa94b8ead7a9e6a846bc4459d65c0d2dd3dcefa638537e4f70",
       "theme": "cinematic",
       "categories": [
         "Escenas de cine"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-illusion-es-001",
       "name": "Nexus Optical Illusions · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 241131,
-      "sha256": "3a75787509292c1803c207fb04a5dbffa598348835f577a0027fdb6446802c7f",
+      "size": 255632,
+      "sha256": "8fe5760c93388d0b768e5377fe629ac587f810e1b0a989263f50108ef6cdf3ab",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-miniature-es-001",
       "name": "Nexus Miniature Worlds · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 233731,
-      "sha256": "e8a008f1db58df3962608c01ae7f0d99fd0809c03242fcb8f022ac095d6ff535",
+      "size": 246732,
+      "sha256": "0c3a4b0eeb389f289b81e0db502b33d8964255df093c24248f2064de6b382c34",
       "theme": "3d",
       "categories": [
         "3D, CGI y surrealismo"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-mega5-perspective-es-001",
       "name": "Nexus Extreme Perspectives · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 246087,
-      "sha256": "c76628d4f7745d8a031ee83a7f913a7ff58dd49833e7d55bcebc0e837b63ceb8",
+      "size": 260588,
+      "sha256": "2fd603bf881a79a0d5116349afa6dfb3216c1d073e46e68046a0aa64a0c78e9f",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-pets-es-001",
       "name": "Nexus Animated Pets · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 230023,
-      "sha256": "e1f1c7d78cdfe61b4b09f6f41841b7093bef6d8e569fa88b7be8b2aae09f4a62",
+      "size": 244524,
+      "sha256": "188bb2f69650271bb3ad140e7ba1ceaacefff4879cc6a53b7bba77b799967450",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-mega5-reference-es-001",
       "name": "Nexus Multi Reference PRO · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 254334,
-      "sha256": "d398d48c469207c28e6cb8ed86aa3c1f2ae119d524f51388aad25eb67fc8dfdb",
+      "size": 269285,
+      "sha256": "3a43d037a9c35a14f7a8d4cafda9e1043ef5cd1d27b34d49f0ccd059be93b649",
       "theme": "humans",
       "categories": [
         "Continuidad e identidad"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega5-transfer-es-001",
       "name": "Nexus Pose & Outfit Transfer · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 251886,
-      "sha256": "4c2aa6134499dea5c26bd0fa732034003df8318ece0333aef8914d0116c6b2e8",
+      "size": 268887,
+      "sha256": "afb82723435346a760b899da97df5b1f32926065edb03fd6f18ceeda75522cb4",
       "theme": "photography",
       "categories": [
         "Transferencias"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-mega5-viral-es-001",
       "name": "Nexus Viral Effects · Vol. 5",
       "version": 1,
       "count": 500,
-      "size": 237124,
-      "sha256": "d746b5f2401cdbf24ec68d22349a5859cb3b07d5c17dbe0ea913eee657afcdf9",
+      "size": 251625,
+      "sha256": "067ea2ffeed2517c697f52441ce470bea30a76ad4e4b972d6a1b172c42f7b9a9",
       "theme": "social-media",
       "categories": [
         "Redes sociales y negocios"
       ],
-      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones."
+      "source": "Original: 10 técnicas × 10 contextos × 5 composiciones.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega6-arch-es-001",
       "name": "Nexus Architecture Engineering · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 491137,
-      "sha256": "d962f8d8510813533374626d9d08aa0c69efde069b0170b7cd9550158bdaab3a",
+      "size": 526666,
+      "sha256": "b7b10c8cb01f1f6e2a102d27e2b2b1f3c2a222b9ed56ddd62c505cb8f09cebe5",
       "theme": "other",
       "categories": [
         "Arquitectura e ingeniería"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-mega6-auto-es-001",
       "name": "Nexus Automotive Universe · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 487742,
-      "sha256": "9cbaa75e8d16af25f1c652bb5318b87e10b9ad014d35e8b1b315b9a406fbec66",
+      "size": 523271,
+      "sha256": "b806dbaa6c38e34f75873651da7dac43f1d8bbbc25c352114fe8ca3cc992885a",
       "theme": "product",
       "categories": [
         "Diseño automotriz"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-mega6-events-es-001",
       "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 486866,
-      "sha256": "f289b5721295cb3d7004a6ebfbc07f57127f20751660852d8c4a449518258b9b",
+      "size": 522530,
+      "sha256": "28336c9baa0be2fd15d493a7b8394a7ce0c9e1f3d4a2c91a0acdbc8d6bddd0c9",
       "theme": "other",
       "categories": [
         "Eventos y escenografía"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "audio",
+        "graphic_design",
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-mega6-fashion-es-001",
       "name": "Nexus Fashion Atelier · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 485731,
-      "sha256": "a39c155d02042fb6686653266fcb476019277bde7a1ace8ae7579e809e9194e8",
+      "size": 521399,
+      "sha256": "10d9b0da0373a14611c3593f22e22e0e5ee64b89b35a499460dd7c09969b3f52",
       "theme": "humans",
       "categories": [
         "Moda y diseño textil"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega6-future-es-001",
       "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 500804,
-      "sha256": "9a0d71a710f38e2235865bf7cea6220bae3cd9b8e174620b36b0f2646c8a1005",
+      "size": 536363,
+      "sha256": "4640fecd4082089efd965ea824693129701298c344193855130d1bde7390602a",
       "theme": "other",
       "categories": [
         "Tecnología futura"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "3d",
+        "graphic_design",
+        "image",
+        "text"
+      ]
     },
     {
       "id": "nexus-mega6-maps-es-001",
       "name": "Nexus Maps & Cartography · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 485961,
-      "sha256": "3d09b7e02d6f324e8806f911a701497ae2fe357ec09a8db96f4ae208e24460d9",
+      "size": 524694,
+      "sha256": "00d6b31ea54716728eed475d76949db369878fe03a6b46bf5b7b529497d6997e",
       "theme": "other",
       "categories": [
         "Cartografía y geografía"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image",
+        "review_needed"
+      ]
     },
     {
       "id": "nexus-mega6-nature-es-001",
       "name": "Nexus Nature & Ecosystems · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 493394,
-      "sha256": "952546d9178fb6716a20ebc264a014cefc03e0104c5e3283c71784be14c07125",
+      "size": 528927,
+      "sha256": "32957a720d89386250161a7169f24e451eee7f9630c2943bb1a5580c6c79eca6",
       "theme": "photography",
       "categories": [
         "Naturaleza y ecosistemas"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega6-science-es-001",
       "name": "Nexus Scientific Visualization · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 494990,
-      "sha256": "94bea03b9cfb1fce34974360c9faebb5d99f0aed6503cb4ef82cdbd9f3d1b408",
+      "size": 530523,
+      "sha256": "183c501710c6b1524d3be6ac784cfc64164a42251bdc683613c5af2133bea46a",
       "theme": "other",
       "categories": [
         "Visualización científica"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega6-sports-es-001",
       "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 487952,
-      "sha256": "06036e6fc79d9c28afd93ff4d3d7e1e9353db48ef544a4d4a2e818b07d3f2d33",
+      "size": 523530,
+      "sha256": "b482b068d4e04061c9bbc5501476e3f4d6d67848ef283e39d9731ea3639b2162",
       "theme": "other",
       "categories": [
         "Deporte y biomecánica"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-mega6-ui-es-001",
       "name": "Nexus UI & Interface Lab · Vol. 6 · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 481509,
-      "sha256": "cde85615ca569e0c6a2d2f7a6426ce0b51674ef2564598b3b6ed22eb8bebbccb",
+      "size": 521542,
+      "sha256": "a21f8d04460c5df5f8138d264832a43d0e4efc74eea6bb8ede40a4bfc5280bd8",
       "theme": "other",
       "categories": [
         "Diseño UX/UI"
       ],
-      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos especializados × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "graphic_design"
+      ]
     },
     {
       "id": "nexus-mega7-commercial-es-001",
       "name": "Nexus Realistic Commercial · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 453537,
-      "sha256": "4abc5fdbeccbb71ccc55df1f43d558c074d729a63676cceb39d1e6e41b43a2ea",
+      "size": 489520,
+      "sha256": "674893058c52a56ba57823dffdd8483401d7e29ea7650f4323b11cdef3e0bf6b",
       "theme": "marketing",
       "categories": [
         "Realismo comercial"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-environments-es-001",
       "name": "Nexus Real Environments · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 454856,
-      "sha256": "6e22f495fe965c141b6e85c05935dec4409aa70088335bdc8383ff9c4788ddd0",
+      "size": 490389,
+      "sha256": "d012ce07fd61d97bf6198b04e482dc61e7b1b390d979a6d6019cf88f1169d689",
       "theme": "other",
       "categories": [
         "Escenarios realistas"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-human-es-001",
       "name": "Nexus Human Detail Realism · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 462932,
-      "sha256": "2af1ace89bccce1bb0d5e22ec847fe2ef6fd1422e06599b1660165041cc3de53",
+      "size": 498465,
+      "sha256": "534f37a9f6670c27ae8c535e2db920cd481d8e7ff63591af711cd5ebebda5ccb",
       "theme": "humans",
       "categories": [
         "Anatomía y detalle humano"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-hyperrealism-es-001",
       "name": "Nexus Hyperrealism Ultra · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 447097,
-      "sha256": "4a379393f788223832eced06d938367ae67b96fcc84a75582434aea859b039e7",
+      "size": 482630,
+      "sha256": "b506f649721d0971b9051046b8ae936610b855eeb5b94cdc6fd43cde74112bdc",
       "theme": "other",
       "categories": [
         "Hiperrealismo"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-lighting-es-001",
       "name": "Nexus Photometric Lighting · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 456635,
-      "sha256": "e58b7aa0bcdf4d104af4e957f75930ea37a1c5396cfd92d1ca286cdbcb67267d",
+      "size": 492258,
+      "sha256": "e42164d90f227ad0c188f76c803cf7ba880fad54f5ce78c08cc9a3229e6bf3d5",
       "theme": "photography",
       "categories": [
         "Iluminación física"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-macro-es-001",
       "name": "Nexus Macro Precision Studio · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 447494,
-      "sha256": "580e42dfedd8c3caf81356222bf5ad3aa205745c05099e8bbf9182d68df8066a",
+      "size": 483027,
+      "sha256": "5d8c114f37a35d911f44c6a8c68d05674488c2bc7ca80f5d0701d40c00a4193b",
       "theme": "photography",
       "categories": [
         "Fotografía macro"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-materials-es-001",
       "name": "Nexus Material Fidelity PRO · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 451977,
-      "sha256": "7eb48148eec085ba355317966b1a4a0b10d9a25160578c0800cd66a6d6585ec1",
+      "size": 487510,
+      "sha256": "283ae16cfd5ee1ed3db5a9ad56b7b316bc2eee8da41a55bc40251c0febf30a98",
       "theme": "other",
       "categories": [
         "Materiales y texturas"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-microdetail-es-001",
       "name": "Nexus Microdetail Lab · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 458213,
-      "sha256": "b7f25de68d3af0f6e221188198146f3081f5b22a431d42df932790d147528af0",
+      "size": 493836,
+      "sha256": "5fee9b648d4c007d0e2ec97006bf8a1361189e43552f98506374b3585dc7e5f8",
       "theme": "other",
       "categories": [
         "Microdetalles y superficies"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-mega7-optics-es-001",
       "name": "Nexus Optical Science · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 451228,
-      "sha256": "b76bc67878f4b3a05ebb48097daac4d004d057149cf8c0055b8b46430e60a647",
+      "size": 486761,
+      "sha256": "0df47cf648f60e37e8c39c220c53baeba9b2cf426499619a431df4c5da9628d1",
       "theme": "other",
       "categories": [
         "Óptica y lentes"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-mega7-rendering-es-001",
       "name": "Nexus Photoreal Rendering · Vol. 7",
       "version": 1,
       "count": 500,
-      "size": 463655,
-      "sha256": "5e6cc06ec552d4450dd60176a8b6305a581915f2b1b995baeac6ab0c7d16bd8a",
+      "size": 499188,
+      "sha256": "606dfe26feff6422446838e50372ced5903ff5ac254cb12e4c594fad86dae9d6",
       "theme": "other",
       "categories": [
         "Renderizado fotorrealista"
       ],
-      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción."
+      "source": "Contenido original desarrollado a partir de investigación de prácticas de hiperrealismo, fotografía, óptica y renderizado físicamente basado; 50 escenarios × 10 enfoques de producción.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-music-es-001",
       "name": "Nexus Music Artwork Studio",
       "version": 1,
       "count": 40,
-      "size": 24877,
-      "sha256": "0be8993f38deb1b02d39f258f0b9d07fc2c375ec1992b7556266535fa36c4c29",
+      "size": 26127,
+      "sha256": "c60fc6c0947dcf9254ea2756fbc2c6b00e458ba1235eed239ad57402816e974a",
       "theme": "illustration",
       "categories": [
         "Música y arte discográfico"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "audio",
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-optical-perspectives-es-001",
       "name": "Nexus Optical Perspectives · 57 en español",
       "version": 1,
       "count": 57,
-      "size": 23654,
-      "sha256": "916b8ab6029783a2bc4f01722954a44d0cdfa4174925bc7702836cd5012f2bd8",
+      "size": 25307,
+      "sha256": "4a9eb2fec45f270cb718bfde5927415d39c631f915cc81922ca09de0c56ebd3e",
       "theme": "other",
       "categories": [
         "Perspectivas imposibles y efectos ópticos"
       ],
-      "source": "Instrucciones originales a partir de conceptos propuestos por el usuario."
+      "source": "Instrucciones originales a partir de conceptos propuestos por el usuario.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-packaging-es-001",
       "name": "Nexus Packaging & Product Identity Studio",
       "version": 1,
       "count": 40,
-      "size": 24734,
-      "sha256": "d24fc9e2f6426169f67ce663c9d3ac4fafc84ead3ad50ef8608208e753981d1c",
+      "size": 26254,
+      "sha256": "dc268604a5ff2612bfe4f9d328cf3c874e5c74c4cf3f34427ac5206466f16ac3",
       "theme": "product",
       "categories": [
         "Packaging y diseño de envases"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "graphic_design"
+      ]
     },
     {
       "id": "nexus-pet-composition-es-001",
       "name": "Nexus Pets Identity & Multi-Photo Composition",
       "version": 1,
       "count": 40,
-      "size": 34180,
-      "sha256": "891efe4142dbc0dc6c4632fada6bb1754df09d35001a32e6428c0127ab5c48be",
+      "size": 35340,
+      "sha256": "1fc40992bfd05d4389c11f5dbcd789141fbf1473b14f781bec40e4310ea62666",
       "theme": "animals",
       "categories": [
         "Mascotas: identidad y composición avanzada"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-pet-identity-studio-es-001",
       "name": "Nexus Pet Identity Studio · Identidad, retratos y composición animal",
       "version": 1,
       "count": 51,
-      "size": 62995,
-      "sha256": "26b69b27bdc2d2a593d02866d56c7b66615eaddfa484fb97a09ea98b54377b07",
+      "size": 64322,
+      "sha256": "58022af8f894a0a7917b9e751f75507392d2d0336de809fb73852465b2018120",
       "theme": "animals",
       "categories": [
         "Mascotas"
       ],
-      "source": "Colección original especializada para PromptVault Nexus."
+      "source": "Colección original especializada para PromptVault Nexus.",
+      "promptTypes": [
+        "3d"
+      ]
     },
     {
       "id": "nexus-pet-identity-studio-v2-es-001",
       "name": "Nexus Pet Identity Studio V2 · Identidad y composición avanzada",
       "version": 2,
       "count": 73,
-      "size": 131104,
-      "sha256": "efcb100ee12bd2fdea9317b8034d57aacc2e5edb51c37f78af6f2e6471a76f69",
+      "size": 133249,
+      "sha256": "a9aed6550dc4548118114042829a7bda127aa5915df0c54d628c18fd41fdc629",
       "theme": "animals",
       "categories": [
         "Mascotas · Identidad y composición"
       ],
-      "source": "Colección original especializada en identidad animal y composiciones mixtas."
+      "source": "Colección original especializada en identidad animal y composiciones mixtas.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-pet-story-studio-es-001",
       "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
       "version": 1,
       "count": 30,
-      "size": 54944,
-      "sha256": "9e455eb3cbad1ba49bb1770fb1e50623c0de3ef8d358f7064a0fa3e954219610",
+      "size": 55869,
+      "sha256": "9347b3abe363dc211f065ea554d8bef8fc6697b6640850eb8ca22499cb0280fb",
       "theme": "animals",
       "categories": [
         "Pet Story Studio · Continuidad visual",
         "Pet Story Studio · Historias reales",
         "Pet Story Studio · Video y publicación"
       ],
-      "source": "Colección original especializada en narración documental de mascotas, continuidad de identidad y producción audiovisual por episodios. 30 comandos estructurados en tres subcategorías."
+      "source": "Colección original especializada en narración documental de mascotas, continuidad de identidad y producción audiovisual por episodios. 30 comandos estructurados en tres subcategorías.",
+      "promptTypes": [
+        "multimodal",
+        "video"
+      ]
     },
     {
       "id": "nexus-pet-ultimate-es-001",
       "name": "Nexus Pet Studio Ultimate · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 273495,
-      "sha256": "4b44a51d36c98e5df3c9a7f94b0d518c56393e0e8269513dbe28d918526e80cb",
+      "size": 287995,
+      "sha256": "6031d70f02c464109f2a404a904619fb09f23e362776d1c823e188bbc5b44a81",
       "theme": "animals",
       "categories": [
         "Pet Studio · Mascotas"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-photography-pro-es-001",
       "name": "Nexus Photography PRO · 500 en español",
       "version": 2,
       "count": 500,
-      "size": 274678,
-      "sha256": "0876d56ef86d2c0cca3a5df4955e3c9f9cd2e2045b16819544cb68e168204d1e",
+      "size": 289178,
+      "sha256": "ccda57a48aa99c18c699f11105fcd2440cd60703f627f942459b2ff57cb64d49",
       "theme": "other",
       "categories": [
         "Comida y bebidas",
@@ -1940,30 +2389,36 @@
         "Sports & Fitness Studio",
         "Vehículos y personalización"
       ],
-      "source": "Colección original de 20 familias fotográficas, 100 sujetos y cinco encargos por sujeto; no importada de repositorios externos."
+      "source": "Colección original de 20 familias fotográficas, 100 sujetos y cinco encargos por sujeto; no importada de repositorios externos.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-precision-edit-es-001",
       "name": "Nexus Precision Editing · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 269330,
-      "sha256": "db521b5c23ab8e1b16c7e838cf281b6c95184f46a3f4438a1c4f132f52fb595b",
+      "size": 307363,
+      "sha256": "4d6dd6e3f31a7fa38d9b5861cb7886f77f11a165dab85f60081d4c411f8cafbe",
       "theme": "photography",
       "categories": [
         "Edición de precisión",
         "Edición y restauración",
         "Fotografía de producto"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "image_edit"
+      ]
     },
     {
       "id": "nexus-productivity-business-es-001",
       "name": "Nexus Productivity & Business · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 208554,
-      "sha256": "f1b2de4faa619b3e1bebea63fd3a6b67ba912244d5fd745c784f52e771ac8432",
+      "size": 225249,
+      "sha256": "07b9c5b8d588e0c00528759f9349a31900ea57d519155bef88e2ef993c078822",
       "theme": "marketing",
       "categories": [
         "Análisis de datos",
@@ -1975,15 +2430,22 @@
         "Prompt Engineering",
         "Redes sociales y negocios"
       ],
-      "source": "Original: 100 encargos temáticos × 5 enfoques."
+      "source": "Original: 100 encargos temáticos × 5 enfoques.",
+      "promptTypes": [
+        "3d",
+        "code",
+        "review_needed",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-professional-design-es-001",
       "name": "Nexus Professional Design · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 259282,
-      "sha256": "6e373ac873fedfc40443c26fa9f32d9dfbac8121edc332be5c47ee411ffa7c0f",
+      "size": 298103,
+      "sha256": "5cd99ecead95d3a6fe1306cd3289d26dac1388a2ed1b05514a4fbc5cdb0f2420",
       "theme": "other",
       "categories": [
         "Carteles y diseño impreso",
@@ -1997,94 +2459,126 @@
         "Redes sociales y negocios",
         "Tipografía y efectos de texto"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-professional-photography-es-001",
       "name": "Nexus Professional Photography Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 20430,
-      "sha256": "ae7671074d2bf2eb7a638979aeba37ff05c31dd6d4e200ed1d71f774fc89bb94",
+      "size": 21608,
+      "sha256": "ccafb1071ff86f33579ab7d96bfc8fd7d15bde39911bd8fd5651db7a55f4eaa4",
       "theme": "photography",
       "categories": [
         "Fotografía profesional"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "graphic_design",
+        "image"
+      ]
     },
     {
       "id": "nexus-prompt-engineering-pro-es-001",
       "name": "Nexus Prompt Engineering PRO · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 278878,
-      "sha256": "2cb77891bd8c08374981712267c424ca7ae1e8ef5614e378a25d72684da90883",
+      "size": 316327,
+      "sha256": "fa014b39eb3bce8b1b6b147018a1d74609aaedf9beaf38e531eda723913b48e4",
       "theme": "other",
       "categories": [
         "Prompt Engineering",
         "Reverse Prompt"
       ],
-      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo."
+      "source": "Colección original: 100 encargos temáticos × 5 enfoques de trabajo.",
+      "promptTypes": [
+        "graphic_design",
+        "review_needed",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-realestate-es-001",
       "name": "Nexus Real Estate Visualization Studio",
       "version": 1,
       "count": 40,
-      "size": 27700,
-      "sha256": "a73a0d33ae6e78c2fb53f294f46012157f9a89711984da8ca3dfdbc831336408",
+      "size": 28860,
+      "sha256": "009ee0d0fba5266264708c162f2e0665714caaf3b06338e8eba95967a4cd899e",
       "theme": "architecture",
       "categories": [
         "Inmobiliaria y visualización de propiedades"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-scifi-future-tech-es-001",
       "name": "Nexus Sci-Fi & Future Technology · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 19716,
-      "sha256": "57e83349ea66cf22e5830057fb428802751fdefea41b0a5770ebc4c9cacb4322",
+      "size": 20876,
+      "sha256": "f0b86e8a0d375be9e813c7ee5be8f3f82f887fe64a39f741f44287cd612c0613",
       "theme": "other",
       "categories": [
         "Ciencia ficción y tecnología"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-social-media-studio-es-001",
       "name": "Nexus Social Media Studio · Vol. 1",
       "version": 1,
       "count": 40,
-      "size": 20031,
-      "sha256": "310f515d31959cb0040daf321f312f71ba369d0b3e7cda5fdc917b334204fb66",
+      "size": 21227,
+      "sha256": "1af6727f353e618a051a67411fd3dfce565704aacdb446ee69973e1def22b4ce",
       "theme": "social-media",
       "categories": [
         "Redes sociales"
       ],
-      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1."
+      "source": "Instrucciones originales para PromptVault Expansion · Vol. 1.",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-social-storytelling-lab-es-001",
       "name": "Nexus Social Storytelling Lab · Contenido para redes",
       "version": 1,
       "count": 30,
-      "size": 47583,
-      "sha256": "beb0d95e04588388a007f05f9ded13f1ebe7e93ba282913765ca1fefcbcf17e7",
+      "size": 48472,
+      "sha256": "02624a35ad90b381d1daa98ba1be3963549db3f49f5f7d579b8acb90b712786d",
       "theme": "social-media",
       "categories": [
         "Redes sociales y contenido"
       ],
-      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores."
+      "source": "Colección original basada en tendencias y prácticas creativas observadas en fuentes públicas y comunidades de creadores.",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "video"
+      ]
     },
     {
       "id": "nexus-starter-es-001",
       "name": "Nexus Starter · 100 en español",
       "version": 1,
       "count": 100,
-      "size": 33256,
-      "sha256": "a866e2ba6c7113b3e53cedf84ab2118c9fe4b369c6bf016d2da2d4dab680d9f4",
+      "size": 36459,
+      "sha256": "da2efa568c1858e38bd3736b376a14ce95d3f71d000dc3cc153665e90e76b480",
       "theme": "other",
       "categories": [
         "Análisis de datos",
@@ -2098,54 +2592,73 @@
         "Productividad personal",
         "Video y animación"
       ],
-      "source": "Colección original desarrollada para PromptVault; no importada de repositorios externos."
+      "source": "Colección original desarrollada para PromptVault; no importada de repositorios externos.",
+      "promptTypes": [
+        "code",
+        "graphic_design",
+        "image",
+        "image_edit",
+        "multimodal",
+        "review_needed",
+        "text",
+        "video"
+      ]
     },
     {
       "id": "nexus-tattoo-es-001",
       "name": "Nexus Tattoo & Body Art Studio",
       "version": 1,
       "count": 40,
-      "size": 26800,
-      "sha256": "0b112b3ba1c73a3b4cc0693b5280235e99bb5ac1ebfce88c01ad35549da95a8a",
+      "size": 27960,
+      "sha256": "a5cb3dc76fd0f9ba34d9735ce0e144599b7b6567fc955c9837d5a089ca2f92cb",
       "theme": "humans",
       "categories": [
         "Tatuajes y arte corporal"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-underwater-es-001",
       "name": "Nexus Underwater & Ocean Imaging Studio",
       "version": 1,
       "count": 40,
-      "size": 25301,
-      "sha256": "4733da4823789ea27ee21b77565bf20c8adfc7a8ac8491b28f16c3e1b009bc06",
+      "size": 26461,
+      "sha256": "6c32276865f848f56664637a67e6a949387fb257737f878d165d9b836f98a105",
       "theme": "photography",
       "categories": [
         "Fotografía submarina y océanos"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
     },
     {
       "id": "nexus-video-studio-es-001",
       "name": "Nexus Video Studio · 500 en español",
       "version": 1,
       "count": 500,
-      "size": 197934,
-      "sha256": "cf7980b3351523a3af5ee782e8694f053db506e77d822a92146aa12655acddc2",
+      "size": 214934,
+      "sha256": "916071fd3d0e7469ce09856279afa3d09906abda0edd4081e34f9465d3709de0",
       "theme": "cinematic",
       "categories": [
         "Video y animación"
       ],
-      "source": "Original: 100 encargos temáticos × 5 enfoques."
+      "source": "Original: 100 encargos temáticos × 5 enfoques.",
+      "promptTypes": [
+        "multimodal"
+      ]
     },
     {
       "id": "nexus-viral-trends-studio-es-001",
       "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
       "version": 1,
       "count": 194,
-      "size": 276470,
-      "sha256": "e398193352c659d0a57d33a4463399eb6ea7a86bbd242bc4a8a64596d583f8e3",
+      "size": 282255,
+      "sha256": "5735dcc86ec39c165b46eaf876214b66771fb8947dc17e57982ddeb944ede36d",
       "theme": "social-media",
       "categories": [
         "Cinematografía social",
@@ -2161,33 +2674,108 @@
         "Retro y nostalgia",
         "Viajes y escenas"
       ],
-      "source": "Prompts originales inspirados en estilos y formatos visuales contemporáneos; no son copias literales de publicaciones de terceros."
+      "source": "Prompts originales inspirados en estilos y formatos visuales contemporáneos; no son copias literales de publicaciones de terceros.",
+      "promptTypes": [
+        "graphic_design",
+        "image",
+        "multimodal",
+        "video"
+      ]
     },
     {
       "id": "nexus-viral-trends-studio-v2-es-001",
       "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
       "version": 2,
       "count": 60,
-      "size": 124895,
-      "sha256": "fb29c1f8dc12033ea11f00534ce0c68474e27310bd4be3f614bcc4c6fd02bbb8",
+      "size": 126651,
+      "sha256": "c7966c15dbade60414c31d717d578de46db056bec3e381c0799e5663137dca36",
       "theme": "social-media",
       "categories": [
         "Tendencias virales V2"
       ],
-      "source": "Colección original V2 basada en tendencias visuales y formatos sociales observados en diciembre de 2026; ampliación sin reemplazar la colección V1."
+      "source": "Colección original V2 basada en tendencias visuales y formatos sociales observados en diciembre de 2026; ampliación sin reemplazar la colección V1.",
+      "promptTypes": [
+        "multimodal",
+        "video"
+      ]
     },
     {
       "id": "nexus-weddings-es-001",
       "name": "Nexus Wedding & Celebration Studio",
       "version": 1,
       "count": 40,
-      "size": 24054,
-      "sha256": "64bd50141f769c84ca275a4360b7dda941bbf384ae2f70f64d77ebbb57070da4",
+      "size": 25214,
+      "sha256": "456484310711d910642250d55bb4e994e13b1a476af6691a62d34b19017f93f6",
       "theme": "other",
       "categories": [
         "Bodas y celebraciones"
       ],
-      "source": "Nexus Mega Expansion 2027"
+      "source": "Nexus Mega Expansion 2027",
+      "promptTypes": [
+        "image"
+      ]
+    }
+  ],
+  "promptTypes": [
+    {
+      "id": "image",
+      "label": "Imagen",
+      "prompts": 29539
+    },
+    {
+      "id": "image_edit",
+      "label": "Edición de imagen",
+      "prompts": 4165
+    },
+    {
+      "id": "video",
+      "label": "Video",
+      "prompts": 2256
+    },
+    {
+      "id": "video_edit",
+      "label": "Edición de video",
+      "prompts": 0
+    },
+    {
+      "id": "audio",
+      "label": "Audio",
+      "prompts": 9
+    },
+    {
+      "id": "text",
+      "label": "Texto",
+      "prompts": 903
+    },
+    {
+      "id": "3d",
+      "label": "3D",
+      "prompts": 6883
+    },
+    {
+      "id": "code",
+      "label": "Código",
+      "prompts": 111
+    },
+    {
+      "id": "presentation",
+      "label": "Presentación",
+      "prompts": 3
+    },
+    {
+      "id": "graphic_design",
+      "label": "Diseño gráfico",
+      "prompts": 2352
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal",
+      "prompts": 777
+    },
+    {
+      "id": "review_needed",
+      "label": "Pendiente de revisión (ambiguo)",
+      "prompts": 1134
     }
   ]
 }

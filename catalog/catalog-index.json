@@ -1,7 +1,7 @@
 {
   "schema": "promptvault-catalog-index-v1",
   "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-30T16:26:48.612Z",
+  "updatedAt": "2026-12-30T16:37:25.985Z",
   "totalCollections": 145,
   "totalPrompts": 48132,
   "themes": {
@@ -1236,6 +1236,1507 @@
         }
       ],
       "promptCount": 14732
+    }
+  },
+  "promptTypes": {
+    "image": {
+      "promptType": "image",
+      "label": "Imagen",
+      "promptCount": 29539,
+      "collections": [
+        {
+          "id": "mascotas-creativas-es-001",
+          "name": "Mascotas creativas · 31 en español",
+          "version": 3,
+          "count": 22
+        },
+        {
+          "id": "nexus-anime-art-styles-es-001",
+          "name": "Nexus Anime & Artistic Styles · Vol. 1",
+          "version": 1,
+          "count": 36
+        },
+        {
+          "id": "nexus-architecture-design-es-001",
+          "name": "Nexus Architecture & Design Studio · Vol. 1",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-authentic-editorial-lab-es-001",
+          "name": "Nexus Authentic Editorial Lab · Retrato y fotografía humana",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 301
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 298
+        },
+        {
+          "id": "nexus-core-base-es-003",
+          "name": "Nexus Core Base 3/4 · 500 en español",
+          "version": 1,
+          "count": 442
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 272
+        },
+        {
+          "id": "nexus-couple-emotional-photo-es-001",
+          "name": "Nexus Couple & Emotional Photography · Vol. 1",
+          "version": 1,
+          "count": 39
+        },
+        {
+          "id": "nexus-creative-experimental-es-001",
+          "name": "Nexus Creative Experimental · 500 en español",
+          "version": 1,
+          "count": 281
+        },
+        {
+          "id": "nexus-creative-images-es-001",
+          "name": "Nexus Creative Images · 500 en español",
+          "version": 2,
+          "count": 350
+        },
+        {
+          "id": "nexus-creative-photo-v2-es-001",
+          "name": "Nexus Creative Photography Vol. 2 · 500 en español",
+          "version": 1,
+          "count": 420
+        },
+        {
+          "id": "nexus-expansion-cinema-es-001",
+          "name": "Nexus Expansion · Escenas de cine · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-couple-es-001",
+          "name": "Nexus Expansion · Familia y recuerdos · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-fantasy-es-001",
+          "name": "Nexus Expansion · Fantasía e historia · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-future-es-001",
+          "name": "Nexus Expansion · Ciencia ficción y tecnología · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-optics-es-001",
+          "name": "Nexus Expansion · Perspectivas imposibles y efectos ópticos · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-pets-es-001",
+          "name": "Nexus Expansion · Pet Studio · Mascotas · 500 en español",
+          "version": 2,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-photo-es-001",
+          "name": "Nexus Expansion · Fotografía · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-portrait-es-001",
+          "name": "Nexus Expansion · Retratos y selfis · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-product-es-001",
+          "name": "Nexus Expansion · Fotografía de producto · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-optics-es-001",
+          "name": "Nexus Expansion II · Óptica experimental · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-photo-es-001",
+          "name": "Nexus Expansion II · Fotografía avanzada · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-vfx-es-001",
+          "name": "Nexus Expansion II · Efectos cinematográficos · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-fantasy-cinematic-worlds-es-001",
+          "name": "Nexus Fantasy & Cinematic Worlds · Vol. 1",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-fantasy-world-es-001",
+          "name": "Nexus Fantasy & World Builder · 500 en español",
+          "version": 1,
+          "count": 320
+        },
+        {
+          "id": "nexus-gastronomy-es-001",
+          "name": "Nexus Food & Gastronomy Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-group-composition-studio-es-001",
+          "name": "Nexus Group Composition Studio · Personas y mascotas",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-jewelry-es-001",
+          "name": "Nexus Jewelry & Luxury Objects Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-mega3-character-es-001",
+          "name": "Nexus Character · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-cinematic-es-001",
+          "name": "Nexus Cinematic · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-experimental-es-001",
+          "name": "Nexus Experimental · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-impossible-es-001",
+          "name": "Nexus Impossible · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-pet-es-001",
+          "name": "Nexus Pet Universe · Vol. 3",
+          "version": 2,
+          "count": 400
+        },
+        {
+          "id": "nexus-mega3-pro-es-001",
+          "name": "Nexus Professional · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-viral-es-001",
+          "name": "Nexus Viral · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-experiments-es-001",
+          "name": "Nexus Visual Experiments · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-hyperrealism-es-001",
+          "name": "Nexus Hyperrealism · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-identity-es-001",
+          "name": "Nexus Identity Lock PRO · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-multiverse-es-001",
+          "name": "Nexus Multiverse · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-pets-es-001",
+          "name": "Nexus Pet Adventures · Vol. 4",
+          "version": 2,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-viral-es-001",
+          "name": "Nexus Viral Photography · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-art-es-001",
+          "name": "Nexus Artistic Transformations · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-cinematic-es-001",
+          "name": "Nexus Cinematic FX · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-illusion-es-001",
+          "name": "Nexus Optical Illusions · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-perspective-es-001",
+          "name": "Nexus Extreme Perspectives · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-pets-es-001",
+          "name": "Nexus Animated Pets · Vol. 5",
+          "version": 1,
+          "count": 450
+        },
+        {
+          "id": "nexus-mega5-reference-es-001",
+          "name": "Nexus Multi Reference PRO · Vol. 5",
+          "version": 1,
+          "count": 450
+        },
+        {
+          "id": "nexus-mega5-viral-es-001",
+          "name": "Nexus Viral Effects · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega6-arch-es-001",
+          "name": "Nexus Architecture Engineering · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 496
+        },
+        {
+          "id": "nexus-mega6-auto-es-001",
+          "name": "Nexus Automotive Universe · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 496
+        },
+        {
+          "id": "nexus-mega6-events-es-001",
+          "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 476
+        },
+        {
+          "id": "nexus-mega6-fashion-es-001",
+          "name": "Nexus Fashion Atelier · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 485
+        },
+        {
+          "id": "nexus-mega6-future-es-001",
+          "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 486
+        },
+        {
+          "id": "nexus-mega6-maps-es-001",
+          "name": "Nexus Maps & Cartography · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-mega6-nature-es-001",
+          "name": "Nexus Nature & Ecosystems · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega6-science-es-001",
+          "name": "Nexus Scientific Visualization · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega6-sports-es-001",
+          "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 490
+        },
+        {
+          "id": "nexus-mega7-commercial-es-001",
+          "name": "Nexus Realistic Commercial · Vol. 7",
+          "version": 1,
+          "count": 450
+        },
+        {
+          "id": "nexus-mega7-environments-es-001",
+          "name": "Nexus Real Environments · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-human-es-001",
+          "name": "Nexus Human Detail Realism · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-hyperrealism-es-001",
+          "name": "Nexus Hyperrealism Ultra · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-lighting-es-001",
+          "name": "Nexus Photometric Lighting · Vol. 7",
+          "version": 1,
+          "count": 490
+        },
+        {
+          "id": "nexus-mega7-macro-es-001",
+          "name": "Nexus Macro Precision Studio · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-materials-es-001",
+          "name": "Nexus Material Fidelity PRO · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-microdetail-es-001",
+          "name": "Nexus Microdetail Lab · Vol. 7",
+          "version": 1,
+          "count": 490
+        },
+        {
+          "id": "nexus-mega7-optics-es-001",
+          "name": "Nexus Optical Science · Vol. 7",
+          "version": 1,
+          "count": 480
+        },
+        {
+          "id": "nexus-mega7-rendering-es-001",
+          "name": "Nexus Photoreal Rendering · Vol. 7",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-music-es-001",
+          "name": "Nexus Music Artwork Studio",
+          "version": 1,
+          "count": 26
+        },
+        {
+          "id": "nexus-optical-perspectives-es-001",
+          "name": "Nexus Optical Perspectives · 57 en español",
+          "version": 1,
+          "count": 57
+        },
+        {
+          "id": "nexus-pet-composition-es-001",
+          "name": "Nexus Pets Identity & Multi-Photo Composition",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-pet-identity-studio-v2-es-001",
+          "name": "Nexus Pet Identity Studio V2 · Identidad y composición avanzada",
+          "version": 2,
+          "count": 70
+        },
+        {
+          "id": "nexus-pet-ultimate-es-001",
+          "name": "Nexus Pet Studio Ultimate · 500 en español",
+          "version": 2,
+          "count": 500
+        },
+        {
+          "id": "nexus-photography-pro-es-001",
+          "name": "Nexus Photography PRO · 500 en español",
+          "version": 2,
+          "count": 500
+        },
+        {
+          "id": "nexus-professional-design-es-001",
+          "name": "Nexus Professional Design · 500 en español",
+          "version": 1,
+          "count": 123
+        },
+        {
+          "id": "nexus-professional-photography-es-001",
+          "name": "Nexus Professional Photography Studio · Vol. 1",
+          "version": 1,
+          "count": 38
+        },
+        {
+          "id": "nexus-realestate-es-001",
+          "name": "Nexus Real Estate Visualization Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-scifi-future-tech-es-001",
+          "name": "Nexus Sci-Fi & Future Technology · Vol. 1",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-social-media-studio-es-001",
+          "name": "Nexus Social Media Studio · Vol. 1",
+          "version": 1,
+          "count": 33
+        },
+        {
+          "id": "nexus-social-storytelling-lab-es-001",
+          "name": "Nexus Social Storytelling Lab · Contenido para redes",
+          "version": 1,
+          "count": 25
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 18
+        },
+        {
+          "id": "nexus-tattoo-es-001",
+          "name": "Nexus Tattoo & Body Art Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-underwater-es-001",
+          "name": "Nexus Underwater & Ocean Imaging Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-viral-trends-studio-es-001",
+          "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
+          "version": 1,
+          "count": 149
+        },
+        {
+          "id": "nexus-weddings-es-001",
+          "name": "Nexus Wedding & Celebration Studio",
+          "version": 1,
+          "count": 40
+        }
+      ]
+    },
+    "image_edit": {
+      "promptType": "image_edit",
+      "label": "Edición de imagen",
+      "promptCount": 4165,
+      "collections": [
+        {
+          "id": "mascotas-creativas-es-001",
+          "name": "Mascotas creativas · 31 en español",
+          "version": 3,
+          "count": 2
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 45
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 51
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 6
+        },
+        {
+          "id": "nexus-creative-images-es-001",
+          "name": "Nexus Creative Images · 500 en español",
+          "version": 2,
+          "count": 50
+        },
+        {
+          "id": "nexus-expansion2-references-es-001",
+          "name": "Nexus Expansion II · Referencias múltiples · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-restore-es-001",
+          "name": "Nexus Expansion II · Restauración · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-transfer-es-001",
+          "name": "Nexus Expansion II · Transferencia visual · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-human-identity-studio-v2-es-001",
+          "name": "Nexus Human Identity Studio V2 · Retrato, identidad y composición",
+          "version": 2,
+          "count": 1
+        },
+        {
+          "id": "nexus-identity-transfer-es-001",
+          "name": "Nexus Identity & Transfer Studio · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-edit-es-001",
+          "name": "Nexus Master Edit · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-transformation-es-001",
+          "name": "Nexus Transformation · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-transfer-es-001",
+          "name": "Nexus Pose & Outfit Transfer · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-precision-edit-es-001",
+          "name": "Nexus Precision Editing · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 10
+        }
+      ]
+    },
+    "video": {
+      "promptType": "video",
+      "label": "Video",
+      "promptCount": 2256,
+      "collections": [
+        {
+          "id": "nexus-adventure-story-universe-es-001",
+          "name": "Nexus Adventure Story Universe · Historias e historietas para humanos y mascotas",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-cinema-motion-lab-es-001",
+          "name": "Nexus Cinema & Motion Lab · Cine, VFX y video",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-cinema-vfx-es-001",
+          "name": "Nexus Cinema & Visual Effects · 500 en español",
+          "version": 1,
+          "count": 300
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "id": "nexus-core-base-es-003",
+          "name": "Nexus Core Base 3/4 · 500 en español",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 11
+        },
+        {
+          "id": "nexus-expansion2-camera-es-001",
+          "name": "Nexus Expansion II · Movimiento de cámara · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-video-es-001",
+          "name": "Nexus Expansion II · Video narrativo · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-video-es-001",
+          "name": "Nexus Cinematic Video · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-pets-es-001",
+          "name": "Nexus Animated Pets · Vol. 5",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-mega6-sports-es-001",
+          "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-mega7-optics-es-001",
+          "name": "Nexus Optical Science · Vol. 7",
+          "version": 1,
+          "count": 20
+        },
+        {
+          "id": "nexus-pet-story-studio-es-001",
+          "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
+          "version": 1,
+          "count": 19
+        },
+        {
+          "id": "nexus-productivity-business-es-001",
+          "name": "Nexus Productivity & Business · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-professional-design-es-001",
+          "name": "Nexus Professional Design · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-prompt-engineering-pro-es-001",
+          "name": "Nexus Prompt Engineering PRO · 500 en español",
+          "version": 1,
+          "count": 144
+        },
+        {
+          "id": "nexus-social-media-studio-es-001",
+          "name": "Nexus Social Media Studio · Vol. 1",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "id": "nexus-social-storytelling-lab-es-001",
+          "name": "Nexus Social Storytelling Lab · Contenido para redes",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "id": "nexus-viral-trends-studio-es-001",
+          "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
+          "version": 1,
+          "count": 27
+        },
+        {
+          "id": "nexus-viral-trends-studio-v2-es-001",
+          "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
+          "version": 2,
+          "count": 57
+        }
+      ]
+    },
+    "video_edit": {
+      "promptType": "video_edit",
+      "label": "Edición de video",
+      "promptCount": 0,
+      "collections": []
+    },
+    "audio": {
+      "promptType": "audio",
+      "label": "Audio",
+      "promptCount": 9,
+      "collections": [
+        {
+          "id": "nexus-mega6-events-es-001",
+          "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-music-es-001",
+          "name": "Nexus Music Artwork Studio",
+          "version": 1,
+          "count": 4
+        }
+      ]
+    },
+    "text": {
+      "promptType": "text",
+      "label": "Texto",
+      "promptCount": 903,
+      "collections": [
+        {
+          "id": "nexus-ai-productivity-es-001",
+          "name": "Nexus AI Productivity · 500 en español",
+          "version": 1,
+          "count": 450
+        },
+        {
+          "id": "nexus-ai-workflow-studio-es-001",
+          "name": "Nexus AI Workflow Studio · Productividad y asistentes",
+          "version": 1,
+          "count": 6
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 13
+        },
+        {
+          "id": "nexus-creative-experimental-es-001",
+          "name": "Nexus Creative Experimental · 500 en español",
+          "version": 1,
+          "count": 69
+        },
+        {
+          "id": "nexus-creative-photo-v2-es-001",
+          "name": "Nexus Creative Photography Vol. 2 · 500 en español",
+          "version": 1,
+          "count": 80
+        },
+        {
+          "id": "nexus-mega6-arch-es-001",
+          "name": "Nexus Architecture Engineering · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-mega6-auto-es-001",
+          "name": "Nexus Automotive Universe · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-mega6-events-es-001",
+          "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-mega6-future-es-001",
+          "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-productivity-business-es-001",
+          "name": "Nexus Productivity & Business · 500 en español",
+          "version": 1,
+          "count": 140
+        },
+        {
+          "id": "nexus-professional-design-es-001",
+          "name": "Nexus Professional Design · 500 en español",
+          "version": 1,
+          "count": 6
+        },
+        {
+          "id": "nexus-prompt-engineering-pro-es-001",
+          "name": "Nexus Prompt Engineering PRO · 500 en español",
+          "version": 1,
+          "count": 104
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 17
+        }
+      ]
+    },
+    "3d": {
+      "promptType": "3d",
+      "label": "3D",
+      "promptCount": 6883,
+      "collections": [
+        {
+          "id": "mascotas-creativas-es-001",
+          "name": "Mascotas creativas · 31 en español",
+          "version": 3,
+          "count": 4
+        },
+        {
+          "id": "nexus-3d-bambu-slicer-lab-es-001",
+          "name": "Nexus 3D Bambu Studio Expert Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-bust-portrait-lab-es-001",
+          "name": "Nexus 3D Bust & Portrait Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-fabrication-es-001",
+          "name": "Nexus 3D Fabrication & Print Engineering",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-3d-figures-collectibles-es-001",
+          "name": "Nexus 3D Figures & Collectibles · Vol. 1",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-3d-functional-accessories-lab-es-001",
+          "name": "Nexus 3D Functional Accessories Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-keychain-lab-es-001",
+          "name": "Nexus 3D Keychain Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-lithophane-photo-lab-es-001",
+          "name": "Nexus 3D Lithophane & Photo Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-maker-es-001",
+          "name": "Nexus 3D Maker Studio · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-3d-mechanical-design-lab-es-001",
+          "name": "Nexus 3D Mechanical Design Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-miniatures-diorama-lab-es-001",
+          "name": "Nexus 3D Miniatures & Diorama Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-multicolor-ams-lab-es-001",
+          "name": "Nexus 3D Multicolor & AMS Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-pet-sculpture-lab-es-001",
+          "name": "Nexus 3D Pet Sculpture Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-production-engineering-lab-v3-es-001",
+          "name": "Nexus 3D Production Engineering Lab V3 · Acabado, control y fabricación",
+          "version": 3,
+          "count": 64
+        },
+        {
+          "id": "nexus-3d-professional-lab-es-001",
+          "name": "Nexus 3D Professional Lab · Modelado, STL, 3MF y laminado",
+          "version": 1,
+          "count": 60
+        },
+        {
+          "id": "nexus-3d-professional-lab-v2-es-001",
+          "name": "Nexus 3D Professional Lab V2 · Ingeniería, modelado y fabricación",
+          "version": 2,
+          "count": 63
+        },
+        {
+          "id": "nexus-3d-reverse-engineering-lab-es-001",
+          "name": "Nexus 3D Scan-to-CAD & Reverse Engineering Lab · Escaneo, CAD y reconstrucción",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "id": "nexus-3d-statue-sculpture-lab-es-001",
+          "name": "Nexus 3D Statue & Sculpture Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-stl-3mf-engineering-lab-es-001",
+          "name": "Nexus 3D STL & 3MF Engineering Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-3d-vinyl-figure-lab-es-001",
+          "name": "Nexus 3D Vinyl Figure Lab · 100 comandos",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-architecture-interior-ai-es-001",
+          "name": "Nexus Architecture & Interior AI · Arquitectura e interiores",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-commercial-product-photo-es-001",
+          "name": "Nexus Commercial Product Photo · Catálogo y fotografía comercial",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 52
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 31
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 8
+        },
+        {
+          "id": "nexus-creative-experimental-es-001",
+          "name": "Nexus Creative Experimental · 500 en español",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-creative-images-es-001",
+          "name": "Nexus Creative Images · 500 en español",
+          "version": 2,
+          "count": 50
+        },
+        {
+          "id": "nexus-design-3d-es-001",
+          "name": "Nexus Design & 3D · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion-design-es-001",
+          "name": "Nexus Expansion · Impresión 3D · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-maker-es-001",
+          "name": "Nexus Expansion II · Diseño para fabricación · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-expansion2-surreal-es-001",
+          "name": "Nexus Expansion II · Composición surrealista · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-fantasy-world-es-001",
+          "name": "Nexus Fantasy & World Builder · 500 en español",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-human-identity-studio-es-001",
+          "name": "Nexus Human Identity Studio · Identidad facial y composición grupal",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-mega3-fusion-es-001",
+          "name": "Nexus Fusion · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega3-print-es-001",
+          "name": "Nexus 3D Lab · Vol. 3",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega4-collectibles-es-001",
+          "name": "Nexus 3D Collectibles · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-3d-es-001",
+          "name": "Nexus Advanced 3D · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-miniature-es-001",
+          "name": "Nexus Miniature Worlds · Vol. 5",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega6-future-es-001",
+          "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-pet-identity-studio-es-001",
+          "name": "Nexus Pet Identity Studio · Identidad, retratos y composición animal",
+          "version": 1,
+          "count": 51
+        },
+        {
+          "id": "nexus-productivity-business-es-001",
+          "name": "Nexus Productivity & Business · 500 en español",
+          "version": 1,
+          "count": 5
+        }
+      ]
+    },
+    "code": {
+      "promptType": "code",
+      "label": "Código",
+      "promptCount": 111,
+      "collections": [
+        {
+          "id": "nexus-ai-productivity-es-001",
+          "name": "Nexus AI Productivity · 500 en español",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-productivity-business-es-001",
+          "name": "Nexus Productivity & Business · 500 en español",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 11
+        }
+      ]
+    },
+    "presentation": {
+      "promptType": "presentation",
+      "label": "Presentación",
+      "promptCount": 3,
+      "collections": [
+        {
+          "id": "nexus-branding-business-es-001",
+          "name": "Nexus Branding & Business Studio · Vol. 1",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    "graphic_design": {
+      "promptType": "graphic_design",
+      "label": "Diseño gráfico",
+      "promptCount": 2352,
+      "collections": [
+        {
+          "id": "mascotas-creativas-es-001",
+          "name": "Mascotas creativas · 31 en español",
+          "version": 3,
+          "count": 3
+        },
+        {
+          "id": "nexus-anime-art-styles-es-001",
+          "name": "Nexus Anime & Artistic Styles · Vol. 1",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-brand-design-lab-es-001",
+          "name": "Nexus Brand & Design Lab · Identidad y publicidad",
+          "version": 1,
+          "count": 30
+        },
+        {
+          "id": "nexus-branding-business-es-001",
+          "name": "Nexus Branding & Business Studio · Vol. 1",
+          "version": 1,
+          "count": 38
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 78
+        },
+        {
+          "id": "nexus-core-base-es-002",
+          "name": "Nexus Core Base 2/4 · 500 en español",
+          "version": 1,
+          "count": 116
+        },
+        {
+          "id": "nexus-core-base-es-003",
+          "name": "Nexus Core Base 3/4 · 500 en español",
+          "version": 1,
+          "count": 28
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 72
+        },
+        {
+          "id": "nexus-couple-emotional-photo-es-001",
+          "name": "Nexus Couple & Emotional Photography · Vol. 1",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-creative-experimental-es-001",
+          "name": "Nexus Creative Experimental · 500 en español",
+          "version": 1,
+          "count": 100
+        },
+        {
+          "id": "nexus-creative-images-es-001",
+          "name": "Nexus Creative Images · 500 en español",
+          "version": 2,
+          "count": 50
+        },
+        {
+          "id": "nexus-fantasy-world-es-001",
+          "name": "Nexus Fantasy & World Builder · 500 en español",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-human-identity-studio-v2-es-001",
+          "name": "Nexus Human Identity Studio V2 · Retrato, identidad y composición",
+          "version": 2,
+          "count": 63
+        },
+        {
+          "id": "nexus-mega3-pet-es-001",
+          "name": "Nexus Pet Universe · Vol. 3",
+          "version": 2,
+          "count": 100
+        },
+        {
+          "id": "nexus-mega4-advertising-es-001",
+          "name": "Nexus Premium Advertising · Vol. 4",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega5-reference-es-001",
+          "name": "Nexus Multi Reference PRO · Vol. 5",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-mega6-events-es-001",
+          "name": "Nexus Events & Stage Design · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 15
+        },
+        {
+          "id": "nexus-mega6-fashion-es-001",
+          "name": "Nexus Fashion Atelier · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 15
+        },
+        {
+          "id": "nexus-mega6-future-es-001",
+          "name": "Nexus Future Technologies · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-mega6-sports-es-001",
+          "name": "Nexus Sports Motion Lab · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "id": "nexus-mega6-ui-es-001",
+          "name": "Nexus UI & Interface Lab · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-mega7-commercial-es-001",
+          "name": "Nexus Realistic Commercial · Vol. 7",
+          "version": 1,
+          "count": 50
+        },
+        {
+          "id": "nexus-mega7-lighting-es-001",
+          "name": "Nexus Photometric Lighting · Vol. 7",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "id": "nexus-mega7-microdetail-es-001",
+          "name": "Nexus Microdetail Lab · Vol. 7",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "id": "nexus-music-es-001",
+          "name": "Nexus Music Artwork Studio",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "id": "nexus-packaging-es-001",
+          "name": "Nexus Packaging & Product Identity Studio",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-pet-identity-studio-v2-es-001",
+          "name": "Nexus Pet Identity Studio V2 · Identidad y composición avanzada",
+          "version": 2,
+          "count": 3
+        },
+        {
+          "id": "nexus-professional-design-es-001",
+          "name": "Nexus Professional Design · 500 en español",
+          "version": 1,
+          "count": 366
+        },
+        {
+          "id": "nexus-professional-photography-es-001",
+          "name": "Nexus Professional Photography Studio · Vol. 1",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "id": "nexus-prompt-engineering-pro-es-001",
+          "name": "Nexus Prompt Engineering PRO · 500 en español",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-social-media-studio-es-001",
+          "name": "Nexus Social Media Studio · Vol. 1",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "id": "nexus-social-storytelling-lab-es-001",
+          "name": "Nexus Social Storytelling Lab · Contenido para redes",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 11
+        },
+        {
+          "id": "nexus-viral-trends-studio-es-001",
+          "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
+          "version": 1,
+          "count": 17
+        }
+      ]
+    },
+    "multimodal": {
+      "promptType": "multimodal",
+      "label": "Multimodal",
+      "promptCount": 777,
+      "collections": [
+        {
+          "id": "nexus-adventure-story-universe-es-001",
+          "name": "Nexus Adventure Story Universe · Historias e historietas para humanos y mascotas",
+          "version": 1,
+          "count": 20
+        },
+        {
+          "id": "nexus-advertising-marketing-es-001",
+          "name": "Nexus Advertising & Marketing Studio · Vol. 1",
+          "version": 1,
+          "count": 40
+        },
+        {
+          "id": "nexus-ai-workflow-studio-es-001",
+          "name": "Nexus AI Workflow Studio · Productividad y asistentes",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-cinema-vfx-es-001",
+          "name": "Nexus Cinema & Visual Effects · 500 en español",
+          "version": 1,
+          "count": 200
+        },
+        {
+          "id": "nexus-pet-story-studio-es-001",
+          "name": "Nexus Pet Story Studio · Historias reales y producción audiovisual",
+          "version": 1,
+          "count": 11
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-video-studio-es-001",
+          "name": "Nexus Video Studio · 500 en español",
+          "version": 1,
+          "count": 500
+        },
+        {
+          "id": "nexus-viral-trends-studio-es-001",
+          "name": "Nexus Viral Trends Studio · Tendencias visuales y fotografía social",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "id": "nexus-viral-trends-studio-v2-es-001",
+          "name": "Nexus Viral Trends Studio V2 · Tendencias visuales y formatos sociales",
+          "version": 2,
+          "count": 3
+        }
+      ]
+    },
+    "review_needed": {
+      "promptType": "review_needed",
+      "label": "Pendiente de revisión (ambiguo)",
+      "promptCount": 1134,
+      "collections": [
+        {
+          "id": "nexus-ai-workflow-studio-es-001",
+          "name": "Nexus AI Workflow Studio · Productividad y asistentes",
+          "version": 1,
+          "count": 23
+        },
+        {
+          "id": "nexus-core-base-es-001",
+          "name": "Nexus Core Base 1/4 · 500 en español",
+          "version": 1,
+          "count": 19
+        },
+        {
+          "id": "nexus-core-base-es-004",
+          "name": "Nexus Core Base 4/4 · 425 en español",
+          "version": 1,
+          "count": 42
+        },
+        {
+          "id": "nexus-fantasy-world-es-001",
+          "name": "Nexus Fantasy & World Builder · 500 en español",
+          "version": 1,
+          "count": 80
+        },
+        {
+          "id": "nexus-mega6-maps-es-001",
+          "name": "Nexus Maps & Cartography · Vol. 6 · 500 en español",
+          "version": 1,
+          "count": 400
+        },
+        {
+          "id": "nexus-productivity-business-es-001",
+          "name": "Nexus Productivity & Business · 500 en español",
+          "version": 1,
+          "count": 300
+        },
+        {
+          "id": "nexus-prompt-engineering-pro-es-001",
+          "name": "Nexus Prompt Engineering PRO · 500 en español",
+          "version": 1,
+          "count": 248
+        },
+        {
+          "id": "nexus-starter-es-001",
+          "name": "Nexus Starter · 100 en español",
+          "version": 1,
+          "count": 22
+        }
+      ]
     }
   }
 }
